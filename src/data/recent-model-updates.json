@@ -1,6 +1,327 @@
 {
   "events": [
     {
+      "modelId": "0081ab31-d10a-44a0-a10d-eee5533fec65",
+      "name": "GLM-4.5V (Non-reasoning)",
+      "creator": "Z AI",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.6,
+          "after": null
+        },
+        {
+          "field": "outputPrice",
+          "before": 1.8,
+          "after": null
+        }
+      ]
+    },
+    {
+      "modelId": "076f2674-bc4b-4925-be59-50832eb8c090",
+      "name": "o3-mini (High)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 1.1,
+          "after": null
+        },
+        {
+          "field": "outputPrice",
+          "before": 4.4,
+          "after": null
+        }
+      ]
+    },
+    {
+      "modelId": "095aab44-21a6-4757-8250-124c540bfbd1",
+      "name": "Nemotron 3.5 Bolt E4B (Q4_K_M) (64K Context)",
+      "creator": "NVIDIA",
+      "kind": "added",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": []
+    },
+    {
+      "modelId": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
+      "name": "Step 5",
+      "creator": "StepFun",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 2.5331
+        }
+      ]
+    },
+    {
+      "modelId": "2dad8957-4c16-4e74-bf2d-8b21514e0ae9",
+      "name": "o3-mini",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 1.1,
+          "after": null
+        },
+        {
+          "field": "outputPrice",
+          "before": 4.4,
+          "after": null
+        }
+      ]
+    },
+    {
+      "modelId": "3068def4-7270-4c06-a320-6f6a5623d564",
+      "name": "GLM-4.5V (Reasoning)",
+      "creator": "Z AI",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.6,
+          "after": null
+        },
+        {
+          "field": "outputPrice",
+          "before": 1.8,
+          "after": null
+        }
+      ]
+    },
+    {
+      "modelId": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
+      "name": "Gemma 4 26B A4B (Reasoning)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.1927,
+          "after": 0.1576
+        },
+        {
+          "field": "inputPrice",
+          "before": 0.095,
+          "after": 0.09
+        },
+        {
+          "field": "outputPrice",
+          "before": 0.32,
+          "after": 0.3
+        }
+      ]
+    },
+    {
+      "modelId": "70882ec6-914c-41f0-9754-5e8f75005f77",
+      "name": "Gemma 4 26B A4B (Non-reasoning)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.13,
+          "after": 0.115
+        },
+        {
+          "field": "outputPrice",
+          "before": 0.4,
+          "after": 0.37
+        }
+      ]
+    },
+    {
+      "modelId": "739684ba-0f63-4e2a-b4ee-30741c9e9320",
+      "name": "Llama 3.1 Instruct 8B",
+      "creator": "Meta",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.05,
+          "after": 0.135
+        },
+        {
+          "field": "outputPrice",
+          "before": 0.08,
+          "after": 0.15
+        }
+      ]
+    },
+    {
+      "modelId": "76dcf6ef-39ea-4be0-b693-b88da25b4caf",
+      "name": "NVIDIA Nemotron 3 Nano 30B A3B (Reasoning)",
+      "creator": "NVIDIA",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.05,
+          "after": 0.055
+        },
+        {
+          "field": "outputPrice",
+          "before": 0.2,
+          "after": 0.22
+        }
+      ]
+    },
+    {
+      "modelId": "84b49308-6b93-47aa-a4f6-776ee1a1e8cd",
+      "name": "o4-mini (High)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 1.1,
+          "after": null
+        },
+        {
+          "field": "outputPrice",
+          "before": 4.4,
+          "after": null
+        }
+      ]
+    },
+    {
+      "modelId": "976cc8ad-7904-4056-83c5-960181f47d5f",
+      "name": "Llama 3.3 Instruct 70B",
+      "creator": "Meta",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.65,
+          "after": 0.71
+        }
+      ]
+    },
+    {
+      "modelId": "9ca246a7-cf13-42c9-9182-5b5ad6b79026",
+      "name": "MiniMax M1 80k",
+      "creator": "MiniMax",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.55,
+          "after": null
+        },
+        {
+          "field": "outputPrice",
+          "before": 2.2,
+          "after": null
+        }
+      ]
+    },
+    {
+      "modelId": "a550ffca-f89e-4381-ade6-a85dc6a1fb4c",
+      "name": "Kimi K2.5 (Reasoning)",
+      "creator": "Kimi",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.6,
+          "after": 0.55
+        },
+        {
+          "field": "outputPrice",
+          "before": 3,
+          "after": 2.75
+        }
+      ]
+    },
+    {
+      "modelId": "a83f84b3-473a-4276-9ae1-8909da723159",
+      "name": "DeepSeek R1 0528 (May '25)",
+      "creator": "DeepSeek",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 1.85,
+          "after": 3
+        },
+        {
+          "field": "outputPrice",
+          "before": 2.75,
+          "after": 3
+        }
+      ]
+    },
+    {
+      "modelId": "adf9a85e-abc3-4f28-937b-db6655cc5238",
+      "name": "Llama 4 Scout",
+      "creator": "Meta",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.18,
+          "after": 0.185
+        },
+        {
+          "field": "outputPrice",
+          "before": 0.66,
+          "after": 0.68
+        }
+      ]
+    },
+    {
+      "modelId": "c99f3bde-7c08-4de8-bd5c-8ee9123ebffa",
+      "name": "gpt-oss-120b (Low)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.125,
+          "after": 0.15
+        },
+        {
+          "field": "outputPrice",
+          "before": 0.595,
+          "after": 0.6
+        }
+      ]
+    },
+    {
+      "modelId": "d0aa27aa-4705-4184-9a1d-483b78c9331c",
+      "name": "Gemma 4 31B (Non-reasoning)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-01T17:12:48.104Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.15,
+          "after": 0.175
+        }
+      ]
+    },
+    {
       "modelId": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
       "name": "Step 5",
       "creator": "StepFun",
