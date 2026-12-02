@@ -33,8 +33,8 @@
       "inputPrice": 1.5,
       "outputPrice": 9,
       "blendedPrice": 3.375,
-      "outputSpeed": 178.83,
-      "latency": 10.82
+      "outputSpeed": 155,
+      "latency": 11.58
     },
     {
       "id": "00f1248e-78e3-4230-8dc8-5e13ba8645e2",
@@ -48,9 +48,9 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.348,
-      "outputPrice": 0.696,
-      "blendedPrice": 0.435,
+      "inputPrice": 0.35,
+      "outputPrice": 0.7,
+      "blendedPrice": 0.43749999999999994,
       "outputSpeed": null,
       "latency": null
     },
@@ -87,8 +87,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 104.27,
-      "latency": 1.9
+      "outputSpeed": 98,
+      "latency": 1.82
     },
     {
       "id": "016d330a-2141-4afa-b2fc-62b314423dc1",
@@ -105,8 +105,8 @@
       "inputPrice": 0.25,
       "outputPrice": 0.75,
       "blendedPrice": 0.375,
-      "outputSpeed": 334.88,
-      "latency": 4.97
+      "outputSpeed": 319,
+      "latency": 4.38
     },
     {
       "id": "0179b427-93dc-415c-bb4c-f980ddf8d088",
@@ -123,8 +123,8 @@
       "inputPrice": 0.4,
       "outputPrice": 4.8,
       "blendedPrice": 1.5,
-      "outputSpeed": 59.98,
-      "latency": 2.86
+      "outputSpeed": 62,
+      "latency": 2.85
     },
     {
       "id": "018c60e8-e908-431a-ba57-c840b1df3987",
@@ -159,8 +159,8 @@
       "inputPrice": 1.75,
       "outputPrice": 14,
       "blendedPrice": 4.8125,
-      "outputSpeed": 77.27,
-      "latency": 43.24
+      "outputSpeed": 72,
+      "latency": 36.46
     },
     {
       "id": "021b1b31-d2fc-4653-ab74-c10bd2f41c8e",
@@ -177,8 +177,8 @@
       "inputPrice": 0.4,
       "outputPrice": 3.2,
       "blendedPrice": 1.1,
-      "outputSpeed": 97.94,
-      "latency": 4.49
+      "outputSpeed": 102,
+      "latency": 4.53
     },
     {
       "id": "025ec6b6-df4a-449f-9a03-24e4388d6863",
@@ -213,8 +213,8 @@
       "inputPrice": 1.5,
       "outputPrice": 9,
       "blendedPrice": 3.375,
-      "outputSpeed": 168.83,
-      "latency": 3.37
+      "outputSpeed": 161,
+      "latency": 3.64
     },
     {
       "id": "033e4aa9-a556-4224-87b0-341ed1070257",
@@ -278,15 +278,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-09-28",
       "reasoning": false,
-      "intelligence": 30.9,
+      "intelligence": 31,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.7807,
+      "costPerTask": 0.78,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 136.23,
-      "latency": 4.89
+      "outputSpeed": 136,
+      "latency": 4.54
     },
     {
       "id": "04586102-6a28-48f8-a82e-85775d7ed779",
@@ -375,8 +375,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 99.25,
-      "latency": 11.19
+      "outputSpeed": 100,
+      "latency": 10.48
     },
     {
       "id": "04ee6719-0327-463b-a1a1-70a6a78254f9",
@@ -393,8 +393,8 @@
       "inputPrice": 1.25,
       "outputPrice": 4.25,
       "blendedPrice": 2,
-      "outputSpeed": 206.2,
-      "latency": 7.04
+      "outputSpeed": 196,
+      "latency": 6.41
     },
     {
       "id": "050c61cd-cddc-463a-a30a-a82aaa37be59",
@@ -411,8 +411,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.2,
       "blendedPrice": 0.45,
-      "outputSpeed": 93.23,
-      "latency": 1.98
+      "outputSpeed": 86,
+      "latency": 1.99
     },
     {
       "id": "05776db7-f5c0-40f7-b824-079160f8cfa8",
@@ -422,15 +422,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-09-01",
       "reasoning": false,
-      "intelligence": 38.7,
+      "intelligence": 39,
       "coding": null,
       "agentic": null,
-      "costPerTask": 4.4711,
+      "costPerTask": 4.47,
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 83.6,
-      "latency": 4.44
+      "outputSpeed": 78,
+      "latency": 3.52
     },
     {
       "id": "05a32e26-e609-4377-951b-8fa23d329926",
@@ -465,8 +465,8 @@
       "inputPrice": 0.05,
       "outputPrice": 0.4,
       "blendedPrice": 0.1375,
-      "outputSpeed": 139.74,
-      "latency": 1.37
+      "outputSpeed": 129,
+      "latency": 1.52
     },
     {
       "id": "073b5329-c4b3-4f1f-8f97-4753aadf4398",
@@ -548,14 +548,14 @@
       "creatorId": "904308e3-2682-4750-b66e-d440865eb05f",
       "releaseDate": "2026-08-30",
       "reasoning": false,
-      "intelligence": 13.7,
+      "intelligence": 14,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.7642,
+      "costPerTask": 0.76,
       "inputPrice": 0.3,
       "outputPrice": 3,
       "blendedPrice": 0.975,
-      "outputSpeed": 138.03,
+      "outputSpeed": 134,
       "latency": 1.95
     },
     {
@@ -570,11 +570,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 4,
-      "outputPrice": 20,
-      "blendedPrice": 8,
-      "outputSpeed": 103.55,
-      "latency": 3.55
+      "inputPrice": 5,
+      "outputPrice": 30,
+      "blendedPrice": 11.25,
+      "outputSpeed": 97,
+      "latency": 3.24
     },
     {
       "id": "092a3b0e-c5c8-45dc-bf1b-53673c8ff352",
@@ -584,15 +584,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-29",
       "reasoning": false,
-      "intelligence": 52.4,
+      "intelligence": 52,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.764,
+      "costPerTask": 0.76,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 50.01,
-      "latency": 59.45
+      "outputSpeed": 46,
+      "latency": 69.39
     },
     {
       "id": "093883ed-f5fc-443b-8e18-afbfb166699e",
@@ -606,11 +606,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.375,
+      "inputPrice": 0.38,
       "outputPrice": 1.4,
-      "blendedPrice": 0.63125,
-      "outputSpeed": 79.96,
-      "latency": 3.14
+      "blendedPrice": 0.635,
+      "outputSpeed": 72,
+      "latency": 4.18
     },
     {
       "id": "093b9df2-ebee-4309-943f-5a7e88360adf",
@@ -620,15 +620,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-07-21",
       "reasoning": false,
-      "intelligence": 11.7,
+      "intelligence": 12,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.6929,
+      "costPerTask": 0.69,
       "inputPrice": 0.3,
       "outputPrice": 2.5,
       "blendedPrice": 0.85,
-      "outputSpeed": 321.1,
-      "latency": 4.5
+      "outputSpeed": 322,
+      "latency": 4.48
     },
     {
       "id": "094ea3e3-ce41-419e-8bd1-723389663158",
@@ -638,15 +638,15 @@
       "creatorId": "ce2e2e8b-7a22-4020-98ec-8ef71000dd42",
       "releaseDate": "2026-09-18",
       "reasoning": false,
-      "intelligence": 28.5,
+      "intelligence": 29,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.9376,
+      "costPerTask": 3.94,
       "inputPrice": 1,
       "outputPrice": 2.7,
       "blendedPrice": 1.425,
-      "outputSpeed": 80.14,
-      "latency": 22.79
+      "outputSpeed": 81,
+      "latency": 21.07
     },
     {
       "id": "095aab44-21a6-4757-8250-124c540bfbd1",
@@ -710,15 +710,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-11-18",
       "reasoning": false,
-      "intelligence": 44.1,
+      "intelligence": 44,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.8819,
+      "costPerTask": 0.88,
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 95.58,
-      "latency": 15.59
+      "outputSpeed": 95,
+      "latency": 15.34
     },
     {
       "id": "0a603978-03b9-4f47-a273-2f7fd969be85",
@@ -750,9 +750,9 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 1.635,
+      "inputPrice": 1.64,
       "outputPrice": 2.75,
-      "blendedPrice": 1.91375,
+      "blendedPrice": 1.9175,
       "outputSpeed": null,
       "latency": null
     },
@@ -771,8 +771,8 @@
       "inputPrice": 0.25,
       "outputPrice": 0.97,
       "blendedPrice": 0.43,
-      "outputSpeed": 74.67,
-      "latency": 1.23
+      "outputSpeed": 75,
+      "latency": 1.24
     },
     {
       "id": "0b7efa66-2115-49e0-a1b7-a2ba225fe9f6",
@@ -818,15 +818,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-11-09",
       "reasoning": false,
-      "intelligence": 56.3,
+      "intelligence": 56,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.8026,
+      "costPerTask": 3.8,
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 107.15,
-      "latency": 12.38,
+      "outputSpeed": 108,
+      "latency": 10.53,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "0c9b4e05-9259-42cc-b40e-d6acbbeaa7e8",
@@ -841,15 +841,15 @@
       "creatorId": "bfb6e769-2456-4027-a6da-e9e05b627a21",
       "releaseDate": "2026-11-23",
       "reasoning": false,
-      "intelligence": 31.3,
+      "intelligence": 31,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.1432,
+      "costPerTask": 1.14,
       "inputPrice": 0.28,
       "outputPrice": 1.13,
       "blendedPrice": 0.4925,
-      "outputSpeed": 174.66,
-      "latency": 7.53,
+      "outputSpeed": 173,
+      "latency": 8.57,
       "dimensions": {
         "pillars": {
           "coding": 26.46,
@@ -876,15 +876,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-10-26",
       "reasoning": false,
-      "intelligence": 30.5,
+      "intelligence": 30,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.2259,
+      "costPerTask": 0.23,
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 58.23,
-      "latency": 2.11
+      "outputSpeed": 59,
+      "latency": 2.18
     },
     {
       "id": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
@@ -894,15 +894,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-10-28",
       "reasoning": false,
-      "intelligence": 58.4,
+      "intelligence": 58,
       "coding": null,
       "agentic": null,
-      "costPerTask": 6.5858,
+      "costPerTask": 6.59,
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 65.03,
-      "latency": 29.26
+      "outputSpeed": 61,
+      "latency": 26.72
     },
     {
       "id": "0d94dc87-12c8-4d4a-8d99-804ce3f17bc2",
@@ -919,8 +919,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 97.72,
-      "latency": 12.18
+      "outputSpeed": 99,
+      "latency": 12.12
     },
     {
       "id": "0de09623-2b1a-4c8d-86ef-7f5245d4e24b",
@@ -930,15 +930,15 @@
       "creatorId": "8f3f9fdd-e42f-4814-a35e-5da1925b539b",
       "releaseDate": "2026-07-15",
       "reasoning": false,
-      "intelligence": 12.5,
+      "intelligence": 13,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.352,
+      "costPerTask": 1.35,
       "inputPrice": 1,
       "outputPrice": 4.05,
       "blendedPrice": 1.7625,
-      "outputSpeed": 105.98,
-      "latency": 1.62
+      "outputSpeed": 103,
+      "latency": 1.49
     },
     {
       "id": "0de67206-4d36-4d10-b8f6-cf37fa747a03",
@@ -955,8 +955,8 @@
       "inputPrice": 0.95,
       "outputPrice": 4,
       "blendedPrice": 1.7125,
-      "outputSpeed": 36.29,
-      "latency": 6.58
+      "outputSpeed": 34,
+      "latency": 7.13
     },
     {
       "id": "0e34f05c-387e-4968-be15-ccec4a55d8c1",
@@ -973,8 +973,8 @@
       "inputPrice": 2,
       "outputPrice": 4,
       "blendedPrice": 2.5,
-      "outputSpeed": 114.75,
-      "latency": 2.72
+      "outputSpeed": 112,
+      "latency": 2.73
     },
     {
       "id": "0e49fe2d-dd3c-4ae5-b56f-a1c89e14b89e",
@@ -1027,8 +1027,8 @@
       "inputPrice": 0.6,
       "outputPrice": 3.6,
       "blendedPrice": 1.35,
-      "outputSpeed": 51.49,
-      "latency": 2.79
+      "outputSpeed": 51,
+      "latency": 2.81
     },
     {
       "id": "0faadeeb-320c-45cf-9c76-5f8768f342e6",
@@ -1063,8 +1063,8 @@
       "inputPrice": 0.95,
       "outputPrice": 4,
       "blendedPrice": 1.7125,
-      "outputSpeed": 34.36,
-      "latency": 6.5
+      "outputSpeed": 34,
+      "latency": 6.44
     },
     {
       "id": "0fec07d5-a9b2-407a-b5f8-5bf10bd86b59",
@@ -1110,7 +1110,7 @@
       "creatorId": "8b8b84fb-4b24-45be-b9e2-74ed50d00ff7",
       "releaseDate": "2026-09-03",
       "reasoning": false,
-      "intelligence": 10.6,
+      "intelligence": 11,
       "coding": null,
       "agentic": null,
       "costPerTask": null,
@@ -1128,15 +1128,15 @@
       "creatorId": "5147c8b4-61d5-4070-9324-8adf8aa144c2",
       "releaseDate": "2026-09-21",
       "reasoning": false,
-      "intelligence": 26.8,
+      "intelligence": 27,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.1285,
+      "costPerTask": 0.13,
       "inputPrice": 0.14,
       "outputPrice": 0.28,
       "blendedPrice": 0.17500000000000002,
-      "outputSpeed": 38.06,
-      "latency": 3.8
+      "outputSpeed": 37,
+      "latency": 3.87
     },
     {
       "id": "1299b9a8-af50-4742-a58b-24ff7eb48f9f",
@@ -1171,8 +1171,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 52.46,
-      "latency": 3.95
+      "outputSpeed": 50,
+      "latency": 4.01
     },
     {
       "id": "12f6a061-0ab3-4c76-b225-49abee253651",
@@ -1189,8 +1189,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.6,
       "blendedPrice": 0.26249999999999996,
-      "outputSpeed": 128.13,
-      "latency": 3.03
+      "outputSpeed": 127,
+      "latency": 3.79
     },
     {
       "id": "1305c921-7aaa-4d6d-99b5-99b3acf15e19",
@@ -1207,8 +1207,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 79.53,
-      "latency": 22.57
+      "outputSpeed": 76,
+      "latency": 21.19
     },
     {
       "id": "13358187-4584-479c-ab43-5bcdf8f297a4",
@@ -1243,8 +1243,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 97.63,
-      "latency": 1.75
+      "outputSpeed": 95,
+      "latency": 1.48
     },
     {
       "id": "1479f50b-d37f-4b55-bb8b-4212a15042eb",
@@ -1308,15 +1308,15 @@
       "creatorId": "64ff7f06-c6fb-42ea-ba24-9cd103ab2d61",
       "releaseDate": "2026-08-06",
       "reasoning": false,
-      "intelligence": 14.2,
+      "intelligence": 14,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.3347,
+      "costPerTask": 1.33,
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 105.09,
-      "latency": 2.32
+      "outputSpeed": 96,
+      "latency": 2.39
     },
     {
       "id": "16149b9c-a1e9-4669-a5cb-ff3c00d78f89",
@@ -1333,8 +1333,8 @@
       "inputPrice": 0.07,
       "outputPrice": 0.3,
       "blendedPrice": 0.1275,
-      "outputSpeed": 171.61,
-      "latency": 1.19
+      "outputSpeed": 181,
+      "latency": 1.23
     },
     {
       "id": "169e47f5-3d4d-4ad4-8f8b-ab46f0c73f67",
@@ -1351,8 +1351,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.4,
       "blendedPrice": 0.825,
-      "outputSpeed": 24.79,
-      "latency": 12.32
+      "outputSpeed": 24,
+      "latency": 12.29
     },
     {
       "id": "16c5b637-8bce-4252-81f2-1b87a36a4e4c",
@@ -1369,8 +1369,8 @@
       "inputPrice": 2,
       "outputPrice": 8,
       "blendedPrice": 3.5,
-      "outputSpeed": 125.38,
-      "latency": 4.56
+      "outputSpeed": 123,
+      "latency": 4.68
     },
     {
       "id": "16f2578b-1b28-4be3-b371-700c2677bcd6",
@@ -1398,15 +1398,15 @@
       "creatorId": "ce2e2e8b-7a22-4020-98ec-8ef71000dd42",
       "releaseDate": "2026-11-30",
       "reasoning": false,
-      "intelligence": 40.4,
+      "intelligence": 40,
       "coding": null,
       "agentic": null,
-      "costPerTask": 2.5331,
+      "costPerTask": 2.53,
       "inputPrice": 1,
       "outputPrice": 2.7,
       "blendedPrice": 1.425,
-      "outputSpeed": 109.13,
-      "latency": 2.5,
+      "outputSpeed": 107,
+      "latency": 2.51,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
@@ -1438,15 +1438,15 @@
       "creatorId": "7d59f244-cf07-4d56-8f28-e1f1379f31c8",
       "releaseDate": "2026-10-07",
       "reasoning": false,
-      "intelligence": 23.1,
+      "intelligence": 23,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.131,
+      "costPerTask": 0.13,
       "inputPrice": 0.11,
       "outputPrice": 0.33,
       "blendedPrice": 0.165,
-      "outputSpeed": 141.1,
-      "latency": 2.44
+      "outputSpeed": 138,
+      "latency": 2.37
     },
     {
       "id": "18721247-4e56-4cf7-9a9d-c71cc60c0961",
@@ -1456,7 +1456,7 @@
       "creatorId": "45157c16-fcbb-4110-b20f-7bca754b6554",
       "releaseDate": "2026-08-12",
       "reasoning": false,
-      "intelligence": 7.6,
+      "intelligence": 8,
       "coding": null,
       "agentic": null,
       "costPerTask": null,
@@ -1492,15 +1492,15 @@
       "creatorId": "67437eb6-7dc1-4e93-befd-22c8b8ec2065",
       "releaseDate": "2026-08-26",
       "reasoning": false,
-      "intelligence": 27.7,
+      "intelligence": 28,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.5833,
+      "costPerTask": 0.58,
       "inputPrice": 0.15,
       "outputPrice": 0.5,
       "blendedPrice": 0.2375,
-      "outputSpeed": 52.75,
-      "latency": 3.13
+      "outputSpeed": 54,
+      "latency": 2.84
     },
     {
       "id": "19813eb2-460a-475c-af65-810bb8660fec",
@@ -1510,15 +1510,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-22",
       "reasoning": false,
-      "intelligence": 23.5,
+      "intelligence": 23,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.1041,
+      "costPerTask": 0.1,
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 126.22,
-      "latency": 15.46
+      "outputSpeed": 126,
+      "latency": 15.15
     },
     {
       "id": "198b717f-42c8-4ab7-a699-ae9373d669d3",
@@ -1532,11 +1532,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.425,
+      "inputPrice": 0.42,
       "outputPrice": 1.34,
-      "blendedPrice": 0.65375,
-      "outputSpeed": 107.82,
-      "latency": 2.64
+      "blendedPrice": 0.65,
+      "outputSpeed": 99,
+      "latency": 2.78
     },
     {
       "id": "1a8ba535-df18-459b-ad40-3199191296d7",
@@ -1571,8 +1571,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.3,
       "blendedPrice": 0.15000000000000002,
-      "outputSpeed": 113.79,
-      "latency": 4.05
+      "outputSpeed": 100,
+      "latency": 3.84
     },
     {
       "id": "1b05e346-e86a-4a20-8feb-7da8c65a99aa",
@@ -1661,8 +1661,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.4,
       "blendedPrice": 0.17500000000000002,
-      "outputSpeed": 257.58,
-      "latency": 0.36
+      "outputSpeed": 262,
+      "latency": 0.35
     },
     {
       "id": "1dcea4f7-7e8b-49f8-abe2-5860ff9f349e",
@@ -1690,14 +1690,14 @@
       "creatorId": "671d3708-c407-4b8f-b350-f728e4689d26",
       "releaseDate": "2026-06-09",
       "reasoning": false,
-      "intelligence": 3.4,
+      "intelligence": 3,
       "coding": null,
       "agentic": null,
       "costPerTask": 0,
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 252.78,
+      "outputSpeed": 254,
       "latency": 0.55
     },
     {
@@ -1733,8 +1733,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 80,
-      "latency": 40.62
+      "outputSpeed": 76,
+      "latency": 39.72
     },
     {
       "id": "1f05af98-1ec6-4506-a0b8-57a8c9b63878",
@@ -1762,15 +1762,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-03",
       "reasoning": false,
-      "intelligence": 55.4,
+      "intelligence": 55,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.6589,
+      "costPerTask": 3.66,
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 48.18,
-      "latency": 85.55
+      "outputSpeed": 44,
+      "latency": 90.26
     },
     {
       "id": "1f6478c9-3e22-4586-adbe-841782859677",
@@ -1837,12 +1837,12 @@
       "intelligence": 30,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.1586,
+      "costPerTask": 0.16,
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 218.04,
-      "latency": 19.6
+      "outputSpeed": 217,
+      "latency": 19.97
     },
     {
       "id": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
@@ -1852,15 +1852,15 @@
       "creatorId": "a1e3ddcf-d3e4-44a5-9e8f-029a69850875",
       "releaseDate": "2026-09-21",
       "reasoning": false,
-      "intelligence": 31.1,
+      "intelligence": 31,
       "coding": null,
       "agentic": null,
-      "costPerTask": 2.9222,
+      "costPerTask": 2.92,
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 74.76,
-      "latency": 8.41
+      "outputSpeed": 79,
+      "latency": 7.33
     },
     {
       "id": "20928ba9-3a3f-415f-9519-b84ff64ecf34",
@@ -1877,8 +1877,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 77.31,
-      "latency": 2.91
+      "outputSpeed": 72,
+      "latency": 2.68
     },
     {
       "id": "20da3b31-fc0a-4359-abec-d59367bf1d9f",
@@ -1895,8 +1895,8 @@
       "inputPrice": 0.17,
       "outputPrice": 0.25,
       "blendedPrice": 0.19,
-      "outputSpeed": 117.23,
-      "latency": 1.31
+      "outputSpeed": 125,
+      "latency": 1.07
     },
     {
       "id": "217b34ec-5920-4fc1-8886-6a70a324837d",
@@ -1913,7 +1913,7 @@
       "inputPrice": 0.15,
       "outputPrice": 0.2,
       "blendedPrice": 0.16249999999999998,
-      "outputSpeed": 101.73,
+      "outputSpeed": 102,
       "latency": 0.42
     },
     {
@@ -1931,8 +1931,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.5,
       "blendedPrice": 0.85,
-      "outputSpeed": 205.02,
-      "latency": 11.11
+      "outputSpeed": 224,
+      "latency": 9.35
     },
     {
       "id": "222fb320-6e55-4672-846a-b6d5a24a45f4",
@@ -1949,8 +1949,8 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 100.39,
-      "latency": 1.44
+      "outputSpeed": 85,
+      "latency": 1.77
     },
     {
       "id": "2236df45-0699-40d1-b5cc-69ee345d2257",
@@ -1967,8 +1967,8 @@
       "inputPrice": 0.4,
       "outputPrice": 3.2,
       "blendedPrice": 1.1,
-      "outputSpeed": 105.11,
-      "latency": 4.42
+      "outputSpeed": 111,
+      "latency": 4.45
     },
     {
       "id": "22d09131-343b-4adf-8760-533e20a2155f",
@@ -1982,9 +1982,9 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.112,
-      "outputPrice": 0.224,
-      "blendedPrice": 0.14,
+      "inputPrice": 0.11,
+      "outputPrice": 0.22,
+      "blendedPrice": 0.1375,
       "outputSpeed": null,
       "latency": null
     },
@@ -2039,8 +2039,8 @@
       "inputPrice": 0.05,
       "outputPrice": 0.2,
       "blendedPrice": 0.08750000000000001,
-      "outputSpeed": 169.51,
-      "latency": 0.84
+      "outputSpeed": 166,
+      "latency": 0.85
     },
     {
       "id": "23c86e4a-c769-43c0-a056-79e3cd15834f",
@@ -2057,8 +2057,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 105.18,
-      "latency": 134.15
+      "outputSpeed": 101,
+      "latency": 147.65
     },
     {
       "id": "2443ac9e-a3db-423d-accb-8963f6fb0a53",
@@ -2122,15 +2122,15 @@
       "creatorId": "5147c8b4-61d5-4070-9324-8adf8aa144c2",
       "releaseDate": "2026-09-21",
       "reasoning": false,
-      "intelligence": 29.9,
+      "intelligence": 30,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.2572,
-      "inputPrice": 0.435,
+      "costPerTask": 0.26,
+      "inputPrice": 0.43,
       "outputPrice": 0.87,
-      "blendedPrice": 0.54375,
-      "outputSpeed": 45.76,
-      "latency": 4.13,
+      "blendedPrice": 0.54,
+      "outputSpeed": 48,
+      "latency": 4.12,
       "dimensions": {
         "pillars": {
           "coding": 29.66,
@@ -2164,8 +2164,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 62.94,
-      "latency": 7.53
+      "outputSpeed": 59,
+      "latency": 6.86
     },
     {
       "id": "26614164-6840-4e17-a65a-2deb2fe7e87b",
@@ -2182,8 +2182,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 72.22,
-      "latency": 17.21
+      "outputSpeed": 67,
+      "latency": 15.97
     },
     {
       "id": "268525e2-f873-4178-bc07-e6a0ee1f002d",
@@ -2193,15 +2193,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-09-28",
       "reasoning": false,
-      "intelligence": 41.5,
+      "intelligence": 41,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.6361,
+      "costPerTask": 1.64,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 132.38,
-      "latency": 10.97
+      "outputSpeed": 133,
+      "latency": 10.07
     },
     {
       "id": "2698f6c6-e436-47ce-a583-dbc25596c571",
@@ -2218,8 +2218,8 @@
       "inputPrice": 0.1,
       "outputPrice": 1.1,
       "blendedPrice": 0.35000000000000003,
-      "outputSpeed": 103.95,
-      "latency": 1.07
+      "outputSpeed": 103,
+      "latency": 1.08
     },
     {
       "id": "26c0b5df-efa7-470f-a65e-2d883329e493",
@@ -2254,8 +2254,8 @@
       "inputPrice": 2,
       "outputPrice": 12,
       "blendedPrice": 4.5,
-      "outputSpeed": 93.16,
-      "latency": 2.97
+      "outputSpeed": 83,
+      "latency": 2.73
     },
     {
       "id": "27202e5f-c82d-4710-92e9-4317877d4883",
@@ -2272,8 +2272,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 126.37,
-      "latency": 17.6
+      "outputSpeed": 120,
+      "latency": 15.68
     },
     {
       "id": "272f5f03-aea9-4675-a244-2b753b618cdf",
@@ -2283,15 +2283,15 @@
       "creatorId": "a1e3ddcf-d3e4-44a5-9e8f-029a69850875",
       "releaseDate": "2026-09-21",
       "reasoning": false,
-      "intelligence": 35.2,
+      "intelligence": 35,
       "coding": null,
       "agentic": null,
-      "costPerTask": 6.1836,
+      "costPerTask": 6.18,
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 80.18,
-      "latency": 29.64
+      "outputSpeed": 85,
+      "latency": 30.45
     },
     {
       "id": "272ff333-442f-4169-a804-ac9177bc99d7",
@@ -2322,12 +2322,12 @@
       "intelligence": 19,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.291,
+      "costPerTask": 1.29,
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 94.62,
-      "latency": 1.76
+      "outputSpeed": 91,
+      "latency": 1.53
     },
     {
       "id": "27b24366-fd1a-44b7-8011-e24d7501318d",
@@ -2337,15 +2337,15 @@
       "creatorId": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
       "releaseDate": "2026-10-29",
       "reasoning": false,
-      "intelligence": 23.1,
+      "intelligence": 23,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.4121,
+      "costPerTask": 1.41,
       "inputPrice": 0.7,
       "outputPrice": 2.1,
       "blendedPrice": 1.0499999999999998,
-      "outputSpeed": 82.68,
-      "latency": 4.36
+      "outputSpeed": 82,
+      "latency": 5.44
     },
     {
       "id": "27c326a6-ec9b-415f-a29e-b1f4927484dc",
@@ -2355,15 +2355,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-11-17",
       "reasoning": false,
-      "intelligence": 55.6,
+      "intelligence": 56,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.648,
+      "costPerTask": 0.65,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 62.61,
-      "latency": 46.42
+      "outputSpeed": 63,
+      "latency": 48.53
     },
     {
       "id": "291a510a-dcc0-40df-8a80-b3aa31900a6c",
@@ -2416,8 +2416,8 @@
       "inputPrice": 0.25,
       "outputPrice": 2,
       "blendedPrice": 0.6875,
-      "outputSpeed": 93.77,
-      "latency": 49.57
+      "outputSpeed": 89,
+      "latency": 54.98
     },
     {
       "id": "29976311-665a-4b2f-ac72-557c33e0758e",
@@ -2427,14 +2427,14 @@
       "creatorId": "0c303112-430d-4367-a484-51defaa2e166",
       "releaseDate": "2026-08-11",
       "reasoning": false,
-      "intelligence": 5.5,
+      "intelligence": 6,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.2377,
+      "costPerTask": 0.24,
       "inputPrice": 0.06,
       "outputPrice": 0.2,
       "blendedPrice": 0.095,
-      "outputSpeed": 302.46,
+      "outputSpeed": 302,
       "latency": 0.77
     },
     {
@@ -2499,15 +2499,15 @@
       "creatorId": "5b1886c4-43ba-4007-b840-9d21a2b7d42c",
       "releaseDate": "2026-10-27",
       "reasoning": false,
-      "intelligence": 1.7,
+      "intelligence": 2,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.1237,
+      "costPerTask": 0.12,
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 336.9,
-      "latency": 0.44
+      "outputSpeed": 333,
+      "latency": 0.5
     },
     {
       "id": "2ba1a8f6-e052-4a33-b178-4db1e86157e4",
@@ -2517,15 +2517,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-11-18",
       "reasoning": false,
-      "intelligence": 54.9,
+      "intelligence": 55,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.9046,
+      "costPerTask": 1.9,
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 98.66,
-      "latency": 24.68
+      "outputSpeed": 96,
+      "latency": 24.35
     },
     {
       "id": "2bb84433-f38e-4edc-9b65-4d7b1f473db9",
@@ -2560,8 +2560,8 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 31.73,
-      "latency": 2.56
+      "outputSpeed": 30,
+      "latency": 2.67
     },
     {
       "id": "2c4394a2-b443-470a-908e-5c4a271b780c",
@@ -2578,8 +2578,8 @@
       "inputPrice": 0.07,
       "outputPrice": 0.4,
       "blendedPrice": 0.15250000000000002,
-      "outputSpeed": 144.75,
-      "latency": 2.18
+      "outputSpeed": 145,
+      "latency": 1.98
     },
     {
       "id": "2cd04201-2b6e-47ef-853e-7601f705f2a8",
@@ -2596,8 +2596,8 @@
       "inputPrice": 0.08,
       "outputPrice": 0.32,
       "blendedPrice": 0.14,
-      "outputSpeed": 21.73,
-      "latency": 0.51
+      "outputSpeed": 22,
+      "latency": 0.6
     },
     {
       "id": "2cff73da-4855-403c-afc9-5540feadcc15",
@@ -2647,11 +2647,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.135,
+      "inputPrice": 0.14,
       "outputPrice": 0.2,
-      "blendedPrice": 0.15125,
-      "outputSpeed": 81.12,
-      "latency": 2.42
+      "blendedPrice": 0.15500000000000003,
+      "outputSpeed": 83,
+      "latency": 2.51
     },
     {
       "id": "2dad8957-4c16-4e74-bf2d-8b21514e0ae9",
@@ -2704,8 +2704,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 55.58,
-      "latency": 1.32
+      "outputSpeed": 56,
+      "latency": 1.38
     },
     {
       "id": "2e46d2fd-eb2b-42b9-9fe4-be50630fe870",
@@ -2740,7 +2740,7 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 69.86,
+      "outputSpeed": 72,
       "latency": 2.11
     },
     {
@@ -2758,8 +2758,8 @@
       "inputPrice": 0.06,
       "outputPrice": 0.23,
       "blendedPrice": 0.10250000000000001,
-      "outputSpeed": 138.45,
-      "latency": 3.6
+      "outputSpeed": 145,
+      "latency": 3.48
     },
     {
       "id": "2e9ff877-fd2c-4ce7-b631-7ca1bdb6d13e",
@@ -2769,15 +2769,15 @@
       "creatorId": "671d3708-c407-4b8f-b350-f728e4689d26",
       "releaseDate": "2026-05-20",
       "reasoning": false,
-      "intelligence": 6.2,
+      "intelligence": 6,
       "coding": null,
       "agentic": null,
       "costPerTask": 0,
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 193.88,
-      "latency": 0.89
+      "outputSpeed": 186,
+      "latency": 0.88
     },
     {
       "id": "2f339a97-9a0d-499a-9cb5-e0db665bfa25",
@@ -2787,15 +2787,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-03",
       "reasoning": false,
-      "intelligence": 56.9,
+      "intelligence": 57,
       "coding": null,
       "agentic": null,
-      "costPerTask": 6.2447,
+      "costPerTask": 6.24,
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 48.76,
-      "latency": 178.96
+      "outputSpeed": 45,
+      "latency": 198.97
     },
     {
       "id": "2f3c4dc9-a450-4303-8697-0237257cf08f",
@@ -2805,15 +2805,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-09-22",
       "reasoning": false,
-      "intelligence": 59.1,
+      "intelligence": 59,
       "coding": null,
       "agentic": null,
-      "costPerTask": 10.0364,
+      "costPerTask": 10.04,
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 114.99,
-      "latency": 359.18,
+      "outputSpeed": 115,
+      "latency": 348.33,
       "dimensions": {
         "pillars": {
           "coding": 52.99,
@@ -2865,8 +2865,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 74.96,
-      "latency": 0.92
+      "outputSpeed": 72,
+      "latency": 1.15
     },
     {
       "id": "2ffa7571-fa78-453a-b589-9aa3fac702d2",
@@ -2937,8 +2937,8 @@
       "inputPrice": 0.6,
       "outputPrice": 3.6,
       "blendedPrice": 1.35,
-      "outputSpeed": 44.89,
-      "latency": 2.52
+      "outputSpeed": 46,
+      "latency": 2.54
     },
     {
       "id": "313e14b6-909f-43d2-b795-49c825dc1e21",
@@ -2991,8 +2991,8 @@
       "inputPrice": 0.22,
       "outputPrice": 0.88,
       "blendedPrice": 0.385,
-      "outputSpeed": 49.72,
-      "latency": 2.87
+      "outputSpeed": 50,
+      "latency": 2.65
     },
     {
       "id": "338216fb-62c2-48f1-898a-9166d12fb35e",
@@ -3081,8 +3081,8 @@
       "inputPrice": 0.035,
       "outputPrice": 0.14,
       "blendedPrice": 0.061250000000000006,
-      "outputSpeed": 217.72,
-      "latency": 1.29
+      "outputSpeed": 225,
+      "latency": 1.3
     },
     {
       "id": "34ef2b5c-3df3-437e-b9c5-81346f8c14a8",
@@ -3110,15 +3110,15 @@
       "creatorId": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
       "releaseDate": "2026-10-06",
       "reasoning": false,
-      "intelligence": 25.2,
+      "intelligence": 25,
       "coding": null,
       "agentic": null,
-      "costPerTask": 4.2089,
+      "costPerTask": 4.21,
       "inputPrice": 0.7,
       "outputPrice": 2.1,
       "blendedPrice": 1.0499999999999998,
-      "outputSpeed": 93.92,
-      "latency": 3.01
+      "outputSpeed": 85,
+      "latency": 5.18
     },
     {
       "id": "352f834f-a03c-4117-8a29-c3ccd8a568ce",
@@ -3167,12 +3167,12 @@
       "intelligence": 10,
       "coding": null,
       "agentic": null,
-      "costPerTask": 4.6287,
+      "costPerTask": 4.63,
       "inputPrice": 0.5,
       "outputPrice": 3,
       "blendedPrice": 1.125,
-      "outputSpeed": 56.31,
-      "latency": 4.71
+      "outputSpeed": 56,
+      "latency": 4.64
     },
     {
       "id": "35d602fc-b8b8-4698-9f4d-f2ce11ca50e4",
@@ -3200,15 +3200,15 @@
       "creatorId": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
       "releaseDate": "2026-10-15",
       "reasoning": false,
-      "intelligence": 24.9,
+      "intelligence": 25,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.7657,
+      "costPerTask": 1.77,
       "inputPrice": 1.25,
       "outputPrice": 4.25,
       "blendedPrice": 2,
-      "outputSpeed": 202.84,
-      "latency": 1.08
+      "outputSpeed": 199,
+      "latency": 1.04
     },
     {
       "id": "36667da0-9222-4967-adbb-f7efa15ad213",
@@ -3218,15 +3218,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-22",
       "reasoning": false,
-      "intelligence": 18.5,
+      "intelligence": 18,
       "coding": null,
       "agentic": null,
       "costPerTask": 0.0422,
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 118.3,
-      "latency": 4.68
+      "outputSpeed": 122,
+      "latency": 4.72
     },
     {
       "id": "369329e4-629f-425d-975a-e8980aec2965",
@@ -3261,8 +3261,8 @@
       "inputPrice": 0.05,
       "outputPrice": 0.22,
       "blendedPrice": 0.0925,
-      "outputSpeed": 148.55,
-      "latency": 1.03
+      "outputSpeed": 152,
+      "latency": 1.04
     },
     {
       "id": "385376b1-9815-47dd-83cc-85aac34f247d",
@@ -3290,15 +3290,15 @@
       "creatorId": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
       "releaseDate": "2026-10-12",
       "reasoning": false,
-      "intelligence": 40.5,
+      "intelligence": 41,
       "coding": null,
       "agentic": null,
-      "costPerTask": 4.5605,
+      "costPerTask": 4.56,
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 80.78,
-      "latency": 14.19,
+      "outputSpeed": 82,
+      "latency": 13.63,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "38a98e3d-779b-49ec-b005-230a3a72088a",
@@ -3320,8 +3320,8 @@
       "inputPrice": 0.75,
       "outputPrice": 4.5,
       "blendedPrice": 1.6875,
-      "outputSpeed": 143.93,
-      "latency": 6.08
+      "outputSpeed": 144,
+      "latency": 5.06
     },
     {
       "id": "39b64e04-7a69-4aa2-9e2e-fe38c24681ec",
@@ -3356,8 +3356,8 @@
       "inputPrice": 0.6,
       "outputPrice": 3.6,
       "blendedPrice": 1.35,
-      "outputSpeed": 38.39,
-      "latency": 12.09
+      "outputSpeed": 32,
+      "latency": 13.49
     },
     {
       "id": "3b5ba264-ad25-429b-a460-4d8698205f0d",
@@ -3392,8 +3392,8 @@
       "inputPrice": 2,
       "outputPrice": 8,
       "blendedPrice": 3.5,
-      "outputSpeed": 120.63,
-      "latency": 3.7
+      "outputSpeed": 122,
+      "latency": 5.61
     },
     {
       "id": "3b7de71c-e034-4591-8ca6-6b6be2fa471f",
@@ -3403,15 +3403,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-09-01",
       "reasoning": false,
-      "intelligence": 43.2,
+      "intelligence": 43,
       "coding": null,
       "agentic": null,
-      "costPerTask": 5.5643,
+      "costPerTask": 5.56,
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 83.82,
-      "latency": 6.12
+      "outputSpeed": 79,
+      "latency": 4.64
     },
     {
       "id": "3b84fee3-b70a-41bc-819e-5fbdef9a0042",
@@ -3421,15 +3421,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-29",
       "reasoning": false,
-      "intelligence": 50.3,
+      "intelligence": 50,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.591,
+      "costPerTask": 0.59,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 50.2,
-      "latency": 27.89
+      "outputSpeed": 45,
+      "latency": 33.41
     },
     {
       "id": "3bc32f13-5afa-4e28-bce1-10e57376686b",
@@ -3446,8 +3446,8 @@
       "inputPrice": 2.5,
       "outputPrice": 10,
       "blendedPrice": 4.375,
-      "outputSpeed": 66.09,
-      "latency": 4.57
+      "outputSpeed": 63,
+      "latency": 4.74
     },
     {
       "id": "3c5289e5-1c62-434c-bc44-c51c39f640a1",
@@ -3551,11 +3551,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.135,
+      "inputPrice": 0.14,
       "outputPrice": 0.55,
-      "blendedPrice": 0.23875000000000002,
-      "outputSpeed": 111.97,
-      "latency": 0.36
+      "blendedPrice": 0.24250000000000002,
+      "outputSpeed": 113,
+      "latency": 0.38
     },
     {
       "id": "3e87c73e-a257-495e-9730-367a66229811",
@@ -3565,15 +3565,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-09-01",
       "reasoning": false,
-      "intelligence": 49.3,
+      "intelligence": 49,
       "coding": null,
       "agentic": null,
-      "costPerTask": 12.994,
+      "costPerTask": 12.99,
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 87.98,
-      "latency": 158.85
+      "outputSpeed": 85,
+      "latency": 166.03
     },
     {
       "id": "3edcb2ed-6981-4f88-a556-563f7f8f00aa",
@@ -3590,8 +3590,8 @@
       "inputPrice": 0.45,
       "outputPrice": 0.7,
       "blendedPrice": 0.5125,
-      "outputSpeed": 62.74,
-      "latency": 0.66
+      "outputSpeed": 61,
+      "latency": 0.73
     },
     {
       "id": "3ef6db79-1dfa-4780-8c4b-affe2740d9ac",
@@ -3619,15 +3619,15 @@
       "creatorId": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
       "releaseDate": "2026-03-16",
       "reasoning": false,
-      "intelligence": 4.3,
+      "intelligence": 4,
       "coding": null,
       "agentic": null,
       "costPerTask": 0.0399,
       "inputPrice": 0.15,
       "outputPrice": 0.6,
       "blendedPrice": 0.26249999999999996,
-      "outputSpeed": 146.05,
-      "latency": 2.63
+      "outputSpeed": 140,
+      "latency": 2.77
     },
     {
       "id": "405e2235-0925-4634-a3c7-fbd5f6394bc0",
@@ -3662,8 +3662,8 @@
       "inputPrice": 1,
       "outputPrice": 3.2,
       "blendedPrice": 1.55,
-      "outputSpeed": 74.55,
-      "latency": 2.22
+      "outputSpeed": 73,
+      "latency": 1.89
     },
     {
       "id": "4077490a-bbfb-404e-979a-a97a20e3b5de",
@@ -3680,8 +3680,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 62.14,
-      "latency": 1.1
+      "outputSpeed": 58,
+      "latency": 1.19
     },
     {
       "id": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
@@ -3691,15 +3691,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-10-07",
       "reasoning": false,
-      "intelligence": 34.6,
+      "intelligence": 35,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.2484,
+      "costPerTask": 0.25,
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 225.28,
-      "latency": 46.48
+      "outputSpeed": 224,
+      "latency": 45.23
     },
     {
       "id": "41f73c27-880c-4f30-8b07-9999ce89a4ae",
@@ -3745,15 +3745,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-07-09",
       "reasoning": false,
-      "intelligence": 23.8,
+      "intelligence": 24,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.3313,
+      "costPerTask": 0.33,
       "inputPrice": 0.2,
       "outputPrice": 1.2,
       "blendedPrice": 0.45,
-      "outputSpeed": 102.88,
-      "latency": 63.35
+      "outputSpeed": 93,
+      "latency": 74.9
     },
     {
       "id": "42908ae3-d3bd-4934-be19-fbff93d3fde8",
@@ -3763,15 +3763,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-10-07",
       "reasoning": false,
-      "intelligence": 18.6,
+      "intelligence": 19,
       "coding": null,
       "agentic": null,
       "costPerTask": 0.0438,
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 205.42,
-      "latency": 6.08
+      "outputSpeed": 207,
+      "latency": 5.81
     },
     {
       "id": "43098bd0-77ca-408b-b698-9d60b1d1c3b8",
@@ -3896,8 +3896,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 49.19,
-      "latency": 2.19
+      "outputSpeed": 46,
+      "latency": 2.29
     },
     {
       "id": "43da3718-3d6e-40dd-901a-05664179ff7f",
@@ -3914,8 +3914,8 @@
       "inputPrice": 0.075,
       "outputPrice": 0.2,
       "blendedPrice": 0.10625,
-      "outputSpeed": 34.83,
-      "latency": 0.49
+      "outputSpeed": 36,
+      "latency": 2.49
     },
     {
       "id": "43fc5506-c5ed-4dee-9b85-962bf7ae3986",
@@ -3929,11 +3929,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.285,
+      "inputPrice": 0.29,
       "outputPrice": 0.57,
-      "blendedPrice": 0.35624999999999996,
-      "outputSpeed": 33.07,
-      "latency": 1.3
+      "blendedPrice": 0.36,
+      "outputSpeed": 29,
+      "latency": 1.27
     },
     {
       "id": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
@@ -3943,15 +3943,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-09-22",
       "reasoning": false,
-      "intelligence": 34.8,
+      "intelligence": 35,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.9755,
+      "costPerTask": 0.98,
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 104.43,
-      "latency": 5.11
+      "outputSpeed": 104,
+      "latency": 4.73
     },
     {
       "id": "441734a9-8901-4850-9bae-b474c370291f",
@@ -3968,8 +3968,8 @@
       "inputPrice": 0.57,
       "outputPrice": 2.3,
       "blendedPrice": 1.0025,
-      "outputSpeed": 107.78,
-      "latency": 1.09
+      "outputSpeed": 105,
+      "latency": 1.08
     },
     {
       "id": "444cdb1e-bab8-42cd-938c-b2d7a93e2da1",
@@ -4040,7 +4040,7 @@
       "inputPrice": 0.12,
       "outputPrice": 0.24,
       "blendedPrice": 0.15,
-      "outputSpeed": 51.82,
+      "outputSpeed": 49,
       "latency": 0.64
     },
     {
@@ -4058,8 +4058,8 @@
       "inputPrice": 0.042,
       "outputPrice": 0.17,
       "blendedPrice": 0.07400000000000001,
-      "outputSpeed": 159.29,
-      "latency": 2.33
+      "outputSpeed": 152,
+      "latency": 2.35
     },
     {
       "id": "45c87531-2d57-48e0-8012-202cd636189e",
@@ -4112,8 +4112,8 @@
       "inputPrice": 0.25,
       "outputPrice": 2,
       "blendedPrice": 0.6875,
-      "outputSpeed": 121.8,
-      "latency": 3.62
+      "outputSpeed": 116,
+      "latency": 3.61
     },
     {
       "id": "46f11cdf-1725-4abb-b39b-bd6bd948149c",
@@ -4145,9 +4145,9 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.348,
-      "outputPrice": 0.696,
-      "blendedPrice": 0.435,
+      "inputPrice": 0.35,
+      "outputPrice": 0.7,
+      "blendedPrice": 0.43749999999999994,
       "outputSpeed": null,
       "latency": null
     },
@@ -4202,8 +4202,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 108.42,
-      "latency": 40.84
+      "outputSpeed": 99,
+      "latency": 38.3
     },
     {
       "id": "48e6f735-f2bc-418f-b99f-3dc5a0ddda77",
@@ -4213,15 +4213,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-09-30",
       "reasoning": false,
-      "intelligence": 47.7,
+      "intelligence": 48,
       "coding": null,
       "agentic": null,
-      "costPerTask": 8.6292,
+      "costPerTask": 8.63,
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 72.81,
-      "latency": 8.51
+      "outputSpeed": 74,
+      "latency": 7.93
     },
     {
       "id": "4928e950-7f37-4475-b0dc-c5bad781a321",
@@ -4238,8 +4238,8 @@
       "inputPrice": 0.5,
       "outputPrice": 1.5,
       "blendedPrice": 0.75,
-      "outputSpeed": 78.06,
-      "latency": 2.58
+      "outputSpeed": 71,
+      "latency": 3.04
     },
     {
       "id": "493f6a1e-7717-4e98-9d6f-548b92c4702d",
@@ -4256,8 +4256,8 @@
       "inputPrice": 2.5,
       "outputPrice": 15,
       "blendedPrice": 5.625,
-      "outputSpeed": 74.78,
-      "latency": 1.8
+      "outputSpeed": 68,
+      "latency": 1.79
     },
     {
       "id": "498862c3-f9ac-49d2-852f-16a02bb0c38f",
@@ -4274,8 +4274,8 @@
       "inputPrice": 1.75,
       "outputPrice": 14,
       "blendedPrice": 4.8125,
-      "outputSpeed": 72.07,
-      "latency": 66.58
+      "outputSpeed": 69,
+      "latency": 73.03
     },
     {
       "id": "49e70a38-4ac1-4659-b490-09b2c7ff21d6",
@@ -4364,8 +4364,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 47.81,
-      "latency": 4.36
+      "outputSpeed": 46,
+      "latency": 4.19
     },
     {
       "id": "4c111fbc-d13a-42b4-858c-1dc17fe3c1d1",
@@ -4393,7 +4393,7 @@
       "creatorId": "c1c9377c-4745-4762-94b7-88c045ccda28",
       "releaseDate": "2026-10-25",
       "reasoning": false,
-      "intelligence": 20.4,
+      "intelligence": 20,
       "coding": null,
       "agentic": null,
       "costPerTask": null,
@@ -4436,8 +4436,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 115.15,
-      "latency": 26.08
+      "outputSpeed": 103,
+      "latency": 30.34
     },
     {
       "id": "5016ea75-7b0e-4737-a7e6-1062c6d90fd4",
@@ -4454,8 +4454,8 @@
       "inputPrice": 1.5,
       "outputPrice": 9,
       "blendedPrice": 3.375,
-      "outputSpeed": 165.32,
-      "latency": 8.03
+      "outputSpeed": 162,
+      "latency": 7.73
     },
     {
       "id": "504412c2-2ada-499b-aebf-7e0a35c9d286",
@@ -4508,8 +4508,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.4,
       "blendedPrice": 0.825,
-      "outputSpeed": 20.69,
-      "latency": 12.47
+      "outputSpeed": 19,
+      "latency": 12.3
     },
     {
       "id": "50f92d5f-f413-4c97-8dab-331101622a28",
@@ -4537,15 +4537,15 @@
       "creatorId": "0a177021-87dd-4250-9a37-f01df196bfe0",
       "releaseDate": "2026-07-16",
       "reasoning": false,
-      "intelligence": 17.4,
+      "intelligence": 17,
       "coding": null,
       "agentic": null,
-      "costPerTask": 2.3688,
+      "costPerTask": 2.37,
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 38.43,
-      "latency": 5.32
+      "outputSpeed": 36,
+      "latency": 4.91
     },
     {
       "id": "515852e7-ba9c-4571-8cf9-82ad6b45f22f",
@@ -4580,8 +4580,8 @@
       "inputPrice": 0.35,
       "outputPrice": 0.6,
       "blendedPrice": 0.4125,
-      "outputSpeed": 43.05,
-      "latency": 1.29
+      "outputSpeed": 43,
+      "latency": 1.18
     },
     {
       "id": "523125f4-a1da-4990-9abd-dd08a069100e",
@@ -4634,8 +4634,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 119.48,
-      "latency": 6.89
+      "outputSpeed": 111,
+      "latency": 7.01
     },
     {
       "id": "5303601c-8133-4f52-bc4e-5241ee6b3c10",
@@ -4670,8 +4670,8 @@
       "inputPrice": 2.5,
       "outputPrice": 15,
       "blendedPrice": 5.625,
-      "outputSpeed": 72.75,
-      "latency": 3.28
+      "outputSpeed": 66,
+      "latency": 3.27
     },
     {
       "id": "539ed227-38f4-4bea-a015-117057c14b18",
@@ -4681,10 +4681,10 @@
       "creatorId": "4df238a9-d4fd-4cf2-ab1e-d12956c41f9b",
       "releaseDate": "2026-10-22",
       "reasoning": false,
-      "intelligence": 29.7,
+      "intelligence": 30,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.1851,
+      "costPerTask": 3.19,
       "inputPrice": 0.3,
       "outputPrice": 0.9,
       "blendedPrice": 0.44999999999999996,
@@ -4699,7 +4699,7 @@
       "creatorId": "8b8b84fb-4b24-45be-b9e2-74ed50d00ff7",
       "releaseDate": "2026-09-03",
       "reasoning": false,
-      "intelligence": 13.8,
+      "intelligence": 14,
       "coding": null,
       "agentic": null,
       "costPerTask": null,
@@ -4724,8 +4724,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 53.36,
-      "latency": 40.12
+      "outputSpeed": 51,
+      "latency": 28.48
     },
     {
       "id": "540ebc58-a2d8-4dc9-ba6b-973efa52fab1",
@@ -4778,8 +4778,8 @@
       "inputPrice": 0.8,
       "outputPrice": 3.2,
       "blendedPrice": 1.4000000000000001,
-      "outputSpeed": 107.22,
-      "latency": 2.68
+      "outputSpeed": 103,
+      "latency": 2.67
     },
     {
       "id": "54c7f3fc-7078-442a-b472-e8691257a88c",
@@ -4825,15 +4825,15 @@
       "creatorId": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
       "releaseDate": "2026-10-17",
       "reasoning": false,
-      "intelligence": 18.5,
+      "intelligence": 19,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.4254,
+      "costPerTask": 0.43,
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 155.5,
-      "latency": 0.95
+      "outputSpeed": 153,
+      "latency": 0.96
     },
     {
       "id": "573bbd93-114c-4b71-9ede-a73a7d4bdf84",
@@ -4897,14 +4897,14 @@
       "creatorId": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
       "releaseDate": "2026-08-10",
       "reasoning": false,
-      "intelligence": 6.3,
+      "intelligence": 6,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.1494,
+      "costPerTask": 0.15,
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 93.1,
+      "outputSpeed": 93,
       "latency": 1.19
     },
     {
@@ -4922,8 +4922,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.2,
       "blendedPrice": 0.45,
-      "outputSpeed": 94.9,
-      "latency": 2.88
+      "outputSpeed": 91,
+      "latency": 2.7
     },
     {
       "id": "592572d5-f789-4106-abbc-fadf2206d10b",
@@ -4933,15 +4933,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-11-17",
       "reasoning": false,
-      "intelligence": 61.8,
+      "intelligence": 62,
       "coding": null,
       "agentic": null,
-      "costPerTask": 2.5211,
+      "costPerTask": 2.52,
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 39.21,
-      "latency": 56.31
+      "outputSpeed": 38,
+      "latency": 51.7
     },
     {
       "id": "593f2d23-247b-41c9-a679-cebd225f0a9a",
@@ -4951,15 +4951,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-11-09",
       "reasoning": false,
-      "intelligence": 64.8,
+      "intelligence": 65,
       "coding": null,
       "agentic": null,
-      "costPerTask": 26.5386,
+      "costPerTask": 26.54,
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 109.29,
-      "latency": 217.14,
+      "outputSpeed": 109,
+      "latency": 214.55,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "593f2d23-247b-41c9-a679-cebd225f0a9a",
@@ -4991,15 +4991,15 @@
       "creatorId": "a1e3ddcf-d3e4-44a5-9e8f-029a69850875",
       "releaseDate": "2026-09-21",
       "reasoning": false,
-      "intelligence": 35.4,
+      "intelligence": 35,
       "coding": null,
       "agentic": null,
-      "costPerTask": 7.7715,
+      "costPerTask": 7.77,
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 78.05,
-      "latency": 48.81,
+      "outputSpeed": 80,
+      "latency": 43.67,
       "dimensions": {
         "pillars": {
           "coding": 26.56,
@@ -5044,15 +5044,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-03-03",
       "reasoning": false,
-      "intelligence": 6.2,
+      "intelligence": 6,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.2065,
+      "costPerTask": 0.21,
       "inputPrice": 0.25,
       "outputPrice": 1.5,
       "blendedPrice": 0.5625,
-      "outputSpeed": 280.9,
-      "latency": 7.9
+      "outputSpeed": 281,
+      "latency": 5.72
     },
     {
       "id": "598de97d-029e-47b6-96ec-dbc1e0f9045a",
@@ -5123,8 +5123,8 @@
       "inputPrice": 1.75,
       "outputPrice": 14,
       "blendedPrice": 4.8125,
-      "outputSpeed": 92.35,
-      "latency": 39.04
+      "outputSpeed": 87,
+      "latency": 43.01
     },
     {
       "id": "59e22326-1bca-4432-a5fa-147fbe8854e7",
@@ -5141,8 +5141,8 @@
       "inputPrice": 0.4,
       "outputPrice": 2,
       "blendedPrice": 0.8,
-      "outputSpeed": 37.81,
-      "latency": 5.2
+      "outputSpeed": 39,
+      "latency": 5.08
     },
     {
       "id": "5a088cde-18e2-4dfa-98dd-d283e1c19654",
@@ -5195,8 +5195,8 @@
       "inputPrice": 1.19,
       "outputPrice": 3.74,
       "blendedPrice": 1.8275000000000001,
-      "outputSpeed": 92.11,
-      "latency": 2.14
+      "outputSpeed": 83,
+      "latency": 2.04
     },
     {
       "id": "5ad2f60f-ee05-49fd-85a0-cef69aa7cb7b",
@@ -5242,15 +5242,15 @@
       "creatorId": "0c303112-430d-4367-a484-51defaa2e166",
       "releaseDate": "2026-06-04",
       "reasoning": false,
-      "intelligence": 11.8,
+      "intelligence": 12,
       "coding": null,
       "agentic": null,
-      "costPerTask": 2.5044,
+      "costPerTask": 2.5,
       "inputPrice": 0.55,
       "outputPrice": 2.3,
       "blendedPrice": 0.9875,
-      "outputSpeed": 189.39,
-      "latency": 1.09
+      "outputSpeed": 185,
+      "latency": 1.13
     },
     {
       "id": "5bb1f426-2d64-4d03-99fb-8041ee85c33b",
@@ -5285,8 +5285,8 @@
       "inputPrice": 0.75,
       "outputPrice": 2.95,
       "blendedPrice": 1.3,
-      "outputSpeed": 52.22,
-      "latency": 3.36
+      "outputSpeed": 52,
+      "latency": 3.33
     },
     {
       "id": "5c3dd927-48a3-4f3c-8045-9b135f62dfbb",
@@ -5303,8 +5303,8 @@
       "inputPrice": 0.06,
       "outputPrice": 0.24,
       "blendedPrice": 0.105,
-      "outputSpeed": 138.42,
-      "latency": 1.65
+      "outputSpeed": 131,
+      "latency": 1.64
     },
     {
       "id": "5c6533f3-75a2-4109-b9a9-3623afc6b86a",
@@ -5321,8 +5321,8 @@
       "inputPrice": 0.21,
       "outputPrice": 0.57,
       "blendedPrice": 0.3,
-      "outputSpeed": 37.4,
-      "latency": 6.16
+      "outputSpeed": 37,
+      "latency": 6.17
     },
     {
       "id": "5ca91b0e-0e47-4793-ace9-2ca763106e62",
@@ -5332,7 +5332,7 @@
       "creatorId": "43c8d351-ffad-468c-83d2-26198bbf7c61",
       "releaseDate": "2026-11-17",
       "reasoning": false,
-      "intelligence": 27.9,
+      "intelligence": 28,
       "coding": null,
       "agentic": null,
       "costPerTask": null,
@@ -5375,8 +5375,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 128.78,
-      "latency": 9.76
+      "outputSpeed": 130,
+      "latency": 9.21
     },
     {
       "id": "5d303dc9-c027-401f-9803-4e9aa3331007",
@@ -5393,8 +5393,8 @@
       "inputPrice": 0.17,
       "outputPrice": 0.98,
       "blendedPrice": 0.3725,
-      "outputSpeed": 57.45,
-      "latency": 1.05
+      "outputSpeed": 63,
+      "latency": 1.06
     },
     {
       "id": "5d4acc80-7a88-4e84-bfe7-99071b84e6a4",
@@ -5537,8 +5537,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 63.92,
-      "latency": 3.56
+      "outputSpeed": 58,
+      "latency": 3.6
     },
     {
       "id": "5e8b0d98-a3b4-42b5-93d8-ecb748788754",
@@ -5555,8 +5555,8 @@
       "inputPrice": 1.25,
       "outputPrice": 2.5,
       "blendedPrice": 1.5625,
-      "outputSpeed": 94.51,
-      "latency": 9.18
+      "outputSpeed": 84,
+      "latency": 10.05
     },
     {
       "id": "5e965af0-ca5c-4f47-9ba9-06000508b84a",
@@ -5573,8 +5573,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 88,
-      "latency": 23.8
+      "outputSpeed": 87,
+      "latency": 27.56
     },
     {
       "id": "5ea94a4a-55ac-4ea1-8898-2b3971e94af6",
@@ -5591,8 +5591,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 73.31,
-      "latency": 12
+      "outputSpeed": 71,
+      "latency": 12.26
     },
     {
       "id": "5ec4a0db-da66-4e46-9682-fceeed755ef8",
@@ -5735,8 +5735,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.5,
       "blendedPrice": 0.85,
-      "outputSpeed": 134.39,
-      "latency": 18.79
+      "outputSpeed": 140,
+      "latency": 18.09
     },
     {
       "id": "62de31e8-a1a3-429c-b634-a2afccfd9363",
@@ -5771,8 +5771,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.4,
       "blendedPrice": 0.17500000000000002,
-      "outputSpeed": 81.47,
-      "latency": 2.26
+      "outputSpeed": 77,
+      "latency": 2.25
     },
     {
       "id": "63872e9c-3377-4a6b-b477-7bba244c38e9",
@@ -5789,8 +5789,8 @@
       "inputPrice": 0.3,
       "outputPrice": 0.9,
       "blendedPrice": 0.44999999999999996,
-      "outputSpeed": 186.74,
-      "latency": 0.83
+      "outputSpeed": 168,
+      "latency": 0.84
     },
     {
       "id": "63cb48ea-0b0c-4e07-8ded-6d28dec4fa28",
@@ -5800,15 +5800,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-22",
       "reasoning": false,
-      "intelligence": 9.4,
+      "intelligence": 9,
       "coding": null,
       "agentic": null,
       "costPerTask": 0.0714,
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 101.93,
-      "latency": 1.42
+      "outputSpeed": 100,
+      "latency": 1.48
     },
     {
       "id": "641a073a-41c9-4773-9b02-d965c16607c5",
@@ -5843,8 +5843,8 @@
       "inputPrice": 1.25,
       "outputPrice": 2.5,
       "blendedPrice": 1.5625,
-      "outputSpeed": 127.24,
-      "latency": 1.13
+      "outputSpeed": 117,
+      "latency": 0.95
     },
     {
       "id": "651ef7ae-9a8f-477e-9c8e-460aa156ba02",
@@ -5897,7 +5897,7 @@
       "inputPrice": 0.6,
       "outputPrice": 2.5,
       "blendedPrice": 1.075,
-      "outputSpeed": 94.46,
+      "outputSpeed": 96,
       "latency": 1.1
     },
     {
@@ -5908,15 +5908,15 @@
       "creatorId": "d874d370-74d3-4fa0-ba00-5272f92f946b",
       "releaseDate": "2026-08-14",
       "reasoning": false,
-      "intelligence": 17.5,
+      "intelligence": 18,
       "coding": null,
       "agentic": null,
-      "costPerTask": 2.5081,
+      "costPerTask": 2.51,
       "inputPrice": 0.5,
       "outputPrice": 3,
       "blendedPrice": 1.125,
-      "outputSpeed": 64.91,
-      "latency": 5.04
+      "outputSpeed": 66,
+      "latency": 4.62
     },
     {
       "id": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
@@ -5926,15 +5926,15 @@
       "creatorId": "0a177021-87dd-4250-9a37-f01df196bfe0",
       "releaseDate": "2026-10-23",
       "reasoning": false,
-      "intelligence": 46.6,
+      "intelligence": 47,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.6812,
+      "costPerTask": 3.68,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 34.84,
-      "latency": 3.61,
+      "outputSpeed": 34,
+      "latency": 3.9,
       "dimensions": {
         "pillars": {
           "coding": 46.82,
@@ -5983,11 +5983,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.375,
+      "inputPrice": 0.38,
       "outputPrice": 2.25,
-      "blendedPrice": 0.84375,
-      "outputSpeed": 76.32,
-      "latency": 3.2
+      "blendedPrice": 0.8475,
+      "outputSpeed": 78,
+      "latency": 3.22
     },
     {
       "id": "66f4ce73-9a9b-4b49-9c6e-bedb9bfdc720",
@@ -6004,8 +6004,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.1,
       "blendedPrice": 0.1,
-      "outputSpeed": 179,
-      "latency": 2.86
+      "outputSpeed": 167,
+      "latency": 3.26
     },
     {
       "id": "686ab020-ee58-4a70-a9ac-24d675a73506",
@@ -6051,15 +6051,15 @@
       "creatorId": "90bf1f7e-b589-4f69-8efc-bd04bbd0b494",
       "releaseDate": "2026-10-16",
       "reasoning": false,
-      "intelligence": 17.7,
+      "intelligence": 18,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.2844,
+      "costPerTask": 0.28,
       "inputPrice": 0.4,
       "outputPrice": 1.2,
       "blendedPrice": 0.6000000000000001,
-      "outputSpeed": 389.72,
-      "latency": 0.7,
+      "outputSpeed": 364,
+      "latency": 0.71,
       "dimensions": {
         "pillars": {
           "coding": 4.06,
@@ -6093,8 +6093,8 @@
       "inputPrice": 2.5,
       "outputPrice": 7.5,
       "blendedPrice": 3.75,
-      "outputSpeed": 146,
-      "latency": 2.61
+      "outputSpeed": 145,
+      "latency": 2.57
     },
     {
       "id": "6a5d56e1-bb68-4205-8d9b-26b97888bc84",
@@ -6111,8 +6111,8 @@
       "inputPrice": 0.55,
       "outputPrice": 2.2,
       "blendedPrice": 0.9625000000000001,
-      "outputSpeed": 51.63,
-      "latency": 2.16
+      "outputSpeed": 47,
+      "latency": 2.11
     },
     {
       "id": "6a7c0e25-1dcb-4b15-8495-a8536a9da051",
@@ -6147,8 +6147,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.5,
       "blendedPrice": 0.85,
-      "outputSpeed": 161.06,
-      "latency": 0.64
+      "outputSpeed": 175,
+      "latency": 0.59
     },
     {
       "id": "6b08a75a-19ee-40b4-be33-133b8ef42f92",
@@ -6183,8 +6183,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 81.02,
-      "latency": 7.17
+      "outputSpeed": 72,
+      "latency": 6.49
     },
     {
       "id": "6ba9e8eb-8124-436d-842f-dbe36df80c27",
@@ -6219,8 +6219,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.15,
       "blendedPrice": 0.4375,
-      "outputSpeed": 135.1,
-      "latency": 2.99
+      "outputSpeed": 126,
+      "latency": 2.97
     },
     {
       "id": "6d6fa1c9-b833-40b2-8a58-fa810e24a84e",
@@ -6255,8 +6255,8 @@
       "inputPrice": 0.28,
       "outputPrice": 0.42,
       "blendedPrice": 0.315,
-      "outputSpeed": 38.61,
-      "latency": 2.79
+      "outputSpeed": 37,
+      "latency": 3.53
     },
     {
       "id": "6da314d3-a984-4734-8f31-47dd32fb4699",
@@ -6291,8 +6291,8 @@
       "inputPrice": 1.75,
       "outputPrice": 14,
       "blendedPrice": 4.8125,
-      "outputSpeed": 65.75,
-      "latency": 1.28
+      "outputSpeed": 64,
+      "latency": 1.29
     },
     {
       "id": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
@@ -6305,12 +6305,12 @@
       "intelligence": 4,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.1576,
+      "costPerTask": 0.16,
       "inputPrice": 0.09,
       "outputPrice": 0.3,
       "blendedPrice": 0.14250000000000002,
-      "outputSpeed": 109.35,
-      "latency": 0.98
+      "outputSpeed": 110,
+      "latency": 1.37
     },
     {
       "id": "6e2a2572-ed8d-4616-8d7d-68d125fc8ee7",
@@ -6327,8 +6327,8 @@
       "inputPrice": 1.74,
       "outputPrice": 3.48,
       "blendedPrice": 2.175,
-      "outputSpeed": 125.33,
-      "latency": 1.7
+      "outputSpeed": 116,
+      "latency": 1.75
     },
     {
       "id": "6e6e02fd-9cbd-417f-9bfc-673df89c313d",
@@ -6360,11 +6360,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 4,
-      "outputPrice": 20,
-      "blendedPrice": 8,
-      "outputSpeed": 109.45,
-      "latency": 4.93
+      "inputPrice": 5,
+      "outputPrice": 30,
+      "blendedPrice": 11.25,
+      "outputSpeed": 101,
+      "latency": 4.65
     },
     {
       "id": "6f1a7562-6e96-46ac-af4f-6ba5a7a3da96",
@@ -6381,8 +6381,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 73.53,
-      "latency": 1.69
+      "outputSpeed": 68,
+      "latency": 1.6
     },
     {
       "id": "6f3534b1-1168-472e-b3e3-23ab521504f5",
@@ -6399,7 +6399,7 @@
       "inputPrice": 0.1,
       "outputPrice": 0.8,
       "blendedPrice": 0.275,
-      "outputSpeed": 30.32,
+      "outputSpeed": 27,
       "latency": 2.98
     },
     {
@@ -6410,15 +6410,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-22",
       "reasoning": false,
-      "intelligence": 27.9,
+      "intelligence": 28,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.152,
+      "costPerTask": 0.15,
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 139.03,
-      "latency": 57.97,
+      "outputSpeed": 141,
+      "latency": 56.04,
       "dimensions": {
         "pillars": {
           "coding": 18.9,
@@ -6449,11 +6449,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.525,
+      "inputPrice": 0.53,
       "outputPrice": 2.1,
-      "blendedPrice": 0.9187500000000001,
-      "outputSpeed": 49.46,
-      "latency": 3.3
+      "blendedPrice": 0.9225000000000001,
+      "outputSpeed": 47,
+      "latency": 2.9
     },
     {
       "id": "6fd796d3-f346-4f66-97df-5da81714fc73",
@@ -6470,8 +6470,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.5,
       "blendedPrice": 0.85,
-      "outputSpeed": 135.32,
-      "latency": 13.12
+      "outputSpeed": 136,
+      "latency": 13.8
     },
     {
       "id": "70152cb0-fb36-4732-a925-89ef40994be1",
@@ -6488,7 +6488,7 @@
       "inputPrice": 0.5,
       "outputPrice": 1.5,
       "blendedPrice": 0.75,
-      "outputSpeed": 69.06,
+      "outputSpeed": 71,
       "latency": 2.53
     },
     {
@@ -6503,11 +6503,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.115,
+      "inputPrice": 0.12,
       "outputPrice": 0.37,
-      "blendedPrice": 0.17875000000000002,
-      "outputSpeed": 95.55,
-      "latency": 1.69
+      "blendedPrice": 0.1825,
+      "outputSpeed": 94,
+      "latency": 1.72
     },
     {
       "id": "712be54a-77ae-41b2-9a58-21181479d6ee",
@@ -6524,8 +6524,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 79.35,
-      "latency": 17.75
+      "outputSpeed": 76,
+      "latency": 13.76
     },
     {
       "id": "713fae11-c75c-4f10-ae2c-8e4074cd58af",
@@ -6542,8 +6542,8 @@
       "inputPrice": 0.2,
       "outputPrice": 0.2,
       "blendedPrice": 0.2,
-      "outputSpeed": 87.82,
-      "latency": 2.65
+      "outputSpeed": 86,
+      "latency": 2.9
     },
     {
       "id": "715e05fb-1313-441c-bf1d-8651c752a841",
@@ -6607,15 +6607,15 @@
       "creatorId": "8f3f9fdd-e42f-4814-a35e-5da1925b539b",
       "releaseDate": "2026-07-30",
       "reasoning": false,
-      "intelligence": 12.9,
+      "intelligence": 13,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.2032,
+      "costPerTask": 0.2,
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 139.95,
-      "latency": 1.28
+      "outputSpeed": 135,
+      "latency": 1.27
     },
     {
       "id": "72c358fd-7d45-4d68-89aa-699743710924",
@@ -6632,8 +6632,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.4,
       "blendedPrice": 0.17500000000000002,
-      "outputSpeed": 180.46,
-      "latency": 0.94
+      "outputSpeed": 171,
+      "latency": 1.1
     },
     {
       "id": "7393c56a-ec31-48e9-b804-c04f2d2cb641",
@@ -6665,11 +6665,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.135,
+      "inputPrice": 0.14,
       "outputPrice": 0.15,
-      "blendedPrice": 0.13875,
-      "outputSpeed": 123.43,
-      "latency": 1.39
+      "blendedPrice": 0.14250000000000002,
+      "outputSpeed": 122,
+      "latency": 1.82
     },
     {
       "id": "739e531a-eb0a-478f-bb67-5845b79ce65d",
@@ -6704,8 +6704,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 255.63,
-      "latency": 0.83
+      "outputSpeed": 225,
+      "latency": 0.86
     },
     {
       "id": "744fa3c1-42a7-4995-b138-fb6be11f463c",
@@ -6715,15 +6715,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-09-02",
       "reasoning": false,
-      "intelligence": 30.1,
+      "intelligence": 30,
       "coding": null,
       "agentic": null,
-      "costPerTask": 2.6064,
+      "costPerTask": 2.61,
       "inputPrice": 0.75,
       "outputPrice": 3.75,
       "blendedPrice": 1.5,
-      "outputSpeed": 95.41,
-      "latency": 13.42
+      "outputSpeed": 95,
+      "latency": 11.63
     },
     {
       "id": "755d7281-2ed8-48c7-808f-709ec4cbfb71",
@@ -6751,15 +6751,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-11-17",
       "reasoning": false,
-      "intelligence": 62.2,
+      "intelligence": 62,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.9979,
+      "costPerTask": 4,
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 40.18,
-      "latency": 195.9,
+      "outputSpeed": 39,
+      "latency": 196.48,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "75c1b0b8-9db3-4c7e-95be-d74e59defee4",
@@ -6870,8 +6870,8 @@
       "inputPrice": 0.2,
       "outputPrice": 0.75,
       "blendedPrice": 0.3375,
-      "outputSpeed": 520.46,
-      "latency": 2.15
+      "outputSpeed": 525,
+      "latency": 2.03
     },
     {
       "id": "76942526-cc96-46b0-bc27-29561c53ed70",
@@ -6881,15 +6881,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-11-09",
       "reasoning": false,
-      "intelligence": 62.2,
+      "intelligence": 62,
       "coding": null,
       "agentic": null,
-      "costPerTask": 14.8286,
+      "costPerTask": 14.83,
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 108.58,
-      "latency": 66.84,
+      "outputSpeed": 108,
+      "latency": 60.52,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "76942526-cc96-46b0-bc27-29561c53ed70",
@@ -6911,8 +6911,8 @@
       "inputPrice": 10,
       "outputPrice": 30,
       "blendedPrice": 15,
-      "outputSpeed": 94.73,
-      "latency": 1.34
+      "outputSpeed": 83,
+      "latency": 1.48
     },
     {
       "id": "76bce7fb-3a3f-4b66-a78d-35ccf3edf5d2",
@@ -6929,8 +6929,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.5,
       "blendedPrice": 0.85,
-      "outputSpeed": 102.31,
-      "latency": 1.6
+      "outputSpeed": 113,
+      "latency": 1.62
     },
     {
       "id": "76dcf6ef-39ea-4be0-b693-b88da25b4caf",
@@ -6947,7 +6947,7 @@
       "inputPrice": 0.055,
       "outputPrice": 0.22,
       "blendedPrice": 0.09625,
-      "outputSpeed": 181.2,
+      "outputSpeed": 183,
       "latency": 1.08
     },
     {
@@ -6965,8 +6965,8 @@
       "inputPrice": 0.44,
       "outputPrice": 1.32,
       "blendedPrice": 0.66,
-      "outputSpeed": 159.98,
-      "latency": 2.27
+      "outputSpeed": 155,
+      "latency": 2.29
     },
     {
       "id": "7764d514-694f-444c-8d60-bdc6e24e223f",
@@ -7055,8 +7055,8 @@
       "inputPrice": 0.75,
       "outputPrice": 3.75,
       "blendedPrice": 1.5,
-      "outputSpeed": 151.38,
-      "latency": 13.58
+      "outputSpeed": 137,
+      "latency": 12.24
     },
     {
       "id": "783a0ea2-1eef-422a-8c3d-f6d40d943f54",
@@ -7073,8 +7073,8 @@
       "inputPrice": 0.5,
       "outputPrice": 3,
       "blendedPrice": 1.125,
-      "outputSpeed": 193.63,
-      "latency": 1.4
+      "outputSpeed": 170,
+      "latency": 1.3
     },
     {
       "id": "78452c64-7303-4192-bca5-2d9ec5c623d4",
@@ -7109,8 +7109,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 74.46,
-      "latency": 6.21
+      "outputSpeed": 68,
+      "latency": 5.09
     },
     {
       "id": "7a64ffc4-36c3-4369-981e-73abdd6ff5e2",
@@ -7120,15 +7120,15 @@
       "creatorId": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
       "releaseDate": "2026-11-09",
       "reasoning": false,
-      "intelligence": 34.2,
+      "intelligence": 34,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.1162,
+      "costPerTask": 0.12,
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 347.14,
-      "latency": 4.48,
+      "outputSpeed": 340,
+      "latency": 4.43,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "7a64ffc4-36c3-4369-981e-73abdd6ff5e2",
@@ -7219,11 +7219,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 4,
-      "outputPrice": 20,
-      "blendedPrice": 8,
-      "outputSpeed": 100.15,
-      "latency": 1.9
+      "inputPrice": 5,
+      "outputPrice": 30,
+      "blendedPrice": 11.25,
+      "outputSpeed": 95,
+      "latency": 1.76
     },
     {
       "id": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
@@ -7233,15 +7233,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-11-18",
       "reasoning": false,
-      "intelligence": 61.5,
+      "intelligence": 62,
       "coding": null,
       "agentic": null,
-      "costPerTask": 6.4448,
+      "costPerTask": 6.44,
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 102.98,
-      "latency": 66.41,
+      "outputSpeed": 97,
+      "latency": 65.22,
       "dimensions": {
         "pillars": {
           "coding": 54.78,
@@ -7275,8 +7275,8 @@
       "inputPrice": 0.5,
       "outputPrice": 3,
       "blendedPrice": 1.125,
-      "outputSpeed": 199.38,
-      "latency": 4.37
+      "outputSpeed": 189,
+      "latency": 4.19
     },
     {
       "id": "7d064a11-6e78-4030-b535-cdf940615041",
@@ -7286,15 +7286,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-10-07",
       "reasoning": false,
-      "intelligence": 36.5,
+      "intelligence": 37,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.411,
+      "costPerTask": 0.41,
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 247.74,
-      "latency": 204.91,
+      "outputSpeed": 249,
+      "latency": 192.1,
       "dimensions": {
         "pillars": {
           "coding": 34.13,
@@ -7321,15 +7321,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-22",
       "reasoning": false,
-      "intelligence": 21.5,
+      "intelligence": 21,
       "coding": null,
       "agentic": null,
       "costPerTask": 0.0729,
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 121.55,
-      "latency": 9.24
+      "outputSpeed": 123,
+      "latency": 8.54
     },
     {
       "id": "7d2aa050-888e-4c27-a92d-10337a4dfb3a",
@@ -7375,15 +7375,15 @@
       "creatorId": "d874d370-74d3-4fa0-ba00-5272f92f946b",
       "releaseDate": "2026-08-14",
       "reasoning": false,
-      "intelligence": 15.7,
+      "intelligence": 16,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.9059,
+      "costPerTask": 1.91,
       "inputPrice": 0.5,
       "outputPrice": 3,
       "blendedPrice": 1.125,
-      "outputSpeed": 68.45,
-      "latency": 4.97
+      "outputSpeed": 72,
+      "latency": 4.93
     },
     {
       "id": "7eabd8ca-bf43-4d56-b3df-efd1c4eebfb0",
@@ -7418,8 +7418,8 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 169.25,
-      "latency": 2.99
+      "outputSpeed": 158,
+      "latency": 3.88
     },
     {
       "id": "7ec1065a-c90e-41e4-bd17-abb7042eed76",
@@ -7436,8 +7436,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.3,
       "blendedPrice": 0.15000000000000002,
-      "outputSpeed": 54.78,
-      "latency": 2.87
+      "outputSpeed": 54,
+      "latency": 3.08
     },
     {
       "id": "7f3c9423-3ee3-4369-a6d9-3f2a40aff00e",
@@ -7454,8 +7454,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 82.83,
-      "latency": 7.43
+      "outputSpeed": 79,
+      "latency": 7.56
     },
     {
       "id": "8014c311-fa23-4a4b-8485-8a864db8a113",
@@ -7472,8 +7472,8 @@
       "inputPrice": 0.2,
       "outputPrice": 0.7,
       "blendedPrice": 0.325,
-      "outputSpeed": 696.14,
-      "latency": 0.73
+      "outputSpeed": 735,
+      "latency": 0.68
     },
     {
       "id": "806032ff-6252-4c22-ba99-a126e411b7a4",
@@ -7526,8 +7526,8 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 127.1,
-      "latency": 0.2
+      "outputSpeed": 126,
+      "latency": 0.21
     },
     {
       "id": "81972fba-1219-477e-bbfb-18c656a63ff7",
@@ -7544,8 +7544,8 @@
       "inputPrice": 2,
       "outputPrice": 12,
       "blendedPrice": 4.5,
-      "outputSpeed": 94.8,
-      "latency": 7.27
+      "outputSpeed": 84,
+      "latency": 6.52
     },
     {
       "id": "81b6ddfc-111e-4422-bd44-42ee6165b699",
@@ -7559,11 +7559,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.525,
+      "inputPrice": 0.53,
       "outputPrice": 2.1,
-      "blendedPrice": 0.9187500000000001,
-      "outputSpeed": 34.02,
-      "latency": 3.86
+      "blendedPrice": 0.9225000000000001,
+      "outputSpeed": 33,
+      "latency": 3.12
     },
     {
       "id": "8215372b-66ff-457b-855e-e8abeafc9571",
@@ -7616,8 +7616,8 @@
       "inputPrice": 0.05,
       "outputPrice": 0.25,
       "blendedPrice": 0.1,
-      "outputSpeed": 68.69,
-      "latency": 0.56
+      "outputSpeed": 68,
+      "latency": 0.6
     },
     {
       "id": "82b207dd-d285-4a52-b2fc-2cbd27543899",
@@ -7634,8 +7634,8 @@
       "inputPrice": 1,
       "outputPrice": 3,
       "blendedPrice": 1.5,
-      "outputSpeed": 33.31,
-      "latency": 5.13
+      "outputSpeed": 33,
+      "latency": 5.14
     },
     {
       "id": "82b36b4d-84dd-4bc0-ad32-e3aee9442789",
@@ -7663,15 +7663,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-11-17",
       "reasoning": false,
-      "intelligence": 52.4,
+      "intelligence": 52,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.4061,
+      "costPerTask": 0.41,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 61.12,
-      "latency": 3.58
+      "outputSpeed": 62,
+      "latency": 3.79
     },
     {
       "id": "82ed9bd2-c97b-4c35-9312-94bb72001e36",
@@ -7699,15 +7699,15 @@
       "creatorId": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
       "releaseDate": "2026-08-13",
       "reasoning": false,
-      "intelligence": 23.1,
+      "intelligence": 23,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.7691,
+      "costPerTask": 1.77,
       "inputPrice": 1.32,
       "outputPrice": 3.96,
       "blendedPrice": 1.98,
-      "outputSpeed": 75.22,
-      "latency": 3.12
+      "outputSpeed": 76,
+      "latency": 2.91
     },
     {
       "id": "83cb898e-05d9-4e4b-9de3-2d305014d923",
@@ -7778,8 +7778,8 @@
       "inputPrice": 1.75,
       "outputPrice": 14,
       "blendedPrice": 4.8125,
-      "outputSpeed": 65.51,
-      "latency": 8.72
+      "outputSpeed": 64,
+      "latency": 6.87
     },
     {
       "id": "857c2ff4-8bc6-4ee3-9001-9d33dec2f3d3",
@@ -7789,7 +7789,7 @@
       "creatorId": "d5913d27-143c-48be-96b0-8d534047cb5c",
       "releaseDate": "2026-11-29",
       "reasoning": false,
-      "intelligence": 10.6,
+      "intelligence": 11,
       "coding": null,
       "agentic": null,
       "costPerTask": null,
@@ -7829,11 +7829,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.375,
+      "inputPrice": 0.38,
       "outputPrice": 2.25,
-      "blendedPrice": 0.84375,
-      "outputSpeed": 95.34,
-      "latency": 3.19
+      "blendedPrice": 0.8475,
+      "outputSpeed": 94,
+      "latency": 3.2
     },
     {
       "id": "87110ff0-1f79-41b4-9976-eda250597317",
@@ -7850,8 +7850,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.2,
       "blendedPrice": 0.45,
-      "outputSpeed": 107.97,
-      "latency": 28.58
+      "outputSpeed": 99,
+      "latency": 29.52
     },
     {
       "id": "877fdfc9-2026-477a-af96-e4fd602c0131",
@@ -7904,7 +7904,7 @@
       "inputPrice": 0.14,
       "outputPrice": 0.57,
       "blendedPrice": 0.2475,
-      "outputSpeed": 29.78,
+      "outputSpeed": 25,
       "latency": 3.88
     },
     {
@@ -7922,8 +7922,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.25,
       "blendedPrice": 0.4625,
-      "outputSpeed": 136.83,
-      "latency": 4.91
+      "outputSpeed": 134,
+      "latency": 4.51
     },
     {
       "id": "88c68c50-03c1-458a-9292-bd398c27adc5",
@@ -7933,15 +7933,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-11-12",
       "reasoning": false,
-      "intelligence": 26.9,
+      "intelligence": 27,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.3674,
+      "costPerTask": 0.37,
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "blendedPrice": 3,
-      "outputSpeed": 153.56,
-      "latency": 7.86,
+      "outputSpeed": 152,
+      "latency": 7.31,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "88c68c50-03c1-458a-9292-bd398c27adc5",
@@ -7978,9 +7978,9 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.1119,
-      "outputPrice": 0.2338,
-      "blendedPrice": 0.142375,
+      "inputPrice": 0.11,
+      "outputPrice": 0.23,
+      "blendedPrice": 0.14,
       "outputSpeed": null,
       "latency": null
     },
@@ -8028,15 +8028,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-09-02",
       "reasoning": false,
-      "intelligence": 30.7,
+      "intelligence": 31,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.0217,
+      "costPerTask": 3.02,
       "inputPrice": 0.75,
       "outputPrice": 3.75,
       "blendedPrice": 1.5,
-      "outputSpeed": 101.18,
-      "latency": 27.07
+      "outputSpeed": 95,
+      "latency": 22.82
     },
     {
       "id": "8afc250d-b538-45a2-812a-4605f4ffd87e",
@@ -8050,11 +8050,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 4,
-      "outputPrice": 20,
-      "blendedPrice": 8,
-      "outputSpeed": 113.89,
-      "latency": 8.74
+      "inputPrice": 5,
+      "outputPrice": 30,
+      "blendedPrice": 11.25,
+      "outputSpeed": 107,
+      "latency": 8.26
     },
     {
       "id": "8b1a70d1-e05f-426b-9122-023d4629ab47",
@@ -8089,8 +8089,8 @@
       "inputPrice": 2.5,
       "outputPrice": 10,
       "blendedPrice": 4.375,
-      "outputSpeed": 104.46,
-      "latency": 1.81
+      "outputSpeed": 93,
+      "latency": 2.24
     },
     {
       "id": "8c29d66d-bf98-4ea3-8572-5409353ecc66",
@@ -8107,8 +8107,8 @@
       "inputPrice": 0.6,
       "outputPrice": 3.6,
       "blendedPrice": 1.35,
-      "outputSpeed": 45.47,
-      "latency": 10.58
+      "outputSpeed": 40,
+      "latency": 10.76
     },
     {
       "id": "8c748e53-61ae-48b8-af8d-eb8298b1e9db",
@@ -8157,12 +8157,12 @@
       "intelligence": 57,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.6177,
+      "costPerTask": 1.62,
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 40.21,
-      "latency": 4.54
+      "outputSpeed": 40,
+      "latency": 3.98
     },
     {
       "id": "8d0cb231-7303-452c-9923-a9620b948475",
@@ -8179,8 +8179,8 @@
       "inputPrice": 0.95,
       "outputPrice": 4,
       "blendedPrice": 1.7125,
-      "outputSpeed": 71.27,
-      "latency": 6.43
+      "outputSpeed": 72,
+      "latency": 6.42
     },
     {
       "id": "8ddacd41-bf43-411b-aa30-43ebf0567dd8",
@@ -8215,8 +8215,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 40.69,
-      "latency": 4.39
+      "outputSpeed": 41,
+      "latency": 4.33
     },
     {
       "id": "8e78cf7a-5b76-4beb-beba-b99c6233b208",
@@ -8251,8 +8251,8 @@
       "inputPrice": 0.05,
       "outputPrice": 0.4,
       "blendedPrice": 0.1375,
-      "outputSpeed": 218.71,
-      "latency": 20.12
+      "outputSpeed": 210,
+      "latency": 17.41
     },
     {
       "id": "8f0a75d6-8d00-4c2e-bcd4-8e88a570a93c",
@@ -8316,7 +8316,7 @@
       "creatorId": "8b8b84fb-4b24-45be-b9e2-74ed50d00ff7",
       "releaseDate": "2026-09-03",
       "reasoning": false,
-      "intelligence": 13.9,
+      "intelligence": 14,
       "coding": null,
       "agentic": null,
       "costPerTask": null,
@@ -8334,15 +8334,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-10-28",
       "reasoning": false,
-      "intelligence": 60.1,
+      "intelligence": 60,
       "coding": null,
       "agentic": null,
-      "costPerTask": 7.7555,
+      "costPerTask": 7.76,
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 58.22,
-      "latency": 78.29,
+      "outputSpeed": 58,
+      "latency": 80.64,
       "dimensions": {
         "pillars": {
           "coding": 53.36,
@@ -8376,8 +8376,8 @@
       "inputPrice": 1.25,
       "outputPrice": 2.5,
       "blendedPrice": 1.5625,
-      "outputSpeed": 86.75,
-      "latency": 0.95
+      "outputSpeed": 79,
+      "latency": 1.54
     },
     {
       "id": "90e078f2-051b-4c63-8919-76618971cb3f",
@@ -8394,8 +8394,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 61.64,
-      "latency": 23.89
+      "outputSpeed": 62,
+      "latency": 23.8
     },
     {
       "id": "91cb6144-4937-4e4e-aeda-b4341d355c10",
@@ -8412,8 +8412,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 57.33,
-      "latency": 1.15
+      "outputSpeed": 59,
+      "latency": 1.06
     },
     {
       "id": "91e3b45f-3f52-4511-8c15-8948854bebc5",
@@ -8466,8 +8466,8 @@
       "inputPrice": 0.25,
       "outputPrice": 1,
       "blendedPrice": 0.4375,
-      "outputSpeed": 119.91,
-      "latency": 1.28
+      "outputSpeed": 123,
+      "latency": 1.2
     },
     {
       "id": "92b19c88-fa87-4595-957e-fe9aa5fa5ad4",
@@ -8499,11 +8499,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 1.285,
+      "inputPrice": 1.28,
       "outputPrice": 4.07,
-      "blendedPrice": 1.98125,
-      "outputSpeed": 70.25,
-      "latency": 1.8
+      "blendedPrice": 1.9775,
+      "outputSpeed": 64,
+      "latency": 1.7
     },
     {
       "id": "93e12518-6e04-4713-b52d-2c56dac49c63",
@@ -8553,11 +8553,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.575,
+      "inputPrice": 0.57,
       "outputPrice": 2.2,
-      "blendedPrice": 0.98125,
-      "outputSpeed": 40.78,
-      "latency": 2.35
+      "blendedPrice": 0.9775,
+      "outputSpeed": 35,
+      "latency": 2.21
     },
     {
       "id": "948892b5-db03-4118-a4a8-ccd51ed871ea",
@@ -8574,8 +8574,8 @@
       "inputPrice": 1.25,
       "outputPrice": 2.5,
       "blendedPrice": 1.5625,
-      "outputSpeed": 80.87,
-      "latency": 15.42
+      "outputSpeed": 78,
+      "latency": 14.8
     },
     {
       "id": "94a6d26e-a903-47f3-8323-ae422d237bb9",
@@ -8628,8 +8628,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.15,
       "blendedPrice": 0.15,
-      "outputSpeed": 83.43,
-      "latency": 2.54
+      "outputSpeed": 86,
+      "latency": 2.55
     },
     {
       "id": "975aeaef-50bd-4a65-9c73-f1015adcd4d4",
@@ -8639,15 +8639,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-09-28",
       "reasoning": false,
-      "intelligence": 49.9,
+      "intelligence": 50,
       "coding": null,
       "agentic": null,
-      "costPerTask": 4.092,
+      "costPerTask": 4.09,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 142.14,
-      "latency": 28.73
+      "outputSpeed": 142,
+      "latency": 28.26
     },
     {
       "id": "976cc8ad-7904-4056-83c5-960181f47d5f",
@@ -8664,8 +8664,8 @@
       "inputPrice": 0.71,
       "outputPrice": 0.71,
       "blendedPrice": 0.71,
-      "outputSpeed": 71.68,
-      "latency": 1.65
+      "outputSpeed": 72,
+      "latency": 1.64
     },
     {
       "id": "9815da7d-70f4-44d6-b539-9ffef0faa152",
@@ -8718,8 +8718,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 82.03,
-      "latency": 33.78
+      "outputSpeed": 79,
+      "latency": 26.98
     },
     {
       "id": "9999672c-b687-4026-9c15-5cef02ff53bb",
@@ -8729,15 +8729,15 @@
       "creatorId": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
       "releaseDate": "2026-09-02",
       "reasoning": false,
-      "intelligence": 36.6,
+      "intelligence": 37,
       "coding": null,
       "agentic": null,
-      "costPerTask": 2.3858,
+      "costPerTask": 2.39,
       "inputPrice": 1.25,
       "outputPrice": 4.25,
       "blendedPrice": 2,
-      "outputSpeed": 119.45,
-      "latency": 42.82
+      "outputSpeed": 107,
+      "latency": 30.55
     },
     {
       "id": "99f376bf-cbcb-4124-bf3e-6b0a4e6e9bea",
@@ -8754,8 +8754,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 108,
-      "latency": 20.49
+      "outputSpeed": 101,
+      "latency": 18.97
     },
     {
       "id": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
@@ -8765,15 +8765,15 @@
       "creatorId": "d874d370-74d3-4fa0-ba00-5272f92f946b",
       "releaseDate": "2026-08-26",
       "reasoning": false,
-      "intelligence": 28.5,
+      "intelligence": 28,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.5716,
+      "costPerTask": 0.57,
       "inputPrice": 0.15,
       "outputPrice": 0.47,
       "blendedPrice": 0.22999999999999998,
-      "outputSpeed": 85.13,
-      "latency": 3.04
+      "outputSpeed": 84,
+      "latency": 3.03
     },
     {
       "id": "9b166bf3-42db-4f63-8338-1c4a1244ffe8",
@@ -8786,12 +8786,12 @@
       "intelligence": 50,
       "coding": null,
       "agentic": null,
-      "costPerTask": 10.8475,
+      "costPerTask": 10.85,
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 86.28,
-      "latency": 40.77
+      "outputSpeed": 82,
+      "latency": 45.98
     },
     {
       "id": "9b696f5b-b5d2-4b1f-9ed5-7c1446ec8421",
@@ -8801,15 +8801,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-11-18",
       "reasoning": false,
-      "intelligence": 59.8,
+      "intelligence": 60,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.7427,
+      "costPerTask": 3.74,
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 97.26,
-      "latency": 29.98
+      "outputSpeed": 95,
+      "latency": 29.21
     },
     {
       "id": "9b97a35e-6ac7-44d9-91c6-422fa678963e",
@@ -8826,8 +8826,8 @@
       "inputPrice": 2,
       "outputPrice": 12,
       "blendedPrice": 4.5,
-      "outputSpeed": 81.87,
-      "latency": 1.46
+      "outputSpeed": 82,
+      "latency": 1.49
     },
     {
       "id": "9ca246a7-cf13-42c9-9182-5b5ad6b79026",
@@ -8891,15 +8891,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-09-01",
       "reasoning": false,
-      "intelligence": 47.2,
+      "intelligence": 47,
       "coding": null,
       "agentic": null,
       "costPerTask": 7.54,
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 85.06,
-      "latency": 12.59
+      "outputSpeed": 81,
+      "latency": 18.61
     },
     {
       "id": "9dba61f5-78ee-4190-8d1d-8e7063ffd386",
@@ -8952,8 +8952,8 @@
       "inputPrice": 2,
       "outputPrice": 12,
       "blendedPrice": 4.5,
-      "outputSpeed": 97.34,
-      "latency": 18.85
+      "outputSpeed": 89,
+      "latency": 19.51
     },
     {
       "id": "9e9fb958-87f5-4835-a761-26102ef25898",
@@ -8963,7 +8963,7 @@
       "creatorId": "8b8b84fb-4b24-45be-b9e2-74ed50d00ff7",
       "releaseDate": "2026-09-03",
       "reasoning": false,
-      "intelligence": 2.7,
+      "intelligence": 3,
       "coding": null,
       "agentic": null,
       "costPerTask": null,
@@ -8999,7 +8999,7 @@
       "creatorId": "0c303112-430d-4367-a484-51defaa2e166",
       "releaseDate": "2026-03-16",
       "reasoning": false,
-      "intelligence": 1.8,
+      "intelligence": 2,
       "coding": null,
       "agentic": null,
       "costPerTask": null,
@@ -9024,8 +9024,8 @@
       "inputPrice": 0.4,
       "outputPrice": 1.6,
       "blendedPrice": 0.7000000000000001,
-      "outputSpeed": 61.91,
-      "latency": 1.88
+      "outputSpeed": 58,
+      "latency": 1.94
     },
     {
       "id": "9f873c2f-2c2d-4ccb-9e1b-71bf61b052be",
@@ -9042,8 +9042,8 @@
       "inputPrice": 0.075,
       "outputPrice": 0.3,
       "blendedPrice": 0.13124999999999998,
-      "outputSpeed": 20.94,
-      "latency": 4.7
+      "outputSpeed": 21,
+      "latency": 4.8
     },
     {
       "id": "a04f5b78-f397-4fd8-a2b1-00dcab50324c",
@@ -9089,15 +9089,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-11-17",
       "reasoning": false,
-      "intelligence": 57.3,
+      "intelligence": 57,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.0144,
+      "costPerTask": 1.01,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 63.82,
-      "latency": 105.24,
+      "outputSpeed": 64,
+      "latency": 104.78,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4",
@@ -9136,8 +9136,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 106,
-      "latency": 1.49
+      "outputSpeed": 107,
+      "latency": 1.48
     },
     {
       "id": "a29e66d6-1c3c-456a-8770-59ee3845b35d",
@@ -9183,15 +9183,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-29",
       "reasoning": false,
-      "intelligence": 46.3,
+      "intelligence": 46,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.3594,
+      "costPerTask": 0.36,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 47.99,
-      "latency": 5.22
+      "outputSpeed": 43,
+      "latency": 5.24
     },
     {
       "id": "a3043d4f-9b92-4261-8ea2-a2d391b09cf4",
@@ -9237,15 +9237,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-03",
       "reasoning": false,
-      "intelligence": 43.5,
+      "intelligence": 43,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.4237,
+      "costPerTask": 1.42,
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 50.17,
-      "latency": 3.18
+      "outputSpeed": 44,
+      "latency": 2.93
     },
     {
       "id": "a5092ece-d5a7-461f-b036-3faef262423f",
@@ -9298,8 +9298,8 @@
       "inputPrice": 0.55,
       "outputPrice": 2.75,
       "blendedPrice": 1.1,
-      "outputSpeed": 52.03,
-      "latency": 2.9
+      "outputSpeed": 49,
+      "latency": 2.91
     },
     {
       "id": "a6043b9b-628a-4a76-a021-2834e0627d05",
@@ -9316,8 +9316,8 @@
       "inputPrice": 0.3,
       "outputPrice": 0.9,
       "blendedPrice": 0.44999999999999996,
-      "outputSpeed": 67.5,
-      "latency": 5.07
+      "outputSpeed": 65,
+      "latency": 4.93
     },
     {
       "id": "a6340098-d7ae-462d-b372-0a0a67fc44b4",
@@ -9327,15 +9327,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2025-10-15",
       "reasoning": false,
-      "intelligence": 7.4,
+      "intelligence": 7,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.5318,
+      "costPerTask": 0.53,
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 101.16,
-      "latency": 22.95
+      "outputSpeed": 103,
+      "latency": 16.22
     },
     {
       "id": "a68afa0b-7fe2-4e9d-bf3e-741cce3c6aeb",
@@ -9417,15 +9417,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-11-17",
       "reasoning": false,
-      "intelligence": 40.6,
+      "intelligence": 41,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.1836,
+      "costPerTask": 0.18,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 58.59,
-      "latency": 2.26
+      "outputSpeed": 58,
+      "latency": 2.24
     },
     {
       "id": "a797eaf3-6d75-4f29-86a8-e1243ce52d43",
@@ -9478,8 +9478,8 @@
       "inputPrice": 3,
       "outputPrice": 3,
       "blendedPrice": 3,
-      "outputSpeed": 37.12,
-      "latency": 2.76
+      "outputSpeed": 33,
+      "latency": 2.78
     },
     {
       "id": "a87fce42-eea3-4e45-a96d-fe057814f371",
@@ -9496,8 +9496,8 @@
       "inputPrice": 0.4,
       "outputPrice": 1.6,
       "blendedPrice": 0.7000000000000001,
-      "outputSpeed": 55.35,
-      "latency": 2.63
+      "outputSpeed": 55,
+      "latency": 2.65
     },
     {
       "id": "a89c4b28-2d8c-456e-88ea-255fb51fd2b6",
@@ -9514,8 +9514,8 @@
       "inputPrice": 2.5,
       "outputPrice": 15,
       "blendedPrice": 5.625,
-      "outputSpeed": 86.11,
-      "latency": 94.57
+      "outputSpeed": 79,
+      "latency": 93.68
     },
     {
       "id": "a8c67863-9d66-44dd-8d27-f58654ecde03",
@@ -9586,8 +9586,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.2,
       "blendedPrice": 0.45,
-      "outputSpeed": 103,
-      "latency": 11.83
+      "outputSpeed": 94,
+      "latency": 11.53
     },
     {
       "id": "aa83359a-d804-4f0b-b5bf-dc637711c26f",
@@ -9604,8 +9604,8 @@
       "inputPrice": 0.65,
       "outputPrice": 2.75,
       "blendedPrice": 1.175,
-      "outputSpeed": 45.86,
-      "latency": 0.57
+      "outputSpeed": 46,
+      "latency": 0.6
     },
     {
       "id": "ab7f016c-a29b-4710-bdf6-6a5cd96aacca",
@@ -9622,8 +9622,8 @@
       "inputPrice": 0.2,
       "outputPrice": 0.6,
       "blendedPrice": 0.30000000000000004,
-      "outputSpeed": 132.24,
-      "latency": 2.19
+      "outputSpeed": 127,
+      "latency": 2.21
     },
     {
       "id": "aba82268-2bb7-4a0f-80be-9b7722e2145b",
@@ -9746,8 +9746,8 @@
       "agentic": null,
       "costPerTask": null,
       "inputPrice": 0.0938,
-      "outputPrice": 0.1876,
-      "blendedPrice": 0.11725,
+      "outputPrice": 0.19,
+      "blendedPrice": 0.11785,
       "outputSpeed": null,
       "latency": null
     },
@@ -9763,10 +9763,10 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.185,
+      "inputPrice": 0.18,
       "outputPrice": 0.68,
-      "blendedPrice": 0.30874999999999997,
-      "outputSpeed": 77.63,
+      "blendedPrice": 0.30500000000000005,
+      "outputSpeed": 74,
       "latency": 1.16
     },
     {
@@ -9784,8 +9784,8 @@
       "inputPrice": 0.06,
       "outputPrice": 0.25,
       "blendedPrice": 0.1075,
-      "outputSpeed": 77.07,
-      "latency": 1.96
+      "outputSpeed": 76,
+      "latency": 1.97
     },
     {
       "id": "ae447455-940d-4d30-9139-a664fa896eaf",
@@ -9802,8 +9802,8 @@
       "inputPrice": 0.75,
       "outputPrice": 4.5,
       "blendedPrice": 1.6875,
-      "outputSpeed": 117.47,
-      "latency": 1.45
+      "outputSpeed": 123,
+      "latency": 1.3
     },
     {
       "id": "ae4fe623-80ab-4ea3-8921-70a18ea0fc7e",
@@ -9849,15 +9849,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-10-07",
       "reasoning": false,
-      "intelligence": 24.6,
+      "intelligence": 25,
       "coding": null,
       "agentic": null,
       "costPerTask": 0.0918,
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 210.41,
-      "latency": 10.17
+      "outputSpeed": 212,
+      "latency": 9.76
     },
     {
       "id": "af74f222-05c7-422d-a653-b9c0707c9c72",
@@ -9892,8 +9892,8 @@
       "inputPrice": 0.24,
       "outputPrice": 0.54,
       "blendedPrice": 0.315,
-      "outputSpeed": 28.69,
-      "latency": 0.99
+      "outputSpeed": 28,
+      "latency": 1.05
     },
     {
       "id": "b01dee41-c62b-48ed-8d16-984adc405e5c",
@@ -9903,15 +9903,15 @@
       "creatorId": "d874d370-74d3-4fa0-ba00-5272f92f946b",
       "releaseDate": "2026-08-14",
       "reasoning": false,
-      "intelligence": 20.1,
+      "intelligence": 20,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.5323,
+      "costPerTask": 3.53,
       "inputPrice": 0.5,
       "outputPrice": 3,
       "blendedPrice": 1.125,
-      "outputSpeed": 67.89,
-      "latency": 4.96,
+      "outputSpeed": 69,
+      "latency": 4.7,
       "dimensions": {
         "pillars": {
           "coding": 10.23,
@@ -9992,15 +9992,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-10-26",
       "reasoning": false,
-      "intelligence": 51.4,
+      "intelligence": 51,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.9611,
+      "costPerTask": 0.96,
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 64.04,
-      "latency": 188.71,
+      "outputSpeed": 63,
+      "latency": 201.76,
       "dimensions": {
         "pillars": {
           "coding": 49.32,
@@ -10027,15 +10027,15 @@
       "creatorId": "d874d370-74d3-4fa0-ba00-5272f92f946b",
       "releaseDate": "2026-09-02",
       "reasoning": false,
-      "intelligence": 33.7,
+      "intelligence": 34,
       "coding": null,
       "agentic": null,
-      "costPerTask": 10.0285,
+      "costPerTask": 10.03,
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 65.77,
-      "latency": 3.57
+      "outputSpeed": 61,
+      "latency": 3.6
     },
     {
       "id": "b13c1257-d746-4027-8fc8-4892dc14701c",
@@ -10052,8 +10052,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 82.06,
-      "latency": 19.46
+      "outputSpeed": 76,
+      "latency": 20.07
     },
     {
       "id": "b171d979-5ec1-45de-b8b9-db1ee65e77ec",
@@ -10063,15 +10063,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-09-28",
       "reasoning": false,
-      "intelligence": 54.7,
+      "intelligence": 55,
       "coding": null,
       "agentic": null,
-      "costPerTask": 10.0206,
+      "costPerTask": 10.02,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 151.07,
-      "latency": 263.9,
+      "outputSpeed": 151,
+      "latency": 256.22,
       "dimensions": {
         "pillars": {
           "coding": 53.54,
@@ -10141,8 +10141,8 @@
       "inputPrice": 0.14,
       "outputPrice": 0.58,
       "blendedPrice": 0.25,
-      "outputSpeed": 71.43,
-      "latency": 4.68
+      "outputSpeed": 62,
+      "latency": 4.75
     },
     {
       "id": "b25ac058-1e33-4c31-bbc9-a20c3ad0717a",
@@ -10152,15 +10152,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-29",
       "reasoning": false,
-      "intelligence": 54.7,
+      "intelligence": 55,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.2721,
+      "costPerTask": 1.27,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 52.99,
-      "latency": 134.36
+      "outputSpeed": 47,
+      "latency": 164.04
     },
     {
       "id": "b268d7c1-5a0b-41c1-9590-1d89e66cf156",
@@ -10296,15 +10296,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-10-28",
       "reasoning": false,
-      "intelligence": 54.2,
+      "intelligence": 54,
       "coding": null,
       "agentic": null,
-      "costPerTask": 7.1866,
+      "costPerTask": 7.19,
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 49.32,
-      "latency": 9.08
+      "outputSpeed": 47,
+      "latency": 10.12
     },
     {
       "id": "b4784397-aa28-411b-b011-9c4331bfa9c8",
@@ -10372,11 +10372,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.475,
-      "outputPrice": 0.495,
-      "blendedPrice": 0.48,
-      "outputSpeed": 30.58,
-      "latency": 1.76
+      "inputPrice": 0.47,
+      "outputPrice": 0.49,
+      "blendedPrice": 0.475,
+      "outputSpeed": 30,
+      "latency": 1.78
     },
     {
       "id": "b515503d-4d65-4a3f-8a4a-6c731e2b079f",
@@ -10429,8 +10429,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.6,
       "blendedPrice": 0.26249999999999996,
-      "outputSpeed": 62.91,
-      "latency": 2.13
+      "outputSpeed": 57,
+      "latency": 1.95
     },
     {
       "id": "b6d2e43d-3082-43f5-9318-0f4dbcb54163",
@@ -10483,8 +10483,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.6,
       "blendedPrice": 0.26249999999999996,
-      "outputSpeed": 117.07,
-      "latency": 1.73
+      "outputSpeed": 120,
+      "latency": 1.76
     },
     {
       "id": "b8fc61f7-5e9a-49e6-8547-6ac56db24627",
@@ -10494,15 +10494,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-07-24",
       "reasoning": false,
-      "intelligence": 44.2,
+      "intelligence": 44,
       "coding": null,
       "agentic": null,
-      "costPerTask": 11.8215,
+      "costPerTask": 11.82,
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 80.42,
-      "latency": 44.99
+      "outputSpeed": 77,
+      "latency": 39.19
     },
     {
       "id": "b97ef678-2d31-4375-9416-67ea97f87204",
@@ -10519,7 +10519,7 @@
       "inputPrice": 0.25,
       "outputPrice": 0.97,
       "blendedPrice": 0.43,
-      "outputSpeed": 84.38,
+      "outputSpeed": 85,
       "latency": 1.21
     },
     {
@@ -10555,8 +10555,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 104.39,
-      "latency": 14.61
+      "outputSpeed": 98,
+      "latency": 10.66
     },
     {
       "id": "ba04694d-326a-4a6a-8f1b-46316f872a7f",
@@ -10573,8 +10573,8 @@
       "inputPrice": 0.6,
       "outputPrice": 3,
       "blendedPrice": 1.2,
-      "outputSpeed": 63.52,
-      "latency": 2.67
+      "outputSpeed": 59,
+      "latency": 2.66
     },
     {
       "id": "ba242e40-83b7-4cd3-a0e0-b56237984914",
@@ -10591,8 +10591,8 @@
       "inputPrice": 0.75,
       "outputPrice": 4.5,
       "blendedPrice": 1.6875,
-      "outputSpeed": 206.93,
-      "latency": 78.14
+      "outputSpeed": 201,
+      "latency": 103.14
     },
     {
       "id": "ba83cb41-370c-4331-9e7e-3074d6cc66c4",
@@ -10605,12 +10605,12 @@
       "intelligence": 11,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.617,
+      "costPerTask": 0.62,
       "inputPrice": 1,
       "outputPrice": 4.05,
       "blendedPrice": 1.7625,
-      "outputSpeed": 110.41,
-      "latency": 1.65
+      "outputSpeed": 100,
+      "latency": 1.68
     },
     {
       "id": "bb3d7e75-8e22-4082-b9d6-1db0803e042f",
@@ -10620,15 +10620,15 @@
       "creatorId": "8b8b84fb-4b24-45be-b9e2-74ed50d00ff7",
       "releaseDate": "2026-09-03",
       "reasoning": false,
-      "intelligence": 17.8,
+      "intelligence": 18,
       "coding": null,
       "agentic": null,
       "costPerTask": 0,
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 298.43,
-      "latency": 2.8,
+      "outputSpeed": 286,
+      "latency": 2.92,
       "dimensions": {
         "pillars": {
           "coding": 6.58,
@@ -10649,15 +10649,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-09-28",
       "reasoning": false,
-      "intelligence": 25.6,
+      "intelligence": 26,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.5113,
+      "costPerTask": 0.51,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 131.62,
-      "latency": 3.6
+      "outputSpeed": 133,
+      "latency": 3.42
     },
     {
       "id": "bbd93ebe-80da-4594-bb19-61e69d0331df",
@@ -10674,8 +10674,8 @@
       "inputPrice": 2,
       "outputPrice": 12,
       "blendedPrice": 4.5,
-      "outputSpeed": 121.98,
-      "latency": 15.23
+      "outputSpeed": 119,
+      "latency": 14.79
     },
     {
       "id": "bbe6d782-e630-48d5-b11c-3ce37f373f1e",
@@ -10710,8 +10710,8 @@
       "inputPrice": 0.25,
       "outputPrice": 2,
       "blendedPrice": 0.6875,
-      "outputSpeed": 77.2,
-      "latency": 1.91
+      "outputSpeed": 69,
+      "latency": 1.89
     },
     {
       "id": "bc4579d2-9c46-46c3-ace0-454039bf21bb",
@@ -10757,15 +10757,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-07-09",
       "reasoning": false,
-      "intelligence": 32.2,
+      "intelligence": 32,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.7349,
+      "costPerTask": 3.73,
       "inputPrice": 2,
       "outputPrice": 12,
       "blendedPrice": 4.5,
-      "outputSpeed": 104.07,
-      "latency": 78.7
+      "outputSpeed": 96,
+      "latency": 90.52
     },
     {
       "id": "bd2c3517-00d8-4ba5-a989-1f1e52f3ffab",
@@ -10800,8 +10800,8 @@
       "inputPrice": 0.6,
       "outputPrice": 2.5,
       "blendedPrice": 1.075,
-      "outputSpeed": 111.23,
-      "latency": 5.31
+      "outputSpeed": 110,
+      "latency": 4.02
     },
     {
       "id": "be185709-ddb4-4268-9597-856464359b25",
@@ -10833,11 +10833,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 1.5016,
+      "inputPrice": 1.5,
       "outputPrice": 3.2,
-      "blendedPrice": 1.9262000000000001,
-      "outputSpeed": 85.11,
-      "latency": 1.52
+      "blendedPrice": 1.925,
+      "outputSpeed": 69,
+      "latency": 1.58
     },
     {
       "id": "bf60740e-6aa5-422f-ba49-ef6e9d171205",
@@ -10854,8 +10854,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.6,
       "blendedPrice": 0.26249999999999996,
-      "outputSpeed": 100.36,
-      "latency": 0.91
+      "outputSpeed": 100,
+      "latency": 0.89
     },
     {
       "id": "bf9708d8-933d-44f6-affa-b696a7a650c9",
@@ -10865,15 +10865,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-22",
       "reasoning": false,
-      "intelligence": 9.7,
+      "intelligence": 10,
       "coding": null,
       "agentic": null,
       "costPerTask": 0.0051,
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 106.97,
-      "latency": 2.27
+      "outputSpeed": 108,
+      "latency": 2.44
     },
     {
       "id": "c07e65e6-32fc-451e-938d-7477a1c3ffcc",
@@ -10890,8 +10890,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 85,
-      "latency": 7.4
+      "outputSpeed": 72,
+      "latency": 9.51
     },
     {
       "id": "c1045dc0-4fd3-4adb-9548-18763e0d051f",
@@ -10908,8 +10908,8 @@
       "inputPrice": 2.5,
       "outputPrice": 10,
       "blendedPrice": 4.375,
-      "outputSpeed": 120.23,
-      "latency": 1.84
+      "outputSpeed": 112,
+      "latency": 1.96
     },
     {
       "id": "c1c5db7c-968f-445a-a274-7b5689348bf8",
@@ -10944,8 +10944,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.25,
       "blendedPrice": 0.4625,
-      "outputSpeed": 119.06,
-      "latency": 1.47
+      "outputSpeed": 116,
+      "latency": 1.33
     },
     {
       "id": "c2b1e769-7aee-4669-8076-73918bdebf6c",
@@ -10962,8 +10962,8 @@
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 97.51,
-      "latency": 0.88
+      "outputSpeed": 91,
+      "latency": 1.03
     },
     {
       "id": "c3274a19-6d3c-4d01-ab9b-5055a0a40429",
@@ -10980,8 +10980,8 @@
       "inputPrice": 0.25,
       "outputPrice": 2,
       "blendedPrice": 0.6875,
-      "outputSpeed": 93.53,
-      "latency": 11.78
+      "outputSpeed": 89,
+      "latency": 11.93
     },
     {
       "id": "c3738fb0-3408-4430-a699-760ae4b70c93",
@@ -10998,7 +10998,7 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 92.93,
+      "outputSpeed": 89,
       "latency": 2.04
     },
     {
@@ -11009,15 +11009,15 @@
       "creatorId": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
       "releaseDate": "2026-10-17",
       "reasoning": false,
-      "intelligence": 28.7,
+      "intelligence": 29,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.4562,
+      "costPerTask": 0.46,
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 171.87,
-      "latency": 0.98
+      "outputSpeed": 167,
+      "latency": 1.1
     },
     {
       "id": "c3f12f61-9d57-4e2c-9106-5a82bb1cfee2",
@@ -11052,8 +11052,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 140.62,
-      "latency": 1.7
+      "outputSpeed": 141,
+      "latency": 1.65
     },
     {
       "id": "c43aa1f9-31bd-4a99-be70-84c5e6bd2e75",
@@ -11081,15 +11081,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-10-26",
       "reasoning": false,
-      "intelligence": 38.1,
+      "intelligence": 38,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.1688,
+      "costPerTask": 0.17,
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 60.89,
-      "latency": 5.29
+      "outputSpeed": 61,
+      "latency": 5.23
     },
     {
       "id": "c4c3b42f-e0f0-48ca-b6f9-b296e7697806",
@@ -11117,15 +11117,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-22",
       "reasoning": false,
-      "intelligence": 44.1,
+      "intelligence": 44,
       "coding": null,
       "agentic": null,
-      "costPerTask": 2.4658,
+      "costPerTask": 2.47,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 127.47,
-      "latency": 39.59
+      "outputSpeed": 121,
+      "latency": 40.51
     },
     {
       "id": "c6a47d8a-7517-46e2-8383-329fe7241725",
@@ -11160,8 +11160,8 @@
       "inputPrice": 1.25,
       "outputPrice": 2.5,
       "blendedPrice": 1.5625,
-      "outputSpeed": 143.98,
-      "latency": 7.41
+      "outputSpeed": 128,
+      "latency": 7.67
     },
     {
       "id": "c7327e6e-b27f-4b1b-859d-159a34e0ba1c",
@@ -11228,12 +11228,12 @@
       "intelligence": 6,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.1732,
+      "costPerTask": 0.17,
       "inputPrice": 0.08,
       "outputPrice": 0.2,
       "blendedPrice": 0.11,
-      "outputSpeed": 342.86,
-      "latency": 0.37
+      "outputSpeed": 341,
+      "latency": 0.39
     },
     {
       "id": "c77cfe51-f4a0-4692-9dee-5061ef667f23",
@@ -11250,8 +11250,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 74.1,
-      "latency": 2.39
+      "outputSpeed": 69,
+      "latency": 2.16
     },
     {
       "id": "c8158c23-6fff-4c31-911d-954c32d80c28",
@@ -11268,8 +11268,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.3,
       "blendedPrice": 0.15000000000000002,
-      "outputSpeed": 104.37,
-      "latency": 3.83
+      "outputSpeed": 94,
+      "latency": 3.86
     },
     {
       "id": "c8673741-5e1a-46a1-9e4f-710a5c920982",
@@ -11286,8 +11286,8 @@
       "inputPrice": 0.07,
       "outputPrice": 0.4,
       "blendedPrice": 0.15250000000000002,
-      "outputSpeed": 107.31,
-      "latency": 1.91
+      "outputSpeed": 114,
+      "latency": 1.87
     },
     {
       "id": "c8a3fa87-735e-49a9-afb1-270c5e9f53f7",
@@ -11340,8 +11340,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 76.26,
-      "latency": 22.16
+      "outputSpeed": 72,
+      "latency": 20.11
     },
     {
       "id": "c955b262-a17f-4f1a-b097-6860b866295b",
@@ -11351,15 +11351,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-10-26",
       "reasoning": false,
-      "intelligence": 29.4,
+      "intelligence": 29,
       "coding": null,
       "agentic": null,
       "costPerTask": 0.0713,
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 57.68,
-      "latency": 3.06
+      "outputSpeed": 59,
+      "latency": 3.17
     },
     {
       "id": "c99f3bde-7c08-4de8-bd5c-8ee9123ebffa",
@@ -11376,8 +11376,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.6,
       "blendedPrice": 0.26249999999999996,
-      "outputSpeed": 188.85,
-      "latency": 1.26
+      "outputSpeed": 190,
+      "latency": 1.2
     },
     {
       "id": "ca04852c-eaae-4881-a208-f9b2ca3b7cd6",
@@ -11441,15 +11441,15 @@
       "creatorId": "67437eb6-7dc1-4e93-befd-22c8b8ec2065",
       "releaseDate": "2026-08-18",
       "reasoning": false,
-      "intelligence": 23.1,
+      "intelligence": 23,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.5749,
+      "costPerTask": 1.57,
       "inputPrice": 1.4,
       "outputPrice": 4.4,
       "blendedPrice": 2.15,
-      "outputSpeed": 74.57,
-      "latency": 1.7
+      "outputSpeed": 73,
+      "latency": 1.89
     },
     {
       "id": "cc1fa238-1a76-486d-a997-22309275eadd",
@@ -11484,8 +11484,8 @@
       "inputPrice": 2,
       "outputPrice": 12,
       "blendedPrice": 4.5,
-      "outputSpeed": 95.63,
-      "latency": 2.64
+      "outputSpeed": 86,
+      "latency": 2.59
     },
     {
       "id": "cc93ecfd-845e-455d-9642-6799d7133b7e",
@@ -11495,15 +11495,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-11-17",
       "reasoning": false,
-      "intelligence": 45.7,
+      "intelligence": 46,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.6617,
+      "costPerTask": 0.66,
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 38.74,
-      "latency": 2.89
+      "outputSpeed": 38,
+      "latency": 2.96
     },
     {
       "id": "ccbfa8c3-a762-480b-aade-34fb9697f98c",
@@ -11531,14 +11531,14 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-04-02",
       "reasoning": false,
-      "intelligence": 4.4,
+      "intelligence": 4,
       "coding": null,
       "agentic": null,
       "costPerTask": null,
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 35.76,
+      "outputSpeed": 36,
       "latency": 1
     },
     {
@@ -11556,8 +11556,8 @@
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 87.21,
-      "latency": 85.12
+      "outputSpeed": 81,
+      "latency": 64.92
     },
     {
       "id": "cd684ea4-b475-4269-b001-d469d06d8a7a",
@@ -11567,32 +11567,15 @@
       "creatorId": "67437eb6-7dc1-4e93-befd-22c8b8ec2065",
       "releaseDate": "2026-08-18",
       "reasoning": false,
-      "intelligence": 31.6,
+      "intelligence": 32,
       "coding": null,
       "agentic": null,
-      "costPerTask": 5.0093,
+      "costPerTask": 5.01,
       "inputPrice": 1.4,
       "outputPrice": 4.4,
       "blendedPrice": 2.15,
-      "outputSpeed": 80.42,
-      "latency": 1.7,
-      "dimensions": {
-        "pillars": {
-          "coding": 31.25,
-          "akw": 51.3,
-          "science": 21.51,
-          "reasoning": 17.9,
-          "knowledge": 57.5
-        },
-        "pillarCosts": {
-          "coding": 6.8846,
-          "akw": 5.6488,
-          "science": 9.561,
-          "reasoning": 0.1578,
-          "knowledge": 0.1391
-        },
-        "openWeights": true
-      }
+      "outputSpeed": 81,
+      "latency": 1.68
     },
     {
       "id": "cd85e412-c43f-4535-bf8e-5ba113d97ca3",
@@ -11602,15 +11585,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-11-17",
       "reasoning": false,
-      "intelligence": 54.8,
+      "intelligence": 55,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.5636,
+      "costPerTask": 0.56,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 59.54,
-      "latency": 15.16
+      "outputSpeed": 59,
+      "latency": 14.27
     },
     {
       "id": "ce3d286e-093d-413d-a81a-0270309f039e",
@@ -11692,15 +11675,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-11-09",
       "reasoning": false,
-      "intelligence": 53.9,
+      "intelligence": 54,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.0972,
+      "costPerTask": 3.1,
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 107.98,
-      "latency": 9.05,
+      "outputSpeed": 108,
+      "latency": 8.05,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
@@ -11737,11 +11720,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.175,
+      "inputPrice": 0.17,
       "outputPrice": 0.4,
-      "blendedPrice": 0.23124999999999998,
-      "outputSpeed": 62.93,
-      "latency": 3.52
+      "blendedPrice": 0.2275,
+      "outputSpeed": 63,
+      "latency": 3.48
     },
     {
       "id": "d0b3d47e-aec6-425e-9de7-168dcc6d1e28",
@@ -11758,8 +11741,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 92.27,
-      "latency": 1.98
+      "outputSpeed": 88,
+      "latency": 2.09
     },
     {
       "id": "d1122eff-ee85-4fdc-8a9f-23bee6590667",
@@ -11816,6 +11799,41 @@
       "latency": null
     },
     {
+      "id": "d17d37b6-218d-4933-a82e-02a44da5d142",
+      "slug": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "creator": "Amazon",
+      "creatorId": "bb5a4e55-7969-4ab4-8702-3b9fd6547dc2",
+      "releaseDate": "2026-12-01",
+      "reasoning": false,
+      "intelligence": 38,
+      "coding": null,
+      "agentic": null,
+      "costPerTask": 1.67,
+      "inputPrice": 1,
+      "outputPrice": 3,
+      "blendedPrice": 1.5,
+      "outputSpeed": 281,
+      "latency": 16.85,
+      "dimensions": {
+        "pillars": {
+          "coding": 38.87,
+          "akw": 56.66,
+          "science": 28.76,
+          "reasoning": 20.5,
+          "knowledge": 62
+        },
+        "pillarCosts": {
+          "coding": 2.2035,
+          "akw": 1.8879,
+          "science": 2.7855,
+          "reasoning": 0.0972,
+          "knowledge": 0.1021
+        },
+        "openWeights": true
+      }
+    },
+    {
       "id": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
       "slug": "tencent-hy4",
       "name": "Tencent Hy4",
@@ -11823,15 +11841,15 @@
       "creatorId": "a4e5bd55-a6cd-4dcf-8d4a-1d9643cd3826",
       "releaseDate": "2026-11-03",
       "reasoning": false,
-      "intelligence": 34.6,
+      "intelligence": 35,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.0311,
-      "inputPrice": 0.834,
-      "outputPrice": 2.501,
-      "blendedPrice": 1.25075,
-      "outputSpeed": 101.75,
-      "latency": 2.79,
+      "costPerTask": 1.03,
+      "inputPrice": 0.83,
+      "outputPrice": 2.5,
+      "blendedPrice": 1.2475,
+      "outputSpeed": 100,
+      "latency": 2.8,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
@@ -11899,15 +11917,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-09-30",
       "reasoning": false,
-      "intelligence": 50.5,
+      "intelligence": 51,
       "coding": null,
       "agentic": null,
-      "costPerTask": 7.0616,
+      "costPerTask": 7.06,
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 78.13,
-      "latency": 36.08
+      "outputSpeed": 78,
+      "latency": 33.89
     },
     {
       "id": "d370fcbf-c4a1-41a2-abc4-d204fcc3fcbf",
@@ -11942,8 +11960,8 @@
       "inputPrice": 1,
       "outputPrice": 3,
       "blendedPrice": 1.5,
-      "outputSpeed": 31.77,
-      "latency": 5.01
+      "outputSpeed": 31,
+      "latency": 5.04
     },
     {
       "id": "d3e20e76-9e1a-45b6-b809-ad6aa37430cf",
@@ -11960,8 +11978,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 110.52,
-      "latency": 1.55
+      "outputSpeed": 102,
+      "latency": 1.56
     },
     {
       "id": "d49c8680-e29b-400e-9511-824f7ddebe07",
@@ -11971,15 +11989,15 @@
       "creatorId": "a31a9071-6144-4dbb-92dc-2e02d653ecea",
       "releaseDate": "2026-10-19",
       "reasoning": false,
-      "intelligence": 29.1,
+      "intelligence": 29,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.492,
+      "costPerTask": 0.49,
       "inputPrice": 0.15,
       "outputPrice": 0.6,
       "blendedPrice": 0.26249999999999996,
-      "outputSpeed": 126.45,
-      "latency": 1.48
+      "outputSpeed": 118,
+      "latency": 1.45
     },
     {
       "id": "d4be6393-8915-436c-a3a8-4e59bd5c89a9",
@@ -12007,15 +12025,15 @@
       "creatorId": "5db3af1a-e372-4c62-98bd-f6027eeaf990",
       "releaseDate": "2026-11-07",
       "reasoning": false,
-      "intelligence": 24.1,
+      "intelligence": 24,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.4515,
+      "costPerTask": 0.45,
       "inputPrice": 0.1,
       "outputPrice": 0.3,
       "blendedPrice": 0.15000000000000002,
-      "outputSpeed": 136.96,
-      "latency": 3.19,
+      "outputSpeed": 122,
+      "latency": 3.34,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
@@ -12030,15 +12048,15 @@
       "creatorId": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
       "releaseDate": "2026-08-13",
       "reasoning": false,
-      "intelligence": 12.6,
+      "intelligence": 13,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.977,
+      "costPerTask": 0.98,
       "inputPrice": 1.32,
       "outputPrice": 3.96,
       "blendedPrice": 1.98,
-      "outputSpeed": 73.15,
-      "latency": 2.89
+      "outputSpeed": 73,
+      "latency": 3.1
     },
     {
       "id": "d4fc3f33-f2b0-4da1-88ee-f1f82bd4de31",
@@ -12055,8 +12073,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.25,
       "blendedPrice": 0.4625,
-      "outputSpeed": 153.67,
-      "latency": 59.02
+      "outputSpeed": 151,
+      "latency": 52.08
     },
     {
       "id": "d5170215-69be-4129-849b-26d8d8825bfc",
@@ -12073,8 +12091,8 @@
       "inputPrice": 1.25,
       "outputPrice": 4.25,
       "blendedPrice": 2,
-      "outputSpeed": 243.89,
-      "latency": 10.5
+      "outputSpeed": 218,
+      "latency": 8.76
     },
     {
       "id": "d58b9ada-fd9d-4fff-a086-242034657963",
@@ -12091,8 +12109,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 99.05,
-      "latency": 1.42
+      "outputSpeed": 94,
+      "latency": 1.26
     },
     {
       "id": "d58cf573-1bd3-4d1f-9182-5482a460f570",
@@ -12106,11 +12124,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.215,
+      "inputPrice": 0.21,
       "outputPrice": 1.39,
-      "blendedPrice": 0.50875,
-      "outputSpeed": 38.62,
-      "latency": 2.75
+      "blendedPrice": 0.505,
+      "outputSpeed": 35,
+      "latency": 2.7
     },
     {
       "id": "d61493e2-43ff-460c-9054-eaf6ba317360",
@@ -12127,8 +12145,8 @@
       "inputPrice": 1.25,
       "outputPrice": 4.25,
       "blendedPrice": 2,
-      "outputSpeed": 242.2,
-      "latency": 7.63
+      "outputSpeed": 213,
+      "latency": 7.27
     },
     {
       "id": "d621247c-d47e-458c-82cb-a166bc3b37e5",
@@ -12145,8 +12163,8 @@
       "inputPrice": 0.28,
       "outputPrice": 0.42,
       "blendedPrice": 0.315,
-      "outputSpeed": 32.79,
-      "latency": 3.62
+      "outputSpeed": 33,
+      "latency": 3.57
     },
     {
       "id": "d6f43d0a-e8c4-447c-9ff7-5cf0a9d59aa3",
@@ -12163,8 +12181,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 76.15,
-      "latency": 25.06
+      "outputSpeed": 70,
+      "latency": 23.13
     },
     {
       "id": "d734e2ce-5cf8-467f-8148-586d02671333",
@@ -12192,7 +12210,7 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-04-03",
       "reasoning": false,
-      "intelligence": 4.8,
+      "intelligence": 5,
       "coding": null,
       "agentic": null,
       "costPerTask": null,
@@ -12214,11 +12232,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.1119,
-      "outputPrice": 0.2338,
-      "blendedPrice": 0.142375,
-      "outputSpeed": 135.88,
-      "latency": 1.23
+      "inputPrice": 0.11,
+      "outputPrice": 0.23,
+      "blendedPrice": 0.14,
+      "outputSpeed": 122,
+      "latency": 1.12
     },
     {
       "id": "d925845d-39ad-4de3-8495-f176b79828c0",
@@ -12250,11 +12268,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 4,
-      "outputPrice": 20,
-      "blendedPrice": 8,
-      "outputSpeed": 109.94,
-      "latency": 51.1
+      "inputPrice": 5,
+      "outputPrice": 30,
+      "blendedPrice": 11.25,
+      "outputSpeed": 106,
+      "latency": 52.74
     },
     {
       "id": "d97713f2-afa6-4f8d-b2f3-ac89a24c4d6c",
@@ -12271,7 +12289,7 @@
       "inputPrice": 0.15,
       "outputPrice": 0.15,
       "blendedPrice": 0.15,
-      "outputSpeed": 54.54,
+      "outputSpeed": 55,
       "latency": 0.84
     },
     {
@@ -12286,11 +12304,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 4,
-      "outputPrice": 20,
-      "blendedPrice": 8,
-      "outputSpeed": 120.94,
-      "latency": 18.31
+      "inputPrice": 5,
+      "outputPrice": 30,
+      "blendedPrice": 11.25,
+      "outputSpeed": 112,
+      "latency": 19.41
     },
     {
       "id": "da2642fe-9f73-4788-b5af-24edcd55b37e",
@@ -12307,8 +12325,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 125.16,
-      "latency": 15.06
+      "outputSpeed": 118,
+      "latency": 18.08
     },
     {
       "id": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
@@ -12318,15 +12336,15 @@
       "creatorId": "8f3f9fdd-e42f-4814-a35e-5da1925b539b",
       "releaseDate": "2026-11-20",
       "reasoning": false,
-      "intelligence": 20.1,
+      "intelligence": 20,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.5865,
+      "costPerTask": 0.59,
       "inputPrice": 0.15,
       "outputPrice": 0.5,
       "blendedPrice": 0.2375,
-      "outputSpeed": 153.76,
-      "latency": 1.93
+      "outputSpeed": 153,
+      "latency": 2.04
     },
     {
       "id": "da9fe224-8af3-46d7-a8c4-6220779c3f35",
@@ -12341,10 +12359,10 @@
       "agentic": null,
       "costPerTask": null,
       "inputPrice": 0.19,
-      "outputPrice": 0.765,
-      "blendedPrice": 0.33375,
-      "outputSpeed": 156.91,
-      "latency": 1.21
+      "outputPrice": 0.77,
+      "blendedPrice": 0.335,
+      "outputSpeed": 145,
+      "latency": 1.63
     },
     {
       "id": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
@@ -12354,15 +12372,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-11-12",
       "reasoning": false,
-      "intelligence": 54.1,
+      "intelligence": 54,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.1602,
+      "costPerTask": 3.16,
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "blendedPrice": 3,
-      "outputSpeed": 170.49,
-      "latency": 45.92,
+      "outputSpeed": 159,
+      "latency": 44.19,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
@@ -12397,12 +12415,12 @@
       "intelligence": 51,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.8733,
+      "costPerTask": 1.87,
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "blendedPrice": 3,
-      "outputSpeed": 168.1,
-      "latency": 17.59,
+      "outputSpeed": 155,
+      "latency": 19.33,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "dae0262d-26a4-44d1-925a-6f2731cbda6a",
@@ -12460,8 +12478,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.2,
       "blendedPrice": 0.125,
-      "outputSpeed": 138.67,
-      "latency": 0.65
+      "outputSpeed": 136,
+      "latency": 0.66
     },
     {
       "id": "dbe7c625-3100-4463-b479-a228c41f75dd",
@@ -12478,8 +12496,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 267.51,
-      "latency": 0.84
+      "outputSpeed": 247,
+      "latency": 0.87
     },
     {
       "id": "dbf63365-127f-41ee-9e51-81173adb3502",
@@ -12489,15 +12507,15 @@
       "creatorId": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
       "releaseDate": "2026-11-09",
       "reasoning": false,
-      "intelligence": 36.1,
+      "intelligence": 36,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.1359,
+      "costPerTask": 0.14,
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 352.92,
-      "latency": 6.21,
+      "outputSpeed": 338,
+      "latency": 6.23,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "dbf63365-127f-41ee-9e51-81173adb3502",
@@ -12536,8 +12554,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.2,
       "blendedPrice": 0.45,
-      "outputSpeed": 99.2,
-      "latency": 1.39
+      "outputSpeed": 92,
+      "latency": 1.43
     },
     {
       "id": "dd059b25-d82a-4ead-82a4-4adceaaec48b",
@@ -12547,15 +12565,15 @@
       "creatorId": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
       "releaseDate": "2026-04-29",
       "reasoning": false,
-      "intelligence": 4.6,
+      "intelligence": 5,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.0391,
+      "costPerTask": 1.04,
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "blendedPrice": 3,
-      "outputSpeed": 131.3,
-      "latency": 8.12
+      "outputSpeed": 129,
+      "latency": 8.21
     },
     {
       "id": "dd738be7-2b69-4775-91a5-8851d3341c2d",
@@ -12691,15 +12709,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-09-22",
       "reasoning": false,
-      "intelligence": 57.5,
+      "intelligence": 58,
       "coding": null,
       "agentic": null,
-      "costPerTask": 6.0472,
+      "costPerTask": 6.05,
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 107.92,
-      "latency": 74.74
+      "outputSpeed": 107,
+      "latency": 71.92
     },
     {
       "id": "df8d14e0-3997-4e4d-b4ad-9c047acc9c69",
@@ -12716,8 +12734,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 61.29,
-      "latency": 124.45
+      "outputSpeed": 59,
+      "latency": 99.62
     },
     {
       "id": "df95f83f-5ebb-466a-9d2d-b95efc8c012c",
@@ -12749,9 +12767,9 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 1.635,
+      "inputPrice": 1.64,
       "outputPrice": 2.75,
-      "blendedPrice": 1.91375,
+      "blendedPrice": 1.9175,
       "outputSpeed": null,
       "latency": null
     },
@@ -12799,15 +12817,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-03",
       "reasoning": false,
-      "intelligence": 54.9,
+      "intelligence": 55,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.2386,
+      "costPerTask": 3.24,
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 53.21,
-      "latency": 33.4
+      "outputSpeed": 46,
+      "latency": 41.88
     },
     {
       "id": "e18e5e6a-5a31-4c0b-b80b-ac401392f446",
@@ -12824,8 +12842,8 @@
       "inputPrice": 0.05,
       "outputPrice": 0.4,
       "blendedPrice": 0.1375,
-      "outputSpeed": 219,
-      "latency": 42.45
+      "outputSpeed": 208,
+      "latency": 40.54
     },
     {
       "id": "e1bfc488-5f48-4d42-abf6-7f3c53d79f9c",
@@ -12889,15 +12907,15 @@
       "creatorId": "0c303112-430d-4367-a484-51defaa2e166",
       "releaseDate": "2026-10-15",
       "reasoning": false,
-      "intelligence": 13.6,
+      "intelligence": 14,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.5453,
+      "costPerTask": 0.51,
       "inputPrice": 0.15,
       "outputPrice": 0.5,
       "blendedPrice": 0.2375,
-      "outputSpeed": 331.72,
-      "latency": 0.86,
+      "outputSpeed": 329,
+      "latency": 0.87,
       "dimensions": {
         "pillars": {
           "coding": 3.05,
@@ -12907,11 +12925,11 @@
           "knowledge": 53.83
         },
         "pillarCosts": {
-          "coding": 1.1452,
-          "akw": 0.4911,
-          "science": 0.7051,
+          "coding": 1.0657,
+          "akw": 0.4599,
+          "science": 0.6587,
           "reasoning": 0.0213,
-          "knowledge": 0.0278
+          "knowledge": 0.0264
         },
         "openWeights": true
       }
@@ -12942,15 +12960,15 @@
       "creatorId": "8f3f9fdd-e42f-4814-a35e-5da1925b539b",
       "releaseDate": "2026-11-05",
       "reasoning": false,
-      "intelligence": 30.7,
+      "intelligence": 31,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.1784,
+      "costPerTask": 1.18,
       "inputPrice": 0.3,
       "outputPrice": 1,
       "blendedPrice": 0.475,
-      "outputSpeed": 105.48,
-      "latency": 1.14,
+      "outputSpeed": 106,
+      "latency": 1.11,
       "dimensions": {
         "pillars": {
           "coding": 19.49,
@@ -13002,8 +13020,8 @@
       "inputPrice": 0.075,
       "outputPrice": 0.22,
       "blendedPrice": 0.11124999999999999,
-      "outputSpeed": 165.98,
-      "latency": 1.88
+      "outputSpeed": 149,
+      "latency": 1.94
     },
     {
       "id": "e34ffffb-d8e1-4f5c-a2c7-3ca19c235eeb",
@@ -13092,8 +13110,8 @@
       "inputPrice": 0.05,
       "outputPrice": 0.08,
       "blendedPrice": 0.05750000000000001,
-      "outputSpeed": 67.77,
-      "latency": 0.67
+      "outputSpeed": 60,
+      "latency": 0.7
     },
     {
       "id": "e76e0fe5-93ca-4272-9359-2eb1740467d1",
@@ -13103,15 +13121,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-29",
       "reasoning": false,
-      "intelligence": 34.8,
+      "intelligence": 35,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.1615,
+      "costPerTask": 0.16,
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 47.47,
-      "latency": 2.99
+      "outputSpeed": 43,
+      "latency": 2.95
     },
     {
       "id": "e8aa417f-18fe-46b0-ba62-ef99785a9585",
@@ -13128,8 +13146,8 @@
       "inputPrice": 1.4,
       "outputPrice": 4.4,
       "blendedPrice": 2.15,
-      "outputSpeed": 167.52,
-      "latency": 1.52
+      "outputSpeed": 141,
+      "latency": 1.53
     },
     {
       "id": "e8d4100e-165b-4c5d-ac11-ac553590a334",
@@ -13157,15 +13175,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-10-26",
       "reasoning": false,
-      "intelligence": 45.3,
+      "intelligence": 45,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.4007,
+      "costPerTask": 0.4,
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 64.1,
-      "latency": 37
+      "outputSpeed": 62,
+      "latency": 38.8
     },
     {
       "id": "e8ffd75b-766f-4551-8c52-6e54706220eb",
@@ -13193,15 +13211,15 @@
       "creatorId": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
       "releaseDate": "2026-08-13",
       "reasoning": false,
-      "intelligence": 20.8,
+      "intelligence": 21,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.8485,
+      "costPerTask": 0.85,
       "inputPrice": 1.32,
       "outputPrice": 3.96,
       "blendedPrice": 1.98,
-      "outputSpeed": 77.48,
-      "latency": 2.45
+      "outputSpeed": 76,
+      "latency": 2.46
     },
     {
       "id": "e97a4ef5-e817-480e-9595-12f81dc4974f",
@@ -13211,15 +13229,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-09-03",
       "reasoning": false,
-      "intelligence": 51.7,
+      "intelligence": 52,
       "coding": null,
       "agentic": null,
-      "costPerTask": 2.7324,
+      "costPerTask": 2.73,
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 53.21,
-      "latency": 5.69
+      "outputSpeed": 46,
+      "latency": 5.29
     },
     {
       "id": "e98e911e-9fb2-4a9a-826e-3d681d0cdca8",
@@ -13236,8 +13254,8 @@
       "inputPrice": 5,
       "outputPrice": 15,
       "blendedPrice": 7.5,
-      "outputSpeed": 109.65,
-      "latency": 1.72
+      "outputSpeed": 94,
+      "latency": 1.86
     },
     {
       "id": "e994a6e0-d36b-4dab-8ae1-c1b469e4d9e2",
@@ -13247,7 +13265,7 @@
       "creatorId": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
       "releaseDate": "2026-10-12",
       "reasoning": false,
-      "intelligence": 49.9,
+      "intelligence": 50,
       "coding": null,
       "agentic": null,
       "costPerTask": null,
@@ -13283,8 +13301,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 82.3,
-      "latency": 17.25
+      "outputSpeed": 79,
+      "latency": 12.77
     },
     {
       "id": "ea3e1f50-f62d-41d2-849a-9af0413e4d37",
@@ -13294,15 +13312,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-10-26",
       "reasoning": false,
-      "intelligence": 42.5,
+      "intelligence": 43,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.2593,
+      "costPerTask": 0.26,
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 61.66,
-      "latency": 12.33
+      "outputSpeed": 60,
+      "latency": 12.16
     },
     {
       "id": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
@@ -13312,15 +13330,15 @@
       "creatorId": "b5c0639a-cc9c-443b-a07e-bae6b7088933",
       "releaseDate": "2026-10-29",
       "reasoning": false,
-      "intelligence": 26.1,
+      "intelligence": 26,
       "coding": null,
       "agentic": null,
-      "costPerTask": 2.0617,
+      "costPerTask": 2.06,
       "inputPrice": 0.7,
       "outputPrice": 2.1,
       "blendedPrice": 1.0499999999999998,
-      "outputSpeed": 92.29,
-      "latency": 3.07,
+      "outputSpeed": 89,
+      "latency": 3.27,
       "dimensions": {
         "pillars": {
           "coding": 19.85,
@@ -13365,15 +13383,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-09-22",
       "reasoning": false,
-      "intelligence": 48.3,
+      "intelligence": 48,
       "coding": null,
       "agentic": null,
-      "costPerTask": 2.4511,
+      "costPerTask": 2.45,
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 101.38,
-      "latency": 14.61
+      "outputSpeed": 104,
+      "latency": 15.26
     },
     {
       "id": "eab1492c-b853-4852-aa71-06b0ec2481c1",
@@ -13516,8 +13534,8 @@
       "inputPrice": 0.12,
       "outputPrice": 0.24,
       "blendedPrice": 0.15,
-      "outputSpeed": 44.43,
-      "latency": 0.62
+      "outputSpeed": 38,
+      "latency": 0.67
     },
     {
       "id": "ee708f92-374e-4123-b900-e22d7b2afc19",
@@ -13531,11 +13549,11 @@
       "coding": null,
       "agentic": null,
       "costPerTask": null,
-      "inputPrice": 0.125,
+      "inputPrice": 0.13,
       "outputPrice": 0.5,
-      "blendedPrice": 0.21875,
-      "outputSpeed": 39.99,
-      "latency": 1.71
+      "blendedPrice": 0.2225,
+      "outputSpeed": 40,
+      "latency": 1.93
     },
     {
       "id": "eebfef01-709e-4ffe-b72f-0db75ef2434b",
@@ -13552,8 +13570,8 @@
       "inputPrice": 0.25,
       "outputPrice": 2,
       "blendedPrice": 0.6875,
-      "outputSpeed": 118.82,
-      "latency": 3.65
+      "outputSpeed": 109,
+      "latency": 3.61
     },
     {
       "id": "effcd151-7c31-4437-af3d-e88daeae9385",
@@ -13570,8 +13588,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 100.17,
-      "latency": 4.28
+      "outputSpeed": 94,
+      "latency": 2.87
     },
     {
       "id": "f0083258-8646-45b8-8082-7aaf6c2ea82a",
@@ -13581,14 +13599,14 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2025-08-05",
       "reasoning": false,
-      "intelligence": 3.8,
+      "intelligence": 4,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.3453,
+      "costPerTask": 0.35,
       "inputPrice": 0.15,
       "outputPrice": 0.6,
       "blendedPrice": 0.26249999999999996,
-      "outputSpeed": 186.49,
+      "outputSpeed": 185,
       "latency": 1.33
     },
     {
@@ -13599,15 +13617,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-11-12",
       "reasoning": false,
-      "intelligence": 41.1,
+      "intelligence": 41,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.798,
+      "costPerTask": 0.8,
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "blendedPrice": 3,
-      "outputSpeed": 162.23,
-      "latency": 12.34,
+      "outputSpeed": 159,
+      "latency": 12.53,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "f0537484-af30-4a8a-bf34-368c552e5cfd",
@@ -13622,15 +13640,15 @@
       "creatorId": "58b835bf-4c87-4f87-a846-df4b692c6e7d",
       "releaseDate": "2026-10-17",
       "reasoning": false,
-      "intelligence": 32.4,
+      "intelligence": 32,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.6021,
+      "costPerTask": 0.6,
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 166.49,
-      "latency": 0.92,
+      "outputSpeed": 162,
+      "latency": 0.91,
       "dimensions": {
         "pillars": {
           "coding": 30.28,
@@ -13664,8 +13682,8 @@
       "inputPrice": 1,
       "outputPrice": 3.2,
       "blendedPrice": 1.55,
-      "outputSpeed": 66.02,
-      "latency": 2
+      "outputSpeed": 68,
+      "latency": 1.92
     },
     {
       "id": "f1d52583-9d20-4099-99ac-b5df9430c3b6",
@@ -13682,8 +13700,8 @@
       "inputPrice": 0.06,
       "outputPrice": 0.23,
       "blendedPrice": 0.10250000000000001,
-      "outputSpeed": 135.44,
-      "latency": 5.83
+      "outputSpeed": 141,
+      "latency": 2.62
     },
     {
       "id": "f232d373-e666-488c-b0f2-39ef90321f64",
@@ -13693,7 +13711,7 @@
       "creatorId": "4df238a9-d4fd-4cf2-ab1e-d12956c41f9b",
       "releaseDate": "2026-11-23",
       "reasoning": false,
-      "intelligence": 23.4,
+      "intelligence": 23,
       "coding": null,
       "agentic": null,
       "costPerTask": null,
@@ -13718,8 +13736,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 57.45,
-      "latency": 1.3
+      "outputSpeed": 58,
+      "latency": 1.33
     },
     {
       "id": "f2f60e3a-e5f5-4471-acd2-9f2f29c76007",
@@ -13747,15 +13765,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-09-22",
       "reasoning": false,
-      "intelligence": 51.8,
+      "intelligence": 52,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.4647,
+      "costPerTask": 3.46,
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 104.87,
-      "latency": 24.38
+      "outputSpeed": 104,
+      "latency": 24.12
     },
     {
       "id": "f3169f25-8c6f-48e4-ae87-0cf872dc0ec1",
@@ -13772,8 +13790,8 @@
       "inputPrice": 0.12,
       "outputPrice": 0.5,
       "blendedPrice": 0.215,
-      "outputSpeed": 102.08,
-      "latency": 0.36
+      "outputSpeed": 98,
+      "latency": 0.34
     },
     {
       "id": "f371ad68-6947-4767-a78f-1f6c81f96b93",
@@ -13790,7 +13808,7 @@
       "inputPrice": 0.5,
       "outputPrice": 3,
       "blendedPrice": 1.125,
-      "outputSpeed": 50.68,
+      "outputSpeed": 50,
       "latency": 2.34
     },
     {
@@ -13826,8 +13844,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 89.21,
-      "latency": 5.92
+      "outputSpeed": 91,
+      "latency": 6.34
     },
     {
       "id": "f4e8194a-d0e6-48eb-92be-4307de5aeeec",
@@ -13844,8 +13862,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.4,
       "blendedPrice": 0.17500000000000002,
-      "outputSpeed": 345.36,
-      "latency": 13.55
+      "outputSpeed": 313,
+      "latency": 11.09
     },
     {
       "id": "f586801a-2cff-4e77-8322-577cd57bbdd1",
@@ -13855,14 +13873,14 @@
       "creatorId": "8f3f9fdd-e42f-4814-a35e-5da1925b539b",
       "releaseDate": "2026-07-30",
       "reasoning": false,
-      "intelligence": 9.6,
+      "intelligence": 10,
       "coding": null,
       "agentic": null,
       "costPerTask": 0.0614,
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 133.59,
+      "outputSpeed": 134,
       "latency": 1.22
     },
     {
@@ -13909,15 +13927,15 @@
       "creatorId": "faddc6d9-2c14-445f-9b28-56726f59c793",
       "releaseDate": "2026-09-02",
       "reasoning": false,
-      "intelligence": 22.5,
+      "intelligence": 22,
       "coding": null,
       "agentic": null,
       "costPerTask": null,
       "inputPrice": 0.75,
       "outputPrice": 3.75,
       "blendedPrice": 1.5,
-      "outputSpeed": 90.03,
-      "latency": 7.09
+      "outputSpeed": 88,
+      "latency": 7.4
     },
     {
       "id": "f73f4711-9c61-40a7-a258-b71c14727f53",
@@ -13952,8 +13970,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 90.54,
-      "latency": 1.84
+      "outputSpeed": 96,
+      "latency": 1.57
     },
     {
       "id": "f78138d6-2e04-4a84-919a-20d177cb6ff1",
@@ -13988,8 +14006,8 @@
       "inputPrice": 1.4,
       "outputPrice": 4.4,
       "blendedPrice": 2.15,
-      "outputSpeed": 79.23,
-      "latency": 1.9
+      "outputSpeed": 75,
+      "latency": 1.82
     },
     {
       "id": "f7d2fc3e-1f7b-405f-818c-07952a4af78f",
@@ -14006,8 +14024,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 39.13,
-      "latency": 4.87
+      "outputSpeed": 37,
+      "latency": 4.74
     },
     {
       "id": "f818a7bb-6f23-4b24-8d52-6b9c1a5ca628",
@@ -14096,8 +14114,8 @@
       "inputPrice": 0.53,
       "outputPrice": 1.59,
       "blendedPrice": 0.795,
-      "outputSpeed": 81.9,
-      "latency": 2.56
+      "outputSpeed": 77,
+      "latency": 2.59
     },
     {
       "id": "fbc58677-e324-4b45-a979-7fd8eec555cd",
@@ -14132,8 +14150,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.5,
       "blendedPrice": 0.85,
-      "outputSpeed": 124.57,
-      "latency": 19.83
+      "outputSpeed": 133,
+      "latency": 19.74
     },
     {
       "id": "fc4223e8-4586-4ca1-97ca-bb55ff586947",
@@ -14168,8 +14186,8 @@
       "inputPrice": 0.31,
       "outputPrice": 1,
       "blendedPrice": 0.4825,
-      "outputSpeed": 68.4,
-      "latency": 1.37
+      "outputSpeed": 69,
+      "latency": 1.41
     },
     {
       "id": "fd4454ff-e703-46c0-a7f5-fa69af09486d",
@@ -14186,8 +14204,8 @@
       "inputPrice": 0.25,
       "outputPrice": 2,
       "blendedPrice": 0.6875,
-      "outputSpeed": 146.13,
-      "latency": 12.19
+      "outputSpeed": 149,
+      "latency": 10.62
     },
     {
       "id": "fdc1913b-9497-45ef-83f7-17dae756f37e",
@@ -14197,15 +14215,15 @@
       "creatorId": "f0aa413f-e8ae-4fcd-9c48-0e049f4f3128",
       "releaseDate": "2026-11-09",
       "reasoning": false,
-      "intelligence": 61.9,
+      "intelligence": 62,
       "coding": null,
       "agentic": null,
-      "costPerTask": 9.0784,
+      "costPerTask": 9.08,
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 107.65,
-      "latency": 23.92,
+      "outputSpeed": 108,
+      "latency": 24.03,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "fdc1913b-9497-45ef-83f7-17dae756f37e",
@@ -14263,8 +14281,8 @@
       "inputPrice": 1.25,
       "outputPrice": 2.5,
       "blendedPrice": 1.5625,
-      "outputSpeed": 73.48,
-      "latency": 5.69
+      "outputSpeed": 74,
+      "latency": 5.04
     },
     {
       "id": "fe4c0848-e284-4e52-a79d-cdc28392f1a9",
@@ -14281,8 +14299,8 @@
       "inputPrice": 0.14,
       "outputPrice": 0.28,
       "blendedPrice": 0.17500000000000002,
-      "outputSpeed": 146.77,
-      "latency": 1.52
+      "outputSpeed": 125,
+      "latency": 1.36
     },
     {
       "id": "fe959a7a-944c-4ba8-8e41-349712599b39",
@@ -14292,15 +14310,15 @@
       "creatorId": "e67e56e3-15cd-43db-b679-da4660a69f41",
       "releaseDate": "2026-11-17",
       "reasoning": false,
-      "intelligence": 60.3,
+      "intelligence": 60,
       "coding": null,
       "agentic": null,
-      "costPerTask": 2.0739,
+      "costPerTask": 2.07,
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 39.88,
-      "latency": 22.79
+      "outputSpeed": 39,
+      "latency": 20.41
     },
     {
       "id": "feb02d3b-ff8d-4ed4-b165-13f8d4a7192c",
@@ -14328,15 +14346,15 @@
       "creatorId": "d874d370-74d3-4fa0-ba00-5272f92f946b",
       "releaseDate": "2026-11-16",
       "reasoning": false,
-      "intelligence": 42.8,
+      "intelligence": 43,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.2681,
+      "costPerTask": 3.27,
       "inputPrice": 1.5,
       "outputPrice": 4.5,
       "blendedPrice": 2.25,
-      "outputSpeed": 83.76,
-      "latency": 6.1,
+      "outputSpeed": 86,
+      "latency": 5.45,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
@@ -14368,15 +14386,15 @@
       "creatorId": "e1694725-0192-4e54-b1b8-c97e816c6cbe",
       "releaseDate": "2026-10-12",
       "reasoning": false,
-      "intelligence": 43.7,
+      "intelligence": 44,
       "coding": null,
       "agentic": null,
-      "costPerTask": 6.952,
+      "costPerTask": 6.95,
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 80.91,
-      "latency": 31.77,
+      "outputSpeed": 84,
+      "latency": 27.54,
       "dimensions": {
         "pillars": {
           "coding": 40.71,
@@ -14410,8 +14428,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 78.5,
-      "latency": 7
+      "outputSpeed": 75,
+      "latency": 6.32
     },
     {
       "id": "ff9bc5e5-a02f-4270-983e-4b3f834f3363",
@@ -14450,7 +14468,7 @@
       "latency": null
     }
   ],
-  "syncedAt": "2026-12-01T16:00:00.000Z",
+  "syncedAt": "2026-12-02T16:00:00.000Z",
   "refreshIntervalMs": 28800000,
   "indexVersion": 5,
   "source": {
