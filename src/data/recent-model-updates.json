@@ -1,6 +1,116 @@
 {
   "events": [
     {
+      "modelId": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
+      "name": "Step 5",
+      "creator": "StepFun",
+      "kind": "updated",
+      "observedAt": "2026-12-04T01:54:35.487Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 2.53,
+          "after": 1.48
+        }
+      ]
+    },
+    {
+      "modelId": "8d95d902-6b4e-476f-a3f8-3a77046385b3",
+      "name": "MiniCPM5-15B-A2.5B",
+      "creator": "OpenBMB",
+      "kind": "added",
+      "observedAt": "2026-12-04T01:54:35.487Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 11
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 0
+        }
+      ]
+    },
+    {
+      "modelId": "a6f93165-e4d1-4fee-a20b-eb0e966e4478",
+      "name": "Tencent Hy4 Flash",
+      "creator": "Tencent",
+      "kind": "added",
+      "observedAt": "2026-12-04T01:54:35.487Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 24
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.0562
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.07
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 0.28
+        }
+      ]
+    },
+    {
+      "modelId": "b89c4faf-219e-4171-a1aa-e3bd2fd0a924",
+      "name": "Solar Pro 3",
+      "creator": "Upstage",
+      "kind": "updated",
+      "observedAt": "2026-12-04T01:54:35.487Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.15,
+          "after": null
+        },
+        {
+          "field": "outputPrice",
+          "before": 0.6,
+          "after": null
+        }
+      ]
+    },
+    {
+      "modelId": "d97713f2-afa6-4f8d-b2f3-ac89a24c4d6c",
+      "name": "Solar Mini",
+      "creator": "Upstage",
+      "kind": "updated",
+      "observedAt": "2026-12-04T01:54:35.487Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.15,
+          "after": null
+        },
+        {
+          "field": "outputPrice",
+          "before": 0.15,
+          "after": null
+        }
+      ]
+    },
+    {
       "modelId": "00f1248e-78e3-4230-8dc8-5e13ba8645e2",
       "name": "MiMo-V2.5-Pro (Reasoning)",
       "creator": "Xiaomi",
@@ -8106,76 +8216,6 @@
           "field": "intelligence",
           "before": 45,
           "after": 45.3
-        }
-      ]
-    },
-    {
-      "modelId": "e97a4ef5-e817-480e-9595-12f81dc4974f",
-      "name": "GPT-6 Astra (Medium)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 51.5,
-          "after": 51.6
-        }
-      ]
-    },
-    {
-      "modelId": "e994a6e0-d36b-4dab-8ae1-c1b469e4d9e2",
-      "name": "Muse Wonder Full (Max)",
-      "creator": "Meta",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 49.7,
-          "after": 50.1
-        }
-      ]
-    },
-    {
-      "modelId": "ea3e1f50-f62d-41d2-849a-9af0413e4d37",
-      "name": "GPT-6.1 Terra (High)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 42.3,
-          "after": 42.4
-        }
-      ]
-    },
-    {
-      "modelId": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
-      "name": "Mistral Large 4 (High)",
-      "creator": "Mistral",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 26,
-          "after": 26.1
-        }
-      ]
-    },
-    {
-      "modelId": "ea9e0da6-169f-43c6-92f5-730a10d6ff8d",
-      "name": "Claude Opus 5.5 (Medium, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 48.1,
-          "after": 48.2
         }
       ]
     }
