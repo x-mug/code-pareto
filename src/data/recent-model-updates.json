@@ -1,6 +1,93 @@
 {
   "events": [
     {
+      "modelId": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
+      "name": "MiniMax-M4",
+      "creator": "MiniMax",
+      "kind": "added",
+      "observedAt": "2026-12-05T08:54:46.265Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 47
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 1.74
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.8
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 3.1
+        }
+      ]
+    },
+    {
+      "modelId": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
+      "name": "Qwen4 35B A3B (Xhigh)",
+      "creator": "Alibaba",
+      "kind": "added",
+      "observedAt": "2026-12-05T08:54:46.265Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 25
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.55
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.06
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 0.36
+        }
+      ]
+    },
+    {
+      "modelId": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
+      "name": "GLM-5.4 (Max)",
+      "creator": "Z AI",
+      "kind": "added",
+      "observedAt": "2026-12-05T08:54:46.265Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 42
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 5.08
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 1.4
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 4.4
+        }
+      ]
+    },
+    {
       "modelId": "17822bbd-acfc-4d8f-8a6a-2fdd8296c259",
       "name": "Step 5",
       "creator": "StepFun",
@@ -8174,48 +8261,6 @@
           "field": "intelligence",
           "before": 28.9,
           "after": 29.1
-        }
-      ]
-    },
-    {
-      "modelId": "df5bf99d-d228-4715-b41b-19ca86118777",
-      "name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 57,
-          "after": 57.4
-        }
-      ]
-    },
-    {
-      "modelId": "e76e0fe5-93ca-4272-9359-2eb1740467d1",
-      "name": "GPT-6.1 Sol (Low)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 34.5,
-          "after": 34.8
-        }
-      ]
-    },
-    {
-      "modelId": "e8d443ba-8aca-4830-a186-ae869bb9c6fe",
-      "name": "GPT-6.1 Terra (Xhigh)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 45,
-          "after": 45.3
         }
       ]
     }
