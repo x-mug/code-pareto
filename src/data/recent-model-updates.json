@@ -1,6 +1,20 @@
 {
   "events": [
     {
+      "modelId": "7658b3fe-bf11-42c1-a82b-05166eae1755",
+      "name": "Ling 3.2 Flash",
+      "creator": "InclusionAI",
+      "kind": "added",
+      "observedAt": "2026-12-06T08:40:58.575Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 33
+        }
+      ]
+    },
+    {
       "modelId": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
       "name": "MiniMax-M4",
       "creator": "MiniMax",
@@ -8247,20 +8261,6 @@
           "field": "intelligence",
           "before": 29.2,
           "after": 29.4
-        }
-      ]
-    },
-    {
-      "modelId": "d49c8680-e29b-400e-9511-824f7ddebe07",
-      "name": "MiniMax-M3.1-Flash",
-      "creator": "MiniMax",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 28.9,
-          "after": 29.1
         }
       ]
     }
