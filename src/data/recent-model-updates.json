@@ -1,6 +1,88 @@
 {
   "events": [
     {
+      "modelId": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
+      "name": "GLM-5.4 (Low)",
+      "creator": "Z AI",
+      "kind": "added",
+      "observedAt": "2026-12-08T11:46:29.852Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 31
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 2.71
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 1.4
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 4.4
+        }
+      ]
+    },
+    {
+      "modelId": "7658b3fe-bf11-42c1-a82b-05166eae1755",
+      "name": "Ling 3.2 Flash",
+      "creator": "InclusionAI",
+      "kind": "updated",
+      "observedAt": "2026-12-08T11:46:29.852Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.76
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.075
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 0.22
+        }
+      ]
+    },
+    {
+      "modelId": "f2d8aa5d-0fc3-4596-815b-ee51d22b633b",
+      "name": "GLM-5.4 (High)",
+      "creator": "Z AI",
+      "kind": "added",
+      "observedAt": "2026-12-08T11:46:29.852Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 36
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 3.3
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 1.4
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 4.4
+        }
+      ]
+    },
+    {
       "modelId": "7658b3fe-bf11-42c1-a82b-05166eae1755",
       "name": "Ling 3.2 Flash",
       "creator": "InclusionAI",
@@ -8214,53 +8296,6 @@
           "field": "intelligence",
           "before": 28.5,
           "after": 28.6
-        }
-      ]
-    },
-    {
-      "modelId": "c441e158-a87d-4116-911b-93325e4b4f1c",
-      "name": "GPT-6.1 Terra (Medium)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 38.1,
-          "after": 38.2
-        }
-      ]
-    },
-    {
-      "modelId": "c50ea08c-88c0-4eb7-85b8-27f2bbf6d527",
-      "name": "GPT-6 Sol (Max)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 44.1
-        },
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 2.4657
-        }
-      ]
-    },
-    {
-      "modelId": "c955b262-a17f-4f1a-b097-6860b866295b",
-      "name": "GPT-6.1 Terra (Low)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 29.2,
-          "after": 29.4
         }
       ]
     }
