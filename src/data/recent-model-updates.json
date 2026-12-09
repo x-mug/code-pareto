@@ -1,6 +1,64 @@
 {
   "events": [
     {
+      "modelId": "77d3633a-0341-4326-965b-6dd3fc23cb55",
+      "name": "Muse Ember 1.1 (Max)",
+      "creator": "Meta",
+      "kind": "added",
+      "observedAt": "2026-12-09T12:31:56.728Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 41
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.0773
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.07
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 0.35
+        }
+      ]
+    },
+    {
+      "modelId": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
+      "name": "Solar Mini 4.5",
+      "creator": "Upstage",
+      "kind": "added",
+      "observedAt": "2026-12-09T12:31:56.728Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 24
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 1.02
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.1
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 0.4
+        }
+      ]
+    },
+    {
       "modelId": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
       "name": "GLM-5.4 (Low)",
       "creator": "Z AI",
@@ -8263,39 +8321,6 @@
           "field": "intelligence",
           "before": 25.3,
           "after": 25.6
-        }
-      ]
-    },
-    {
-      "modelId": "bcf8db0a-3bb6-4d82-9516-0f57370c85a6",
-      "name": "GPT-5.6 Terra (Max)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 32.2
-        },
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 3.7341
-        }
-      ]
-    },
-    {
-      "modelId": "c3b66080-fdcb-48e4-8ade-6baf77921c7c",
-      "name": "DeepSeek V4.1 Flash 1017 (High)",
-      "creator": "DeepSeek",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 28.5,
-          "after": 28.6
         }
       ]
     }
