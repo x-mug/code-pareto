@@ -1,6 +1,155 @@
 {
   "events": [
     {
+      "modelId": "3f4da354-bff9-4ed7-97a2-2fdbaa3005b8",
+      "name": "MiniMax-M4 (Medium)",
+      "creator": "MiniMax",
+      "kind": "added",
+      "observedAt": "2026-12-10T15:13:18.289Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 41
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 1.43
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.8
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 3.1
+        }
+      ]
+    },
+    {
+      "modelId": "51d0b717-953d-4b44-af61-406c6b7dff39",
+      "name": "Qwen3 VL 30B A3B Instruct",
+      "creator": "Alibaba",
+      "kind": "updated",
+      "observedAt": "2026-12-10T15:13:18.289Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.35,
+          "after": 0.5
+        },
+        {
+          "field": "outputPrice",
+          "before": 0.6,
+          "after": 0.5
+        }
+      ]
+    },
+    {
+      "modelId": "61b01ef1-bf47-428f-927a-9863c1a63598",
+      "name": "Nanbeige4.3-3B",
+      "creator": "Nanbeige",
+      "kind": "added",
+      "observedAt": "2026-12-10T15:13:18.289Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 15
+        }
+      ]
+    },
+    {
+      "modelId": "6ce80dcf-e45f-448b-b3e7-00a3109617eb",
+      "name": "MiniMax-M4 (Xhigh)",
+      "creator": "MiniMax",
+      "kind": "added",
+      "observedAt": "2026-12-10T15:13:18.289Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 42
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 1.81
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.8
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 3.1
+        }
+      ]
+    },
+    {
+      "modelId": "b3d91450-e480-47c1-b1dc-89d7caf309eb",
+      "name": "MiniMax-M4 (High)",
+      "creator": "MiniMax",
+      "kind": "added",
+      "observedAt": "2026-12-10T15:13:18.289Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 40
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 1.57
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.8
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 3.1
+        }
+      ]
+    },
+    {
+      "modelId": "f0e05550-97c8-4e5f-ba99-9bc4ac45f77b",
+      "name": "MiniMax-M4 (Low)",
+      "creator": "MiniMax",
+      "kind": "added",
+      "observedAt": "2026-12-10T15:13:18.289Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 40
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 1.32
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.8
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 3.1
+        }
+      ]
+    },
+    {
       "modelId": "77d3633a-0341-4326-965b-6dd3fc23cb55",
       "name": "Muse Ember 1.1 (Max)",
       "creator": "Meta",
@@ -8232,95 +8381,6 @@
           "field": "intelligence",
           "before": 43,
           "after": 43.3
-        }
-      ]
-    },
-    {
-      "modelId": "b0c462cf-f2d0-4126-9434-28db9502219f",
-      "name": "GPT-6.1 Terra (Max)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 51,
-          "after": 51.3
-        }
-      ]
-    },
-    {
-      "modelId": "b112af07-3bd5-4647-b09f-b23204361bb2",
-      "name": "Qwen3.8 Max (0902)",
-      "creator": "Alibaba",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 33.6,
-          "after": 33.7
-        }
-      ]
-    },
-    {
-      "modelId": "b171d979-5ec1-45de-b8b9-db1ee65e77ec",
-      "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 54.2,
-          "after": 54.5
-        }
-      ]
-    },
-    {
-      "modelId": "b25ac058-1e33-4c31-bbc9-a20c3ad0717a",
-      "name": "GPT-6.1 Sol (Max)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 54.5,
-          "after": 54.6
-        }
-      ]
-    },
-    {
-      "modelId": "b3866703-a9f7-4ea2-8f3f-b361c90aaf0e",
-      "name": "Gemini 4 Carbon (Low)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 53.7,
-          "after": 54.2
-        },
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 7.1866
-        }
-      ]
-    },
-    {
-      "modelId": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
-      "name": "Claude Sonnet 5.5 (Low, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 25.3,
-          "after": 25.6
         }
       ]
     }
