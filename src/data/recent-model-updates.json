@@ -1,6 +1,548 @@
 {
   "events": [
     {
+      "modelId": "092a3b0e-c5c8-45dc-bf1b-53673c8ff352",
+      "name": "GPT-6.1 Sol (Xhigh)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.76,
+          "after": 0.85
+        }
+      ]
+    },
+    {
+      "modelId": "17ea162c-86d3-46cb-8809-09fbc658e2aa",
+      "name": "MAI Code 2",
+      "creator": "Microsoft",
+      "kind": "added",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": []
+    },
+    {
+      "modelId": "19813eb2-460a-475c-af65-810bb8660fec",
+      "name": "GPT-6 Luna (Xhigh)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.1,
+          "after": 0.14
+        }
+      ]
+    },
+    {
+      "modelId": "1a71372e-1a52-40ea-a1c2-6b67b5790700",
+      "name": "Qwen4 35B A3B (High)",
+      "creator": "Alibaba",
+      "kind": "added",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 23
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.41
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.06
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 0.36
+        }
+      ]
+    },
+    {
+      "modelId": "1f541ef3-913f-4eb2-9d07-0e93c7a9a5e3",
+      "name": "GPT-6 Astra (Xhigh)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 3.66,
+          "after": 3.91
+        }
+      ]
+    },
+    {
+      "modelId": "20829974-af06-497e-9f42-77fb958d43b9",
+      "name": "Claude Haiku 5.5 (High)",
+      "creator": "Anthropic",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.16,
+          "after": 0.66
+        }
+      ]
+    },
+    {
+      "modelId": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
+      "name": "Grok 4.7 (Low)",
+      "creator": "SpaceXAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 2.92,
+          "after": 3.72
+        }
+      ]
+    },
+    {
+      "modelId": "272f5f03-aea9-4675-a244-2b753b618cdf",
+      "name": "Grok 4.7 (High)",
+      "creator": "SpaceXAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 6.18,
+          "after": 9.39
+        }
+      ]
+    },
+    {
+      "modelId": "2f339a97-9a0d-499a-9cb5-e0db665bfa25",
+      "name": "GPT-6 Astra (Max)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 6.24,
+          "after": 7.09
+        }
+      ]
+    },
+    {
+      "modelId": "36667da0-9222-4967-adbb-f7efa15ad213",
+      "name": "GPT-6 Luna (Medium)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.0422,
+          "after": 0.0459
+        }
+      ]
+    },
+    {
+      "modelId": "3b84fee3-b70a-41bc-819e-5fbdef9a0042",
+      "name": "GPT-6.1 Sol (High)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.59,
+          "after": 0.64
+        }
+      ]
+    },
+    {
+      "modelId": "4151e667-9456-4c94-907f-2526f9dc88af",
+      "name": "Qwen4 35B A3B (Low)",
+      "creator": "Alibaba",
+      "kind": "added",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 23
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.39
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.06
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 0.36
+        }
+      ]
+    },
+    {
+      "modelId": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
+      "name": "Claude Haiku 5.5 (Xhigh)",
+      "creator": "Anthropic",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.25,
+          "after": 1.09
+        }
+      ]
+    },
+    {
+      "modelId": "426d24c8-49ae-482a-b4a8-20f1c53f21c1",
+      "name": "GPT-5.6 Luna (Max)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.33,
+          "after": 0.34
+        }
+      ]
+    },
+    {
+      "modelId": "42908ae3-d3bd-4934-be19-fbff93d3fde8",
+      "name": "Claude Haiku 5.5 (Low)",
+      "creator": "Anthropic",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.0438,
+          "after": 0.12
+        }
+      ]
+    },
+    {
+      "modelId": "59627802-1546-422c-9a65-65b61c022d36",
+      "name": "Grok 4.7 (Xhigh)",
+      "creator": "SpaceXAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 7.77,
+          "after": 12.43
+        }
+      ]
+    },
+    {
+      "modelId": "63cb48ea-0b0c-4e07-8ded-6d28dec4fa28",
+      "name": "GPT-6 Luna (Non-reasoning)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.0714,
+          "after": 0.0985
+        }
+      ]
+    },
+    {
+      "modelId": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
+      "name": "GPT-6 Luna (Max)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.15,
+          "after": 0.2
+        }
+      ]
+    },
+    {
+      "modelId": "7a64ffc4-36c3-4369-981e-73abdd6ff5e2",
+      "name": "Muse Ember (Xhigh)",
+      "creator": "Meta",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.12,
+          "after": 0.15
+        }
+      ]
+    },
+    {
+      "modelId": "7d064a11-6e78-4030-b535-cdf940615041",
+      "name": "Claude Haiku 5.5 (Max)",
+      "creator": "Anthropic",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.41,
+          "after": 1.87
+        }
+      ]
+    },
+    {
+      "modelId": "7d1229bc-deea-4717-ba5b-f59a35d991e3",
+      "name": "GPT-6 Luna (High)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.0729,
+          "after": 0.0845
+        }
+      ]
+    },
+    {
+      "modelId": "8b911410-c083-4fc9-99a1-333b89c2bfa8",
+      "name": "MAI Code 2.1 (Max)",
+      "creator": "Microsoft",
+      "kind": "added",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": []
+    },
+    {
+      "modelId": "a2e51d62-ea4e-4f15-8be0-be9dc1fb489d",
+      "name": "GPT-6.1 Sol (Medium)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.36,
+          "after": 0.38
+        }
+      ]
+    },
+    {
+      "modelId": "a3f8100d-e38f-408b-b0fa-0085dae18dc1",
+      "name": "GPT-6 Astra (Low)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 1.42,
+          "after": 1.54
+        }
+      ]
+    },
+    {
+      "modelId": "af26fff4-8120-41be-a5f0-86aaea023f20",
+      "name": "Claude Haiku 5.5 (Medium)",
+      "creator": "Anthropic",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.0918,
+          "after": 0.34
+        }
+      ]
+    },
+    {
+      "modelId": "b25ac058-1e33-4c31-bbc9-a20c3ad0717a",
+      "name": "GPT-6.1 Sol (Max)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 1.27,
+          "after": 1.46
+        }
+      ]
+    },
+    {
+      "modelId": "bcf8db0a-3bb6-4d82-9516-0f57370c85a6",
+      "name": "GPT-5.6 Terra (Max)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 3.73,
+          "after": 3.87
+        }
+      ]
+    },
+    {
+      "modelId": "bf9708d8-933d-44f6-affa-b696a7a650c9",
+      "name": "GPT-6 Luna (Low)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.0051,
+          "after": 0.0056
+        }
+      ]
+    },
+    {
+      "modelId": "c50ea08c-88c0-4eb7-85b8-27f2bbf6d527",
+      "name": "GPT-6 Sol (Max)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 2.47,
+          "after": 3.28
+        }
+      ]
+    },
+    {
+      "modelId": "c99f3bde-7c08-4de8-bd5c-8ee9123ebffa",
+      "name": "gpt-oss-120b (Low)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.15,
+          "after": 0.13
+        },
+        {
+          "field": "outputPrice",
+          "before": 0.6,
+          "after": 0.59
+        }
+      ]
+    },
+    {
+      "modelId": "d3592abd-9b12-48be-abef-69e77074771c",
+      "name": "Qwen4 35B A3B (Non-reasoning)",
+      "creator": "Alibaba",
+      "kind": "added",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 14
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.65
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.06
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 0.36
+        }
+      ]
+    },
+    {
+      "modelId": "d6f43d0a-e8c4-447c-9ff7-5cf0a9d59aa3",
+      "name": "Grok 4.6 (Xhigh)",
+      "creator": "SpaceXAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 4.68,
+          "after": 6.26
+        }
+      ]
+    },
+    {
+      "modelId": "dbf63365-127f-41ee-9e51-81173adb3502",
+      "name": "Muse Ember (Max)",
+      "creator": "Meta",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.14,
+          "after": 0.18
+        }
+      ]
+    },
+    {
+      "modelId": "e05a4828-0536-4876-870d-a235023f992b",
+      "name": "GPT-6 Astra (High)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 3.24,
+          "after": 3.45
+        }
+      ]
+    },
+    {
+      "modelId": "e76e0fe5-93ca-4272-9359-2eb1740467d1",
+      "name": "GPT-6.1 Sol (Low)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.16,
+          "after": 0.17
+        }
+      ]
+    },
+    {
+      "modelId": "e97a4ef5-e817-480e-9595-12f81dc4974f",
+      "name": "GPT-6 Astra (Medium)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-11T16:15:09.187Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 2.73,
+          "after": 3
+        }
+      ]
+    },
+    {
       "modelId": "3f4da354-bff9-4ed7-97a2-2fdbaa3005b8",
       "name": "MiniMax-M4 (Medium)",
       "creator": "MiniMax",
@@ -7862,525 +8404,6 @@
           "field": "costPerTask",
           "before": null,
           "after": 0.977
-        }
-      ]
-    },
-    {
-      "modelId": "d6f43d0a-e8c4-447c-9ff7-5cf0a9d59aa3",
-      "name": "Grok 4.6 (Xhigh)",
-      "creator": "SpaceXAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T19:52:54.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 31
-        },
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 4.6786
-        }
-      ]
-    },
-    {
-      "modelId": "00f1248e-78e3-4230-8dc8-5e13ba8645e2",
-      "name": "MiMo-V2.5-Pro (Reasoning)",
-      "creator": "Xiaomi",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "inputPrice",
-          "before": 0.4125,
-          "after": 0.435
-        },
-        {
-          "field": "outputPrice",
-          "before": 1.02,
-          "after": 0.87
-        }
-      ]
-    },
-    {
-      "modelId": "042e8a37-fcd0-40f4-8f41-99215fb68eda",
-      "name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 30.3,
-          "after": 30.8
-        }
-      ]
-    },
-    {
-      "modelId": "05776db7-f5c0-40f7-b824-079160f8cfa8",
-      "name": "Claude Fable 5.1 (Low, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 38.5,
-          "after": 38.7
-        }
-      ]
-    },
-    {
-      "modelId": "092a3b0e-c5c8-45dc-bf1b-53673c8ff352",
-      "name": "GPT-6.1 Sol (Xhigh)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 52.3,
-          "after": 52.5
-        }
-      ]
-    },
-    {
-      "modelId": "0d3c777f-6817-42d7-9bb9-223314bc5a57",
-      "name": "GPT-6.1 Terra (Non-reasoning)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 30.4,
-          "after": 30.5
-        }
-      ]
-    },
-    {
-      "modelId": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
-      "name": "Gemini 4 Carbon (Medium)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 57.7,
-          "after": 58.3
-        }
-      ]
-    },
-    {
-      "modelId": "19813eb2-460a-475c-af65-810bb8660fec",
-      "name": "GPT-6 Luna (Xhigh)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 23.3,
-          "after": 23.5
-        }
-      ]
-    },
-    {
-      "modelId": "20829974-af06-497e-9f42-77fb958d43b9",
-      "name": "Claude Haiku 5.5 (High)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 29.6,
-          "after": 29.9
-        }
-      ]
-    },
-    {
-      "modelId": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
-      "name": "Grok 4.7 (Low)",
-      "creator": "SpaceXAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 30.9,
-          "after": 31.1
-        }
-      ]
-    },
-    {
-      "modelId": "268525e2-f873-4178-bc07-e6a0ee1f002d",
-      "name": "Claude Sonnet 5.5 (High, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 41.1,
-          "after": 41.5
-        }
-      ]
-    },
-    {
-      "modelId": "272f5f03-aea9-4675-a244-2b753b618cdf",
-      "name": "Grok 4.7 (High)",
-      "creator": "SpaceXAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 35,
-          "after": 35.2
-        }
-      ]
-    },
-    {
-      "modelId": "277f939a-985b-4b37-859d-b3eabc7c0b26",
-      "name": "MiniMax-M3",
-      "creator": "MiniMax",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 18.7,
-          "after": 18.9
-        }
-      ]
-    },
-    {
-      "modelId": "2f3c4dc9-a450-4303-8697-0237257cf08f",
-      "name": "Claude Opus 5.5 (Max, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 58.4,
-          "after": 59.1
-        }
-      ]
-    },
-    {
-      "modelId": "3661c8fb-caf7-4118-aa18-65b84fea8e44",
-      "name": "Muse Spark Open (Xhigh)",
-      "creator": "Meta",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 24.7,
-          "after": 24.9
-        }
-      ]
-    },
-    {
-      "modelId": "36667da0-9222-4967-adbb-f7efa15ad213",
-      "name": "GPT-6 Luna (Medium)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 18.3,
-          "after": 18.5
-        }
-      ]
-    },
-    {
-      "modelId": "3b7de71c-e034-4591-8ca6-6b6be2fa471f",
-      "name": "Claude Fable 5.1 (Medium, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 43,
-          "after": 43.2
-        }
-      ]
-    },
-    {
-      "modelId": "3b84fee3-b70a-41bc-819e-5fbdef9a0042",
-      "name": "GPT-6.1 Sol (High)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 50.2,
-          "after": 50.3
-        }
-      ]
-    },
-    {
-      "modelId": "3e87c73e-a257-495e-9730-367a66229811",
-      "name": "Claude Fable 5.1 (Max, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 49,
-          "after": 49.2
-        }
-      ]
-    },
-    {
-      "modelId": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
-      "name": "Claude Haiku 5.5 (Xhigh)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 34.3,
-          "after": 34.6
-        }
-      ]
-    },
-    {
-      "modelId": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
-      "name": "Claude Opus 5.5 (Low, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 34.5,
-          "after": 34.8
-        }
-      ]
-    },
-    {
-      "modelId": "4764d31d-f4af-4297-8bd1-e993f26bcb64",
-      "name": "MiMo-V2.5-Pro (Non-reasoning)",
-      "creator": "Xiaomi",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "inputPrice",
-          "before": 0.39,
-          "after": 0.674
-        },
-        {
-          "field": "outputPrice",
-          "before": 1.17,
-          "after": 1.848
-        }
-      ]
-    },
-    {
-      "modelId": "539ed227-38f4-4bea-a015-117057c14b18",
-      "name": "Ling 3.1 Flash 1019",
-      "creator": "InclusionAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 29.5,
-          "after": 29.6
-        }
-      ]
-    },
-    {
-      "modelId": "59627802-1546-422c-9a65-65b61c022d36",
-      "name": "Grok 4.7 (Xhigh)",
-      "creator": "SpaceXAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 35.3,
-          "after": 35.5
-        }
-      ]
-    },
-    {
-      "modelId": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
-      "name": "Kimi K3.1 Pro",
-      "creator": "Kimi",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 46,
-          "after": 46.5
-        }
-      ]
-    },
-    {
-      "modelId": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
-      "name": "GPT-6 Luna (Max)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 27.8,
-          "after": 27.9
-        }
-      ]
-    },
-    {
-      "modelId": "744fa3c1-42a7-4995-b138-fb6be11f463c",
-      "name": "Gemini 3.8 Flash (Medium)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 30,
-          "after": 30.1
-        }
-      ]
-    },
-    {
-      "modelId": "7d064a11-6e78-4030-b535-cdf940615041",
-      "name": "Claude Haiku 5.5 (Max)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 36.2,
-          "after": 36.5
-        }
-      ]
-    },
-    {
-      "modelId": "8a999846-4c1d-4ce7-a8b7-1310a7166fd7",
-      "name": "Gemini 3.8 Flash (High)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 30.5,
-          "after": 30.8
-        }
-      ]
-    },
-    {
-      "modelId": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
-      "name": "Gemini 4 Carbon (High)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 59.4,
-          "after": 60
-        }
-      ]
-    },
-    {
-      "modelId": "975aeaef-50bd-4a65-9c73-f1015adcd4d4",
-      "name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 49.6,
-          "after": 49.9
-        }
-      ]
-    },
-    {
-      "modelId": "9999672c-b687-4026-9c15-5cef02ff53bb",
-      "name": "Muse Spark 1.3 (Max)",
-      "creator": "Meta",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 36.4,
-          "after": 36.6
-        }
-      ]
-    },
-    {
-      "modelId": "9b166bf3-42db-4f63-8338-1c4a1244ffe8",
-      "name": "Claude Fable 5.1 (Xhigh, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 49.7,
-          "after": 50
-        }
-      ]
-    },
-    {
-      "modelId": "9d7d72cd-d95d-45a0-b109-4ad292c9aabd",
-      "name": "Claude Fable 5.1 (High, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 47,
-          "after": 47.2
-        }
-      ]
-    },
-    {
-      "modelId": "a2e51d62-ea4e-4f15-8be0-be9dc1fb489d",
-      "name": "GPT-6.1 Sol (Medium)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 46.1,
-          "after": 46.3
-        }
-      ]
-    },
-    {
-      "modelId": "a3f8100d-e38f-408b-b0fa-0085dae18dc1",
-      "name": "GPT-6 Astra (Low)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T06:38:53.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 43,
-          "after": 43.3
         }
       ]
     }
