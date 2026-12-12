@@ -1,6 +1,208 @@
 {
   "events": [
     {
+      "modelId": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
+      "name": "GPT-6.3 Astra (Low)",
+      "creator": "OpenAI",
+      "kind": "added",
+      "observedAt": "2026-12-12T15:30:27.813Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 43
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.39
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 8
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 40
+        }
+      ]
+    },
+    {
+      "modelId": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
+      "name": "GPT-6.3 Astra (Max)",
+      "creator": "OpenAI",
+      "kind": "added",
+      "observedAt": "2026-12-12T15:30:27.813Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 64
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 6.13
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 8
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 40
+        }
+      ]
+    },
+    {
+      "modelId": "259b56fc-e0f5-47e6-9021-6ee474af7520",
+      "name": "GPT-6.3 Astra (Xhigh)",
+      "creator": "OpenAI",
+      "kind": "added",
+      "observedAt": "2026-12-12T15:30:27.813Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 62
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 2.74
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 8
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 40
+        }
+      ]
+    },
+    {
+      "modelId": "3ce3af31-cf8d-4d1e-ab9a-d15ea6d354fc",
+      "name": "Nex N3-Flash-Preview (max)",
+      "creator": "MOSS AI",
+      "kind": "added",
+      "observedAt": "2026-12-12T15:30:27.813Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 30
+        }
+      ]
+    },
+    {
+      "modelId": "3fcc54ac-145a-4c15-8d8b-59728c07c526",
+      "name": "GPT-6.3 Astra (Persistent)",
+      "creator": "OpenAI",
+      "kind": "added",
+      "observedAt": "2026-12-12T15:30:27.813Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 63
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 18.53
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 8
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 40
+        }
+      ]
+    },
+    {
+      "modelId": "76111b32-7646-4ecc-8b47-441b4cac4103",
+      "name": "GPT-6.3 Astra (High)",
+      "creator": "OpenAI",
+      "kind": "added",
+      "observedAt": "2026-12-12T15:30:27.813Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 61
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 1.95
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 8
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 40
+        }
+      ]
+    },
+    {
+      "modelId": "8bab92b8-d8af-4816-acd1-0e8620b7612c",
+      "name": "GPT-6.3 Astra (Medium)",
+      "creator": "OpenAI",
+      "kind": "added",
+      "observedAt": "2026-12-12T15:30:27.813Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 57
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 1.01
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 8
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 40
+        }
+      ]
+    },
+    {
+      "modelId": "ebc6fe75-1350-43c7-b456-63c3a959bdee",
+      "name": "Beam 2.0 (Pre-RL Checkpoint)",
+      "creator": "Reflection",
+      "kind": "added",
+      "observedAt": "2026-12-12T15:30:27.813Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 31
+        }
+      ]
+    },
+    {
       "modelId": "092a3b0e-c5c8-45dc-bf1b-53673c8ff352",
       "name": "GPT-6.1 Sol (Xhigh)",
       "creator": "OpenAI",
@@ -8272,138 +8474,6 @@
           "field": "costPerTask",
           "before": 7.6827,
           "after": 9.9466
-        }
-      ]
-    },
-    {
-      "modelId": "dbe7c625-3100-4463-b479-a228c41f75dd",
-      "name": "DeepSeek V4.1 Flash (Max)",
-      "creator": "DeepSeek",
-      "kind": "updated",
-      "observedAt": "2026-11-05T03:40:16.122Z",
-      "changes": [
-        {
-          "field": "inputPrice",
-          "before": 0.3,
-          "after": 0.29
-        }
-      ]
-    },
-    {
-      "modelId": "dd059b25-d82a-4ead-82a4-4adceaaec48b",
-      "name": "Mistral Medium 3.5",
-      "creator": "Mistral",
-      "kind": "updated",
-      "observedAt": "2026-11-05T03:40:16.122Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 4.6
-        },
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 1.0391
-        }
-      ]
-    },
-    {
-      "modelId": "f3a0e101-086f-44b3-a1b2-d23498f9716b",
-      "name": "Agnes 2.5 Pro Beta",
-      "creator": "Sapiens AI",
-      "kind": "updated",
-      "observedAt": "2026-11-05T03:40:16.122Z",
-      "changes": [
-        {
-          "field": "inputPrice",
-          "before": 0.1,
-          "after": null
-        },
-        {
-          "field": "outputPrice",
-          "before": 0.3,
-          "after": null
-        }
-      ]
-    },
-    {
-      "modelId": "598190f8-dc9c-4fea-a7ea-4b81c402ab18",
-      "name": "Gemini 3.1 Flash-Lite",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-04T19:52:54.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 6.2
-        },
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 0.1945
-        }
-      ]
-    },
-    {
-      "modelId": "bcf8db0a-3bb6-4d82-9516-0f57370c85a6",
-      "name": "GPT-5.6 Terra (Max)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T19:52:54.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 32.2,
-          "after": 32.3
-        }
-      ]
-    },
-    {
-      "modelId": "c3b66080-fdcb-48e4-8ade-6baf77921c7c",
-      "name": "DeepSeek V4.1 Flash 1017 (High)",
-      "creator": "DeepSeek",
-      "kind": "updated",
-      "observedAt": "2026-11-04T19:52:54.000Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 0.4562
-        }
-      ]
-    },
-    {
-      "modelId": "c50ea08c-88c0-4eb7-85b8-27f2bbf6d527",
-      "name": "GPT-6 Sol (Max)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-04T19:52:54.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 44.1,
-          "after": 44.2
-        }
-      ]
-    },
-    {
-      "modelId": "d4f5b250-be37-4801-85e6-32fda4179337",
-      "name": "DeepSeek V4 Pro 0813 (Non-reasoning)",
-      "creator": "DeepSeek",
-      "kind": "updated",
-      "observedAt": "2026-11-04T19:52:54.000Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 12.6
-        },
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 0.977
         }
       ]
     }
