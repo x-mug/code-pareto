@@ -1,6 +1,63 @@
 {
   "events": [
     {
+      "modelId": "05e45a36-b5c6-47a1-8adb-9ddc19add5b3",
+      "name": "GPT-5 nano (Minimal)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-15T03:10:20.389Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.05,
+          "after": null
+        },
+        {
+          "field": "outputPrice",
+          "before": 0.4,
+          "after": null
+        }
+      ]
+    },
+    {
+      "modelId": "16c5b637-8bce-4252-81f2-1b87a36a4e4c",
+      "name": "o3",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-15T03:10:20.389Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 2,
+          "after": null
+        },
+        {
+          "field": "outputPrice",
+          "before": 8,
+          "after": null
+        }
+      ]
+    },
+    {
+      "modelId": "bc26bfdb-4923-4442-a6ca-e77392923581",
+      "name": "GPT-5 mini (Minimal)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-15T03:10:20.389Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.25,
+          "after": null
+        },
+        {
+          "field": "outputPrice",
+          "before": 2,
+          "after": null
+        }
+      ]
+    },
+    {
       "modelId": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
       "name": "GPT-6.3 Astra (Low)",
       "creator": "OpenAI",
@@ -8422,58 +8479,6 @@
           "field": "intelligence",
           "before": null,
           "after": 34.6
-        }
-      ]
-    },
-    {
-      "modelId": "426d24c8-49ae-482a-b4a8-20f1c53f21c1",
-      "name": "GPT-5.6 Luna (Max)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-05T03:40:16.122Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 23.8
-        },
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 0.3313
-        }
-      ]
-    },
-    {
-      "modelId": "a6340098-d7ae-462d-b372-0a0a67fc44b4",
-      "name": "Claude 4.5 Haiku (Reasoning)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-05T03:40:16.122Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 7.4
-        },
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 0.5318
-        }
-      ]
-    },
-    {
-      "modelId": "d366dfa1-d940-4788-aa73-d298c45699b3",
-      "name": "Gemini 4 Argon (High)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-05T03:40:16.122Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 7.6827,
-          "after": 9.9466
         }
       ]
     }
