@@ -51,18 +51,6 @@ function formatChangeValue(field: UpdateField, value: number | null, formatter: 
   return "$" + formatter.format(value);
 }
 
-function updatesByKind(events: RecentModelUpdate[], kind: RecentModelUpdate["kind"]) {
-  const seen = new Set<string>();
-  return events
-    .filter((event) => event.kind === kind)
-    .sort((a, b) => b.observedAt.localeCompare(a.observedAt))
-    .filter((event) => {
-      if (seen.has(event.modelId)) return false;
-      seen.add(event.modelId);
-      return true;
-    });
-}
-
 function subscribeToViewport(onChange: () => void) {
   window.addEventListener("resize", onChange);
   return () => window.removeEventListener("resize", onChange);
@@ -91,8 +79,8 @@ export function RecentModelUpdates({ events, models, locale, t, onSelect }: Rece
   const viewportHeight = useSyncExternalStore(subscribeToViewport, getViewportHeight, () => 0);
   const reduceMotion = useSyncExternalStore(subscribeToReducedMotion, getReducedMotion, () => false);
   const availableIds = useMemo(() => new Set(models.map((model) => model.id)), [models]);
-  const added = useMemo(() => updatesByKind(events, "added"), [events]);
-  const changed = useMemo(() => updatesByKind(events, "updated"), [events]);
+  const added = useMemo(() => events.filter((event) => event.kind === "added"), [events]);
+  const changed = useMemo(() => events.filter((event) => event.kind === "updated"), [events]);
   const dateFormatter = useMemo(() => new Intl.DateTimeFormat(locale, {
     year: "numeric",
     month: "2-digit",

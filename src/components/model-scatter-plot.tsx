@@ -1392,6 +1392,7 @@ function InteractiveScatterPlot({
         <div
           ref={chartContainerRef}
           className="model-chart"
+          data-loading={translate(locale, "loading")}
           style={{ height: "var(--model-chart-height)", width: "100%" }}
         />
       </div>

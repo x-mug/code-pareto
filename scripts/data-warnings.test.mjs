@@ -80,6 +80,30 @@ describe("advisory catalog diagnostics", () => {
 });
 
 describe("warning-only refresh generation", () => {
+  it("uses each weighted cost once and leaves inconsistent breakdowns unpriced", () => {
+    const input = {
+      id: model.id, slug: model.slug, creator: { id: model.creatorId }, isOpenWeights: false,
+    };
+    const engineering = { ...input, subScores: {
+      agenticTerminalUse: 30, agenticKnowledgeWork: 40, science: 50, reasoning: 60, knowledge: 70,
+    } };
+    const evaluations = [
+      ["aa-briefcase", 0.3], ["terminalbench-4-1", 0.1], ["frontiercode-2-0", 0.15],
+      ["hle-diamond", 0.4], ["critpt-v2-hard", 0.3], ["terminal-bench-science", 0.45],
+      ["omniscience", 0.75], ["gdp-pdf", 0.25], ["automationbench-aa", 0.25],
+    ].map(([slug, weightedCostPerTask]) => ({ slug, weightedCostPerTask }));
+    function costs(rows, total = 2.95) {
+      const aa = { ...input, costPerTask: { evaluations: rows, cost: { total } } };
+      const result = buildDimensions([aa], [engineering], new Map([[model.slug, model]]));
+      return result.dimensionsBySlug.get(model.slug).pillarCosts;
+    }
+    expect(costs(evaluations)).toEqual({ coding: 1, akw: 2, science: 3, reasoning: 4, knowledge: 5 });
+    expect(costs(evaluations, 1)).toBeNull();
+    expect(costs(evaluations.slice(1))).toBeNull();
+    expect(costs(evaluations.with(8, evaluations[7]))).toBeNull();
+    expect(costs(evaluations.with(8, { slug: "unknown", weightedCostPerTask: 0.25 }))).toBeNull();
+  });
+
   it("keeps finite upstream scores outside the historical range, including stale dimensions", () => {
     const input = { id: model.id, slug: model.slug, creator: { id: model.creatorId, name: model.creator },
       isOpenWeights: false, price1mInputTokens: null, price1mOutputTokens: null };
@@ -94,8 +118,9 @@ describe("warning-only refresh generation", () => {
     const stale = { ...enriched, aaStale: true };
     expect(applyDimensions([stale], new Map()).models[0].dimensions).toEqual(enriched.dimensions);
   });
-  it.each(["offline", "empty", "sparse"])("publishes a new snapshot despite optional coverage changes (%s)", (coverage) => {
+  it.each(["offline", "empty", "sparse", "before-morning", "demo"])("checks freshness and coverage (%s)", (coverage) => {
     const empty = coverage === "empty";
+    const early = coverage === "before-morning";
     const root = temp();
     mkdirSync(join(root, "scripts"));
     mkdirSync(join(root, "src", "data"), { recursive: true });
@@ -103,8 +128,12 @@ describe("warning-only refresh generation", () => {
       copyFileSync(new URL(filename, import.meta.url), join(root, "scripts", filename));
     }
     const output = join(root, "src", "data", "catalog.json");
-    writeFileSync(output, JSON.stringify({ ...catalog(), syncedAt: "2026-11-05T08:00:00Z" }));
+    const morning = new Date().setUTCHours(0, 0, 0, 0);
+    const yesterday = new Date(morning - 86_400_000).toISOString();
+    writeFileSync(output, JSON.stringify({ ...catalog(), syncedAt: yesterday }));
     const next = catalog(empty ? [] : [{ ...model, intelligence: 1000, costPerTask: -500 }]);
+    next.syncedAt = new Date(early ? morning - 8 * 3_600_000 : morning).toISOString();
+    if (coverage === "demo") next.source.mode = "demo";
     const preload = join(root, "fetch.mjs");
     const rsc = (rows) => '<title>Artificial Analysis Intelligence Index v5</title><script>self.__next_f.push([1,' + JSON.stringify('"initialModels":' + JSON.stringify(rows)) + '])</script>';
     const aa = { id: model.id, slug: model.slug, name: model.name,
@@ -118,8 +147,17 @@ describe("warning-only refresh generation", () => {
       routes["/indexes/engineering"] = rsc(empty ? [] : [engineering]);
     }
     writeFileSync(preload, "const routes=" + JSON.stringify(routes) + ";globalThis.fetch=async(url)=>{const body=routes[new URL(url).pathname];return new Response(body??'',{status:body===undefined?404:200})};");
-    const result = spawnSync(process.execPath, ["--import", pathToFileURL(preload).href, join(root, "scripts", "build-data.mjs")], { encoding: "utf8", timeout: 10000 });
+    const before = readFileSync(output, "utf8");
+    const result = spawnSync(process.execPath, [
+      "--import", pathToFileURL(preload).href, join(root, "scripts", "build-data.mjs"),
+    ], { encoding: "utf8", timeout: 10000, env: { ...process.env, MORNING_REFRESH: String(early || empty) } });
     expect(result.error).toBeUndefined();
+    if (early || coverage === "demo") {
+      expect(result.status).toBe(1);
+      expect(result.stderr).toContain(early ? "08:00" : "实时数据");
+      expect(readFileSync(output, "utf8")).toBe(before);
+      return;
+    }
     expect(result.status, result.stderr).toBe(0);
     if (coverage === "sparse") {
       expect(result.stdout).toContain("超出历史范围");

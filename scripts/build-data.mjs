@@ -36,25 +36,35 @@ const SUB_SCORE_FIELDS = {
   knowledge: "knowledge",
 };
 
-/**
- * AA 的 9 项评测：任务数 + 在 Intelligence Index v5 里的权重（合 1，取自 AA 前端数据）。
- * 权重同时决定支柱内每任务成本的加权平均口径。
- */
+/** slug 对应新版的加权成本，tokens 对应旧版的用量，两个版本共用综合指数的评测权重。 */
 const EVALS = {
-  frontierCode20: { tokens: "frontierCode20", tasks: 132, weight: 0.15, pillar: "coding" },
-  terminalBench40: { tokens: "terminalBench40", tasks: 66, weight: 0.1, pillar: "coding" },
-  terminalBenchScience: { tokens: "terminalBenchScience", tasks: 70, weight: 0.15, pillar: "science" },
-  critptAgenticHard: { tokens: "critptAgenticHard", tasks: 40, weight: 0.1, pillar: "science" },
-  hleDiamond: { tokens: "hleDiamond", tasks: 1000, weight: 0.1, pillar: "reasoning" },
-  omniscience: { tokens: "omniscience", tasks: 3000, weight: 0.15, pillar: "knowledge" },
-  briefcaseElo: { tokens: "briefcase", tasks: 91, weight: 0.15, pillar: "akw" },
+  frontierCode20: { slug: "frontiercode-2-0", tokens: "frontierCode20", tasks: 132, weight: 0.15, pillar: "coding" },
+  terminalBench40: { slug: "terminalbench-4-1", tokens: "terminalBench40", tasks: 66, weight: 0.1, pillar: "coding" },
+  terminalBenchScience: {
+    slug: "terminal-bench-science",
+    tokens: "terminalBenchScience",
+    tasks: 70,
+    weight: 0.15,
+    pillar: "science",
+  },
+  critptAgenticHard: {
+    slug: "critpt-v2-hard",
+    tokens: "critptAgenticHard",
+    tasks: 40,
+    weight: 0.1,
+    pillar: "science",
+  },
+  hleDiamond: { slug: "hle-diamond", tokens: "hleDiamond", tasks: 1000, weight: 0.1, pillar: "reasoning" },
+  omniscience: { slug: "omniscience", tokens: "omniscience", tasks: 3000, weight: 0.15, pillar: "knowledge" },
+  briefcaseElo: { slug: "aa-briefcase", tokens: "briefcase", tasks: 91, weight: 0.15, pillar: "akw" },
   automationBenchPartialScore: {
+    slug: "automationbench-aa",
     tokens: "automationBench",
     tasks: 657,
     weight: 0.05,
     pillar: "knowledge",
   },
-  gdpPdfAllPass: { tokens: "gdpPdf", tasks: 100, weight: 0.05, pillar: "knowledge" },
+  gdpPdfAllPass: { slug: "gdp-pdf", tokens: "gdpPdf", tasks: 100, weight: 0.05, pillar: "knowledge" },
 };
 
 /** AA 官方 Engineering Index 的支柱权重，用来反查 subScores 字段映射是否仍然成立 */
@@ -115,6 +125,30 @@ async function fetchJson(url) {
   }
 }
 
+async function fetchCatalog(previousCatalog) {
+  // 北京时间 08:00 是当天 UTC 零点。上游还没切批时让后续定时任务再试，不能把旧数据算作今天的新目录。
+  const morning = process.env.MORNING_REFRESH === "true";
+  const catalog = await fetchJson(SOURCES.catalog);
+  validateCatalog(catalog);
+  const now = Date.now();
+  const target = new Date(now).setUTCHours(0, 0, 0, 0);
+  const synced = Date.parse(catalog.syncedAt);
+  if (catalog.source.mode !== "live" || !Number.isFinite(synced) || synced > now) {
+    throw new Error("基础目录不是有效的实时数据：" + catalog.syncedAt);
+  }
+  if (morning && synced < target) {
+    throw new Error("尚未拿到今天北京时间 08:00 或之后的实时目录：" + catalog.syncedAt);
+  }
+  const previous = Date.parse(previousCatalog?.syncedAt);
+  if (previousCatalog?.source?.mode === "live" && previous <= now && synced < previous) {
+    throw new Error("基础目录时间早于上次保存的目录：" + catalog.syncedAt);
+  }
+  if (morning && synced >= target + 8 * 60 * 60 * 1000) {
+    log("警告: 已错过北京时间 08:00 批次，补发上游最新目录");
+  }
+  return catalog;
+}
+
 /**
  * AA 前端把模型数组塞进 Next.js 的 RSC flight 流（self.__next_f.push），
  * 这里把分片拼回字符串后，从 "initialModels" 处按括号配对截出数组。
@@ -161,7 +195,7 @@ function extractInitialModels(html, label) {
   return models;
 }
 
-/** 单条评测的美元成本：token 消耗量 × 官方价格（缓存读写按 AA 的口径折算） */
+/** 旧版页面按用量和官方价格复算整项评测的美元成本。 */
 function evalCostUSD(tokens, model) {
   if (!tokens) return null;
   const inputPrice = model.price1mInputTokens;
@@ -180,18 +214,45 @@ function evalCostUSD(tokens, model) {
   return usd / 1e6;
 }
 
-/** 每支支柱的"每任务成本"：支柱内评测的每任务成本的权重加权平均 */
+/** AA 的每项成本已乘过评测权重，支柱内相加后只需除以该支柱的总权重。 */
 function computePillarCosts(model) {
-  const out = {};
-  for (const pillar of PILLARS) {
-    const evals = Object.values(EVALS).filter((evaluation) => evaluation.pillar === pillar);
-    let numerator = 0;
-    let denominator = 0;
+  const evals = Object.values(EVALS);
+  const rows = model.costPerTask?.evaluations;
+  const weightedBySlug = new Map();
+  if (rows !== undefined) {
+    // 明细条数相同、名称不重复且覆盖全部评测，才能排除缺项和未知项。
+    if (!Array.isArray(rows) || rows.length !== evals.length) return null;
+    let sum = 0;
+    for (const row of rows) {
+      const cost = row?.weightedCostPerTask;
+      if (!isFiniteNumber(cost) || cost < 0 || weightedBySlug.has(row.slug)) return null;
+      weightedBySlug.set(row.slug, cost);
+      sum += cost;
+    }
+    if (!evals.every((evaluation) => weightedBySlug.has(evaluation.slug))) return null;
+
+    // 同页总价只用来核对明细，允许浮点加法产生的微小误差。
+    const total = model.costPerTask.cost?.total;
+    if (!isFiniteNumber(total) || total <= 0 || Math.abs(sum - total) > 1e-9 * Math.max(1, total)) return null;
+  } else {
+    // 只有旧版页面需要从用量算出每项评测对总价的贡献。
     for (const evaluation of evals) {
       const tokens = model.canonicalEvalTokenCounts?.[evaluation.tokens];
       const costPerEval = evalCostUSD(tokens, model);
       if (costPerEval == null) continue;
-      numerator += (costPerEval / evaluation.tasks) * evaluation.weight;
+      weightedBySlug.set(evaluation.slug, (costPerEval / evaluation.tasks) * evaluation.weight);
+    }
+  }
+
+  const out = {};
+  for (const pillar of PILLARS) {
+    let numerator = 0;
+    let denominator = 0;
+    for (const evaluation of evals) {
+      if (evaluation.pillar !== pillar) continue;
+      const weightedCost = weightedBySlug.get(evaluation.slug);
+      if (weightedCost === undefined) continue;
+      numerator += weightedCost;
       denominator += evaluation.weight;
     }
     out[pillar] = denominator > 0 ? numerator / denominator : null;
@@ -336,24 +397,24 @@ export function buildDimensions(intelligenceModels, engineeringModels, catalogBy
       continue;
     }
 
-    // 缺任何一项评测的 token 消耗都会让成本口径偏窄，先记下来
-    if (
-      Object.values(EVALS).some(
-        (evaluation) => !model.canonicalEvalTokenCounts?.[evaluation.tokens],
-      )
-    ) {
-      incompleteTokenCount += 1;
-    }
-
-    // 支柱成本必须全部可算且为正；免费模型（价格为 0）或不公布价格的模型给 null
+    // 各支柱的成本在保留四位小数前后都必须是有限正数。
     const rawCosts = computePillarCosts(model);
-    const costsPositive = PILLARS.every(
+    const costsPositive = rawCosts && PILLARS.every(
       (pillar) => isFiniteNumber(rawCosts[pillar]) && rawCosts[pillar] > 0,
     );
     const roundedCosts = costsPositive
       ? Object.fromEntries(PILLARS.map((pillar) => [pillar, round(rawCosts[pillar], 4)]))
       : null;
-    const pillarCosts = roundedCosts && PILLARS.every((pillar) => roundedCosts[pillar] > 0) ? roundedCosts : null;
+    const pillarCosts = roundedCosts && PILLARS.every(
+      (pillar) => isFiniteNumber(roundedCosts[pillar]) && roundedCosts[pillar] > 0,
+    ) ? roundedCosts : null;
+    if (model.costPerTask?.evaluations !== undefined) {
+      if (!pillarCosts) warnings.push(model.slug + ": 评测成本明细、总价或支柱成本无效，支柱成本留空");
+    } else if (!model.canonicalEvalTokenCounts) {
+      warnings.push(model.slug + ": 缺少评测成本明细和用量，支柱成本留空");
+    } else if (Object.values(EVALS).some((evaluation) => !model.canonicalEvalTokenCounts?.[evaluation.tokens])) {
+      incompleteTokenCount += 1;
+    }
 
     // 交叉校验：用支柱分数反算 AA 官方 Engineering Index，验证 subScores 字段映射没变
     if (pillarsComplete && isFiniteNumber(engineering.weightedIndex)) {
@@ -467,14 +528,12 @@ async function main() {
     }
   };
   const [catalog, intelligenceHtml, engineeringHtml, leaderboardHtml, releasesHtml] = await Promise.all([
-    fetchJson(SOURCES.catalog),
+    fetchCatalog(previousCatalog),
     optionalPage(SOURCES.intelligence, "AA Intelligence Index"),
     optionalPage(SOURCES.engineering, "AA Engineering Index"),
     optionalPage(SOURCES.leaderboard, "AA 排行榜"),
     optionalPage(SOURCES.releases, "AA 发布列表"),
   ]);
-  validateCatalog(catalog);
-
   function optionalModels(html, label) {
     if (html === null) return [];
     try {

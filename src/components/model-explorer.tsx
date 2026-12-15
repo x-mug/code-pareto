@@ -1,12 +1,10 @@
 "use client";
 
-import dynamic from "next/dynamic";
 import {
   layoutWithLines,
   prepareWithSegments,
   setLocale as setPretextLocale,
 } from "@chenglou/pretext";
-import katex from "katex";
 import { Moon, Sun, SunMoon } from "lucide-react";
 import {
   useCallback,
@@ -20,9 +18,9 @@ import {
   type ReactNode,
 } from "react";
 
+import { ModelScatterPlot } from "@/components/model-scatter-plot";
 import { ModelTable } from "@/components/model-table";
 import { RecentModelUpdates, type RecentModelUpdateData } from "@/components/recent-model-updates";
-import recentModelUpdates from "@/data/recent-model-updates.json";
 import { getCreatorStyle, type CreatorTheme } from "@/lib/creator-style";
 import {
   chartableModels,
@@ -76,24 +74,17 @@ import {
   weightsEqual,
 } from "@/lib/url-state";
 
-function ChartLoading() {
-  const { t } = useLocale();
-  return <div className="empty-chart">{t("loading")}</div>;
-}
-
-const ModelScatterPlot = dynamic(
-  () =>
-    import("@/components/model-scatter-plot").then(
-      (module) => module.ModelScatterPlot,
-    ),
-  {
-    ssr: false,
-    loading: () => <ChartLoading />,
-  },
-);
+type KneeFormulas = Record<
+  "cost" | "speed" | "intelligence" | "score" | "distance",
+  ReactNode
+>;
 
 interface ModelExplorerProps {
   initialCatalog: ModelCatalog;
+  // 首页按时间倒序传入每个模型在各组的最新记录。
+  events?: RecentModelUpdateData["events"];
+  // 五个固定公式在导出时排版，浏览器按当前横轴选择对应内容。
+  kneeFormulas?: KneeFormulas;
 }
 
 type ThemePreference = "system" | "light" | "dark";
@@ -1036,16 +1027,6 @@ function ViewWeights({
   );
 }
 
-const KNEE_COST_FORMULA = String.raw`
-x = \frac{\log_{10}(C) - \log_{10}(C_0)}{\log_{10}(C_1) - \log_{10}(C_0)}`;
-// 速度轴横轴换成输出速度 X，下标 0 是最快端，归一化后 x 越大代表越慢
-const KNEE_SPEED_FORMULA = String.raw`
-x = \frac{\log_{10}(X_0) - \log_{10}(X)}{\log_{10}(X_0) - \log_{10}(X_1)}`;
-const KNEE_INTELLIGENCE_FORMULA = String.raw`
-y = \frac{I - I_0}{I_1 - I_0}`;
-const KNEE_SCORE_FORMULA = String.raw`\mathrm{kneeScore} = y - x`;
-const KNEE_DISTANCE_FORMULA = String.raw`\mathrm{idealDistance} = \sqrt{x^2 + (1-y)^2}`;
-
 const FORMULA_TOOLTIP_MAX_WIDTH = 400;
 const FORMULA_TOOLTIP_VIEWPORT_GUTTER = 48;
 const FORMULA_TOOLTIP_HORIZONTAL_INSET = 30;
@@ -1139,32 +1120,16 @@ function PretextParagraph({
   );
 }
 
-function KaTeXFormula({ expression }: { expression: string }) {
-  const markup = useMemo(
-    () =>
-      katex.renderToString(expression, {
-        displayMode: false,
-        throwOnError: false,
-      }),
-    [expression],
-  );
-
-  return (
-    <span
-      className="recommendations__formula-display"
-      dangerouslySetInnerHTML={{ __html: markup }}
-    />
-  );
-}
-
 function KneeFormulaHint({
   t,
   locale,
   axis,
+  formulas,
 }: {
   t: Translator;
   locale: Locale;
   axis: ChartAxisKey;
+  formulas: KneeFormulas;
 }) {
   const viewportWidth = useViewportWidth();
   const tooltipContentWidth = getFormulaTooltipContentWidth(viewportWidth);
@@ -1231,9 +1196,7 @@ function KneeFormulaHint({
               maxWidth={78}
               locale={locale}
             />
-            <KaTeXFormula
-              expression={isSpeedAxis ? KNEE_SPEED_FORMULA : KNEE_COST_FORMULA}
-            />
+            {isSpeedAxis ? formulas.speed : formulas.cost}
           </span>
           <span className="recommendations__formula-row">
             <PretextParagraph
@@ -1244,7 +1207,7 @@ function KneeFormulaHint({
               maxWidth={78}
               locale={locale}
             />
-            <KaTeXFormula expression={KNEE_INTELLIGENCE_FORMULA} />
+            {formulas.intelligence}
           </span>
           <span className="recommendations__formula-row">
             <PretextParagraph
@@ -1255,7 +1218,7 @@ function KneeFormulaHint({
               maxWidth={78}
               locale={locale}
             />
-            <KaTeXFormula expression={KNEE_SCORE_FORMULA} />
+            {formulas.score}
           </span>
         </span>
         <PretextParagraph
@@ -1275,7 +1238,7 @@ function KneeFormulaHint({
             maxWidth={78}
             locale={locale}
           />
-          <KaTeXFormula expression={KNEE_DISTANCE_FORMULA} />
+          {formulas.distance}
         </span>
         <PretextParagraph
           text={selectionText}
@@ -1316,7 +1279,7 @@ function getLocalizedSourceNotice(
   }
 }
 
-export function ModelExplorer({ initialCatalog }: ModelExplorerProps) {
+export function ModelExplorer({ initialCatalog, events = [], kneeFormulas }: ModelExplorerProps) {
   const catalog = initialCatalog;
   const { preference, resolvedTheme, setPreference } = useThemePreference();
   const { locale, setLocale, t } = useLocale();
@@ -1584,7 +1547,7 @@ export function ModelExplorer({ initialCatalog }: ModelExplorerProps) {
   }
 
   return (
-    <main>
+    <main aria-busy={!urlHydrated}>
       <header className="site-header site-shell">
         <a className="brand" href="#top" aria-label={t("brand.home")}>
           <span>
@@ -1727,7 +1690,9 @@ export function ModelExplorer({ initialCatalog }: ModelExplorerProps) {
                     : t("recommendations.subtitle")}
                 </p>
               </div>
-              <KneeFormulaHint t={t} locale={locale} axis={axis} />
+              {kneeFormulas && (
+                <KneeFormulaHint t={t} locale={locale} axis={axis} formulas={kneeFormulas} />
+              )}
             </div>
             <div className="recommendations__list">
               {recommendedModels.map((model, index) => (
@@ -1749,7 +1714,7 @@ export function ModelExplorer({ initialCatalog }: ModelExplorerProps) {
         ) : null}
 
         <RecentModelUpdates
-          events={(recentModelUpdates as RecentModelUpdateData).events}
+          events={events}
           models={catalog.models}
           locale={locale}
           t={t}

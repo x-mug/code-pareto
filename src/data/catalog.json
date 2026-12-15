@@ -115,7 +115,13 @@
           "reasoning": 43.7,
           "knowledge": 58.58
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 2.4788,
+          "akw": 2.1937,
+          "science": 3.0335,
+          "reasoning": 0.0917,
+          "knowledge": 0.0838
+        },
         "openWeights": false
       }
     },
@@ -1666,7 +1672,13 @@
           "reasoning": 73.9,
           "knowledge": 66.75
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 6.7898,
+          "akw": 14.426,
+          "science": 8.1552,
+          "reasoning": 0.5836,
+          "knowledge": 0.6897
+        },
         "openWeights": false
       }
     },
@@ -2919,7 +2931,13 @@
           "reasoning": 67.9,
           "knowledge": 70.42
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 13.3168,
+          "akw": 21.046,
+          "science": 13.0133,
+          "reasoning": 1.1983,
+          "knowledge": 0.7086
+        },
         "openWeights": false
       }
     },
@@ -5136,7 +5154,13 @@
           "reasoning": 80.2,
           "knowledge": 79.5
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 38.6604,
+          "akw": 59.3515,
+          "science": 29.6648,
+          "reasoning": 1.7339,
+          "knowledge": 1.5246
+        },
         "openWeights": false
       }
     },
@@ -5165,7 +5189,13 @@
           "reasoning": 23.2,
           "knowledge": 66.25
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 20.3765,
+          "akw": 12.7711,
+          "science": 21.2338,
+          "reasoning": 0.3295,
+          "knowledge": 0.2967
+        },
         "openWeights": false
       }
     },
@@ -6112,7 +6142,13 @@
           "reasoning": 37.3,
           "knowledge": 64.25
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 3.5338,
+          "akw": 7.2206,
+          "science": 6.4168,
+          "reasoning": 0.3647,
+          "knowledge": 0.2959
+        },
         "openWeights": true
       }
     },
@@ -6231,7 +6267,13 @@
           "reasoning": 12.8,
           "knowledge": 52.5
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 0.4279,
+          "akw": 0.2023,
+          "science": 0.5558,
+          "reasoning": 0.0185,
+          "knowledge": 0.0251
+        },
         "openWeights": true
       }
     },
@@ -6602,7 +6644,13 @@
           "reasoning": 22.2,
           "knowledge": 48.83
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 0.2578,
+          "akw": 0.1945,
+          "science": 0.4182,
+          "reasoning": 0.0149,
+          "knowledge": 0.0165
+        },
         "openWeights": false
       }
     },
@@ -7050,7 +7098,13 @@
           "reasoning": 18.5,
           "knowledge": 56.08
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 0.9248,
+          "akw": 1.3924,
+          "science": 1.2773,
+          "reasoning": 0.0074,
+          "knowledge": 0.0104
+        },
         "openWeights": true
       }
     },
@@ -7210,7 +7264,13 @@
           "reasoning": 29,
           "knowledge": 60.17
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 0.0936,
+          "akw": 0.0756,
+          "science": 0.1573,
+          "reasoning": 0.0174,
+          "knowledge": 0.0059
+        },
         "openWeights": false
       }
     },
@@ -7478,7 +7538,13 @@
           "reasoning": 71.3,
           "knowledge": 74.75
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 7.8675,
+          "akw": 6.6913,
+          "science": 12.4169,
+          "reasoning": 1.9466,
+          "knowledge": 0.7016
+        },
         "openWeights": false
       }
     },
@@ -7525,7 +7591,13 @@
           "reasoning": 29.6,
           "knowledge": 57
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 2.467,
+          "akw": 3.1976,
+          "science": 2.9979,
+          "reasoning": 0.0467,
+          "knowledge": 0.0586
+        },
         "openWeights": false
       }
     },
@@ -8621,7 +8693,13 @@
           "reasoning": 69.1,
           "knowledge": 72.83
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 11.2321,
+          "akw": 8.1613,
+          "science": 13.5471,
+          "reasoning": 1.6276,
+          "knowledge": 0.6951
+        },
         "openWeights": false
       }
     },
@@ -9375,7 +9453,13 @@
           "reasoning": 64,
           "knowledge": 63.92
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 1.2961,
+          "akw": 1.5655,
+          "science": 1.5975,
+          "reasoning": 0.1489,
+          "knowledge": 0.1651
+        },
         "openWeights": false
       }
     },
@@ -10268,7 +10352,13 @@
           "reasoning": 47.3,
           "knowledge": 62
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 1.3696,
+          "akw": 0.8078,
+          "science": 1.8219,
+          "reasoning": 0.1465,
+          "knowledge": 0.1096
+        },
         "openWeights": false
       }
     },
@@ -10333,7 +10423,13 @@
           "reasoning": 53.3,
           "knowledge": 62.92
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 11.9931,
+          "akw": 20.4739,
+          "science": 15.0271,
+          "reasoning": 0.8037,
+          "knowledge": 0.4564
+        },
         "openWeights": false
       }
     },
@@ -11417,7 +11513,13 @@
           "reasoning": 16.4,
           "knowledge": 57.75
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 1.4793,
+          "akw": 1.0185,
+          "science": 1.9405,
+          "reasoning": 0.012,
+          "knowledge": 0.0295
+        },
         "openWeights": false
       }
     },
@@ -12117,7 +12219,13 @@
           "reasoning": 20.5,
           "knowledge": 62
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 2.497,
+          "akw": 1.9839,
+          "science": 2.8637,
+          "reasoning": 0.0972,
+          "knowledge": 0.1083
+        },
         "openWeights": true
       }
     },
@@ -12151,7 +12259,13 @@
           "reasoning": 32.7,
           "knowledge": 57
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 1.4862,
+          "akw": 1.3119,
+          "science": 1.6975,
+          "reasoning": 0.1108,
+          "knowledge": 0.1093
+        },
         "openWeights": true
       }
     },
@@ -12694,7 +12808,13 @@
           "reasoning": 58.8,
           "knowledge": 72.83
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 4.142,
+          "akw": 3.1882,
+          "science": 5.7381,
+          "reasoning": 1.2913,
+          "knowledge": 0.3311
+        },
         "openWeights": false
       }
     },
@@ -12913,7 +13033,13 @@
           "reasoning": 11.1,
           "knowledge": 57.92
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 0.7323,
+          "akw": 0.8008,
+          "science": 0.9841,
+          "reasoning": 0.0116,
+          "knowledge": 0.0078
+        },
         "openWeights": true
       }
     },
@@ -13230,7 +13356,13 @@
           "reasoning": 8.8,
           "knowledge": 53.83
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 1.0657,
+          "akw": 0.4599,
+          "science": 0.6587,
+          "reasoning": 0.0213,
+          "knowledge": 0.0264
+        },
         "openWeights": true
       }
     },
@@ -13277,7 +13409,13 @@
           "reasoning": 28.7,
           "knowledge": 61.58
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 1.7485,
+          "akw": 1.0226,
+          "science": 2.3065,
+          "reasoning": 0.0534,
+          "knowledge": 0.0238
+        },
         "openWeights": true
       }
     },
@@ -13641,7 +13779,13 @@
           "reasoning": 17.3,
           "knowledge": 58.33
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 2.4924,
+          "akw": 1.1245,
+          "science": 4.9863,
+          "reasoning": 0.0808,
+          "knowledge": 0.0613
+        },
         "openWeights": true
       }
     },
@@ -13981,7 +14125,13 @@
           "reasoning": 25.3,
           "knowledge": 53.5
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 0.6633,
+          "akw": 0.6783,
+          "science": 1.2691,
+          "reasoning": 0.0617,
+          "knowledge": 0.0443
+        },
         "openWeights": true
       }
     },
@@ -14460,7 +14610,13 @@
           "reasoning": 36.9,
           "knowledge": 63.92
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 4.2613,
+          "akw": 12.8196,
+          "science": 8.1342,
+          "reasoning": 0.1747,
+          "knowledge": 0.1728
+        },
         "openWeights": false
       }
     },
@@ -14733,7 +14889,13 @@
           "reasoning": 44.9,
           "knowledge": 66.42
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 3.9139,
+          "akw": 5.9132,
+          "science": 5.4029,
+          "reasoning": 0.1225,
+          "knowledge": 0.1588
+        },
         "openWeights": false
       }
     },
@@ -14762,7 +14924,13 @@
           "reasoning": 39,
           "knowledge": 64.83
         },
-        "pillarCosts": null,
+        "pillarCosts": {
+          "coding": 7.9105,
+          "akw": 8.6837,
+          "science": 14.0344,
+          "reasoning": 0.8418,
+          "knowledge": 0.3163
+        },
         "openWeights": false
       }
     },

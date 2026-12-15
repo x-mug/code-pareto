@@ -1,5 +1,5 @@
 // 静态导出产物功能门禁：本地静态服务 + jsdom 加载 out/，真实点击视角/滑杆/表头。
-// 期望值一律从 src/data/catalog.json 推导，catalog 每 8 小时由 CI 重建也不会打断断言。
+// 期望值从当前目录推导，每天刷新后仍能对照同一批数据。
 import http from "node:http";
 import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
@@ -596,7 +596,10 @@ const rowsDetail = (expectedValue) =>
 const rowName = (row) => row.querySelector(".model-table__model strong")?.textContent.trim() ?? "";
 const parseMoney = (text) => Number.parseFloat(String(text).replace(/[^0-9.+-]/g, ""));
 const hasEmptyChart = (doc) => doc.querySelector(".chart-card .empty-chart")?.textContent.trim() === EMPTY_CHART_LABEL;
-const pageReady = (doc) => doc.querySelector(".model-chart, .empty-state") !== null || hasEmptyChart(doc);
+// 静态首页可能已经显示空图，等页面应用链接设置后再操作按钮。有图时还要确认已开始绘制。
+const pageReady = (doc) => doc.querySelector(".empty-state") !== null ||
+  (doc.querySelector('main[aria-busy="false"]') !== null &&
+    (doc.querySelector(".model-chart svg") !== null || hasEmptyChart(doc)));
 const chartReady = (count) => count > 0
   ? document.querySelector(".model-chart svg") !== null
   : hasEmptyChart(document);
@@ -1142,7 +1145,10 @@ async function checkModelInteractions() {
 
   // 1. 链接指定视角：?view=coding 必须直接进入纯编程
   const codingViewPage = await openPage("?view=coding");
-  await waitFor(() => codingViewPage.ready() && codingViewPage.rowCount() === expected.total, 30000);
+  await waitFor(
+    () => codingViewPage.ready() && codingViewPage.activeChip()?.textContent.trim() === VIEW_LABELS[1],
+    30000,
+  );
   check(
     "?view=coding 激活纯编程 chip",
     codingViewPage.activeChip()?.textContent.trim() === VIEW_LABELS[1],

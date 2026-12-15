@@ -18,7 +18,7 @@ export type ViewKey =
 export interface ModelViewDimensions {
   /** 每支支柱 0–100，直接来自 AA 官方子分数 */
   pillars: Record<PillarKey, number> | null;
-  /** 每支支柱的"每任务成本"（USD），按 AA 的 token 消耗 × 价格复算 */
+  /** 每个支柱按评测权重平均的单次任务成本（美元），任一支柱缺少有效正价时整体留空。 */
   pillarCosts: Record<PillarKey, number> | null;
   openWeights: boolean | null;
 }
@@ -44,7 +44,7 @@ export interface ModelPoint {
   aaStale?: boolean;
   aaOpenWeights?: boolean;
   catalogIdentity?: { source: "aa-only" | "parallax"; aaId: string; parallaxId?: string };
-  /** 扩展数据：只有 AA 完整跑完 9 项评测的模型才有 */
+  /** AA 提供完整支柱分数时，评测成本缺失仍可保留分数。 */
   dimensions?: ModelViewDimensions | null;
 }
 
