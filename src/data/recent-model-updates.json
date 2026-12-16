@@ -1,6 +1,68 @@
 {
   "events": [
     {
+      "modelId": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
+      "name": "Gemma 4 26B A4B (Reasoning)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-16T10:59:53.736Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.16,
+          "after": 0.15
+        },
+        {
+          "field": "inputPrice",
+          "before": 0.09,
+          "after": 0.08
+        }
+      ]
+    },
+    {
+      "modelId": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",
+      "name": "DeepSeek V4.1 Flash 1214 (Max)",
+      "creator": "DeepSeek",
+      "kind": "added",
+      "observedAt": "2026-12-16T10:59:53.736Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 41
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.86
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.3
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 1.2
+        }
+      ]
+    },
+    {
+      "modelId": "feb02d3b-ff8d-4ed4-b165-13f8d4a7192c",
+      "name": "Gemma 4 12B (Reasoning)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-16T10:59:53.736Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 3
+        }
+      ]
+    },
+    {
       "modelId": "05e45a36-b5c6-47a1-8adb-9ddc19add5b3",
       "name": "GPT-5 nano (Minimal)",
       "creator": "OpenAI",
@@ -8427,58 +8489,6 @@
           "field": "costPerTask",
           "before": null,
           "after": 11.8215
-        }
-      ]
-    },
-    {
-      "modelId": "cd26a386-4873-46ff-b853-d239050025a2",
-      "name": "Gemma 4 31B (Reasoning)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-05T08:17:45.183Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 4.4
-        }
-      ]
-    },
-    {
-      "modelId": "38a98e3d-779b-49ec-b005-230a3a72088a",
-      "name": "Muse Wonder (High)",
-      "creator": "Meta",
-      "kind": "added",
-      "observedAt": "2026-11-05T04:19:08.378Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 40.5
-        },
-        {
-          "field": "inputPrice",
-          "before": null,
-          "after": 4
-        },
-        {
-          "field": "outputPrice",
-          "before": null,
-          "after": 20
-        }
-      ]
-    },
-    {
-      "modelId": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
-      "name": "Hy4",
-      "creator": "Tencent",
-      "kind": "added",
-      "observedAt": "2026-11-05T04:19:08.378Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 34.6
         }
       ]
     }
