@@ -1,6 +1,39 @@
 {
   "events": [
     {
+      "modelId": "59e22326-1bca-4432-a5fa-147fbe8854e7",
+      "name": "Mistral Medium 3",
+      "creator": "Mistral",
+      "kind": "updated",
+      "observedAt": "2026-12-17T04:40:26.690Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.4,
+          "after": null
+        },
+        {
+          "field": "outputPrice",
+          "before": 2,
+          "after": null
+        }
+      ]
+    },
+    {
+      "modelId": "d0aa27aa-4705-4184-9a1d-483b78c9331c",
+      "name": "Gemma 4 31B (Non-reasoning)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-17T04:40:26.690Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.17,
+          "after": 0.15
+        }
+      ]
+    },
+    {
       "modelId": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
       "name": "Gemma 4 26B A4B (Reasoning)",
       "creator": "Google",
@@ -8451,44 +8484,6 @@
           "field": "outputPrice",
           "before": 0.33,
           "after": null
-        }
-      ]
-    },
-    {
-      "modelId": "fb65266f-5a7d-403c-85d5-ccdf0d1ca838",
-      "name": "DeepSeek V3.1 (Non-reasoning)",
-      "creator": "DeepSeek",
-      "kind": "updated",
-      "observedAt": "2026-11-06T03:31:01.629Z",
-      "changes": [
-        {
-          "field": "inputPrice",
-          "before": 0.56,
-          "after": 0.555
-        },
-        {
-          "field": "outputPrice",
-          "before": 1.68,
-          "after": 1.665
-        }
-      ]
-    },
-    {
-      "modelId": "b8fc61f7-5e9a-49e6-8547-6ac56db24627",
-      "name": "Claude Opus 5 (Max)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-05T08:17:45.183Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 44.2
-        },
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 11.8215
         }
       ]
     }
