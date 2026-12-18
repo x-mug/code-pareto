@@ -1,6 +1,64 @@
 {
   "events": [
     {
+      "modelId": "44cb7922-27b5-4333-b054-108e6178a519",
+      "name": "Mistral 5 Flash (Max)",
+      "creator": "Mistral",
+      "kind": "added",
+      "observedAt": "2026-12-18T03:56:40.058Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 40
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.83
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.21
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 0.6
+        }
+      ]
+    },
+    {
+      "modelId": "50945556-858a-4154-83e5-8a9d0a211eae",
+      "name": "Mistral 5 Nano (Max)",
+      "creator": "Mistral",
+      "kind": "added",
+      "observedAt": "2026-12-18T03:56:40.058Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 36
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.48
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.1
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 0.3
+        }
+      ]
+    },
+    {
       "modelId": "59e22326-1bca-4432-a5fa-147fbe8854e7",
       "name": "Mistral Medium 3",
       "creator": "Mistral",
@@ -8436,54 +8494,6 @@
           "field": "outputPrice",
           "before": null,
           "after": 2.501
-        }
-      ]
-    },
-    {
-      "modelId": "e2ed7885-d46b-4da7-a873-f12f88af0081",
-      "name": "Inkling 2 Small",
-      "creator": "Thinking Machines",
-      "kind": "added",
-      "observedAt": "2026-11-06T03:31:01.629Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 30.6
-        },
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 1.1784
-        },
-        {
-          "field": "inputPrice",
-          "before": null,
-          "after": 0.3
-        },
-        {
-          "field": "outputPrice",
-          "before": null,
-          "after": 1
-        }
-      ]
-    },
-    {
-      "modelId": "f9739750-6d42-450f-ba1e-2f76c869b4fe",
-      "name": "Quasar 438B (Max, Based on GLM-5.2)",
-      "creator": "Multiverse Computing",
-      "kind": "updated",
-      "observedAt": "2026-11-06T03:31:01.629Z",
-      "changes": [
-        {
-          "field": "inputPrice",
-          "before": 0.11,
-          "after": null
-        },
-        {
-          "field": "outputPrice",
-          "before": 0.33,
-          "after": null
         }
       ]
     }
