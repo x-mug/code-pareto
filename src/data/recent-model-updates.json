@@ -1,6 +1,448 @@
 {
   "events": [
     {
+      "modelId": "0149249d-beff-42ff-86b7-0282a10d3560",
+      "name": "Muse Ember 1.1 (High)",
+      "creator": "Meta",
+      "kind": "added",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 34
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.063
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.07
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 0.35
+        }
+      ]
+    },
+    {
+      "modelId": "16a28c51-9618-4dda-9924-da1c3a9aa219",
+      "name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+      "creator": "Anthropic",
+      "kind": "added",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 46
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.56
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 2
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 10
+        }
+      ]
+    },
+    {
+      "modelId": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
+      "name": "Claude Opus 5.6 (Medium, Default Fallback)",
+      "creator": "Anthropic",
+      "kind": "added",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 59
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 1.62
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 4
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 20
+        }
+      ]
+    },
+    {
+      "modelId": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
+      "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+      "creator": "Anthropic",
+      "kind": "added",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 59
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 7.89
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 2
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 10
+        }
+      ]
+    },
+    {
+      "modelId": "48835014-e7ce-46c1-b892-c0c32a1cb157",
+      "name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
+      "creator": "Anthropic",
+      "kind": "added",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 57
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 2.83
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 2
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 10
+        }
+      ]
+    },
+    {
+      "modelId": "4e04b9e9-385d-4660-8645-a29301d6eca6",
+      "name": "Claude Sonnet 5.6 (High, Default Fallback)",
+      "creator": "Anthropic",
+      "kind": "added",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 54
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 1.42
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 2
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 10
+        }
+      ]
+    },
+    {
+      "modelId": "50945556-858a-4154-83e5-8a9d0a211eae",
+      "name": "Mistral 5 Nano (Max)",
+      "creator": "Mistral",
+      "kind": "updated",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.56,
+          "after": 0.58
+        }
+      ]
+    },
+    {
+      "modelId": "54a371c8-20a4-4ea9-a615-61d0cc549c63",
+      "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+      "creator": "Anthropic",
+      "kind": "added",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 62
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 3.48
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 4
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 20
+        }
+      ]
+    },
+    {
+      "modelId": "57897275-148e-49b5-8004-e2559f729d7f",
+      "name": "GPT-6.3 Astra (Max, Default System Prompt)",
+      "creator": "OpenAI",
+      "kind": "added",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": []
+    },
+    {
+      "modelId": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
+      "name": "Muse Glimmer (High)",
+      "creator": "Meta",
+      "kind": "updated",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.3,
+          "after": 0.32
+        },
+        {
+          "field": "outputPrice",
+          "before": 1.2,
+          "after": 1.35
+        }
+      ]
+    },
+    {
+      "modelId": "69468cce-7b5c-414a-b498-41df4c34df85",
+      "name": "Beam 1.0",
+      "creator": "Reflection",
+      "kind": "updated",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.41,
+          "after": 0.5
+        },
+        {
+          "field": "inputPrice",
+          "before": 0.4,
+          "after": 0.35
+        },
+        {
+          "field": "outputPrice",
+          "before": 1.2,
+          "after": 1.1
+        }
+      ]
+    },
+    {
+      "modelId": "73d020ae-d00f-4285-b185-d163d464b33c",
+      "name": "SubQ Savant 1.5",
+      "creator": "Subquadratic",
+      "kind": "added",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 37
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.91
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.1
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 0.5
+        }
+      ]
+    },
+    {
+      "modelId": "8dbfd68d-413f-4bfa-85e2-f862679a7268",
+      "name": "Claude Opus 5.6 (High, Default Fallback)",
+      "creator": "Anthropic",
+      "kind": "added",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 61
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 2.2
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 4
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 20
+        }
+      ]
+    },
+    {
+      "modelId": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
+      "name": "Claude Opus 5.6 (Max, Default Fallback)",
+      "creator": "Anthropic",
+      "kind": "added",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 65
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 11.56
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 4
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 20
+        }
+      ]
+    },
+    {
+      "modelId": "a4420f12-6102-455f-a699-d3fd4487be86",
+      "name": "Claude Opus 5.6 (Low, Default Fallback)",
+      "creator": "Anthropic",
+      "kind": "added",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 59
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 1.44
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 4
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 20
+        }
+      ]
+    },
+    {
+      "modelId": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
+      "name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
+      "creator": "Anthropic",
+      "kind": "added",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 49
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.74
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 2
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 10
+        }
+      ]
+    },
+    {
+      "modelId": "eeca496e-b9fa-4290-b47c-2ab23e1bfd87",
+      "name": "Muse Ember 1.1 (Xhigh)",
+      "creator": "Meta",
+      "kind": "added",
+      "observedAt": "2026-12-22T05:34:21.623Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 35
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.0733
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.07
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 0.35
+        }
+      ]
+    },
+    {
       "modelId": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
       "name": "MiniMax-M4 (Max)",
       "creator": "MiniMax",
@@ -8320,254 +8762,6 @@
           "field": "costPerTask",
           "before": 2.0177,
           "after": 1.7657
-        }
-      ]
-    },
-    {
-      "modelId": "583f98fb-c4b8-4df3-8d40-60ac0ed69882",
-      "name": "Muse Glimmer (High)",
-      "creator": "Meta",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 0.2061,
-          "after": 0.1494
-        }
-      ]
-    },
-    {
-      "modelId": "598190f8-dc9c-4fea-a7ea-4b81c402ab18",
-      "name": "Gemini 3.1 Flash-Lite",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 0.1945,
-          "after": 0.2065
-        }
-      ]
-    },
-    {
-      "modelId": "5b52def2-ac9b-4465-ad80-91ea8079e253",
-      "name": "Nemotron 3 Ultra 550B A55B (Reasoning)",
-      "creator": "NVIDIA",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 2.1897,
-          "after": 2.5044
-        }
-      ]
-    },
-    {
-      "modelId": "6657d7de-a2a9-40bc-a32f-86e80ad63698",
-      "name": "Qwen3.8 27B (Medium)",
-      "creator": "Alibaba",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 2.2709,
-          "after": 2.5081
-        }
-      ]
-    },
-    {
-      "modelId": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
-      "name": "Gemma 4 26B A4B (Reasoning)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 4
-        },
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 0.1927
-        }
-      ]
-    },
-    {
-      "modelId": "744fa3c1-42a7-4995-b138-fb6be11f463c",
-      "name": "Gemini 3.8 Flash (Medium)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 6.2586,
-          "after": 2.6064
-        }
-      ]
-    },
-    {
-      "modelId": "88c68c50-03c1-458a-9292-bd398c27adc5",
-      "name": "Gemini 4 Hydrogen (Low)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 0.2922,
-          "after": 0.3674
-        }
-      ]
-    },
-    {
-      "modelId": "8a999846-4c1d-4ce7-a8b7-1310a7166fd7",
-      "name": "Gemini 3.8 Flash (High)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 7.766,
-          "after": 3.0217
-        }
-      ]
-    },
-    {
-      "modelId": "d366dfa1-d940-4788-aa73-d298c45699b3",
-      "name": "Gemini 4 Argon (High)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 9.9466,
-          "after": 7.0616
-        }
-      ]
-    },
-    {
-      "modelId": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
-      "name": "Agnes 2.5 Pro Theta",
-      "creator": "Sapiens AI",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 0.5747,
-          "after": 0.4515
-        }
-      ]
-    },
-    {
-      "modelId": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
-      "name": "Nemotron 3.5 Super VL",
-      "creator": "NVIDIA",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 0.4818,
-          "after": 0.5453
-        }
-      ]
-    },
-    {
-      "modelId": "f1d52583-9d20-4099-99ac-b5df9430c3b6",
-      "name": "NVIDIA Nemotron Nano 9B V2 (Reasoning)",
-      "creator": "NVIDIA",
-      "kind": "updated",
-      "observedAt": "2026-11-26T09:18:57.299Z",
-      "changes": [
-        {
-          "field": "inputPrice",
-          "before": null,
-          "after": 0.06
-        },
-        {
-          "field": "outputPrice",
-          "before": null,
-          "after": 0.23
-        }
-      ]
-    },
-    {
-      "modelId": "042e8a37-fcd0-40f4-8f41-99215fb68eda",
-      "name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-25T09:43:13.900Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 30.8,
-          "after": 30.9
-        }
-      ]
-    },
-    {
-      "modelId": "092a3b0e-c5c8-45dc-bf1b-53673c8ff352",
-      "name": "GPT-6.1 Sol (Xhigh)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-11-25T09:43:13.900Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 52.5,
-          "after": 52.4
-        }
-      ]
-    },
-    {
-      "modelId": "0c64b008-20c3-408d-bd68-15136df8cd2c",
-      "name": "Granite 4.2 3B",
-      "creator": "IBM",
-      "kind": "updated",
-      "observedAt": "2026-11-25T09:43:13.900Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 4.7,
-          "after": null
-        }
-      ]
-    },
-    {
-      "modelId": "0c9b4e05-9259-42cc-b40e-d6acbbeaa7e8",
-      "name": "Claude Fable 5.2 (Medium, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-11-25T09:43:13.900Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 56.4,
-          "after": 56.3
-        }
-      ]
-    },
-    {
-      "modelId": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
-      "name": "Gemini 4 Carbon (Medium)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-25T09:43:13.900Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 58.3,
-          "after": 58.4
         }
       ]
     }
