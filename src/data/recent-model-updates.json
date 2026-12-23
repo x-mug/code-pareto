@@ -1,6 +1,130 @@
 {
   "events": [
     {
+      "modelId": "73d020ae-d00f-4285-b185-d163d464b33c",
+      "name": "SubQ Savant 1.5",
+      "creator": "Subquadratic",
+      "kind": "updated",
+      "observedAt": "2026-12-23T04:48:40.466Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.91,
+          "after": 0.89
+        }
+      ]
+    },
+    {
+      "modelId": "7658b3fe-bf11-42c1-a82b-05166eae1755",
+      "name": "Ling 3.2 Flash",
+      "creator": "InclusionAI",
+      "kind": "updated",
+      "observedAt": "2026-12-23T04:48:40.466Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 1.05,
+          "after": 4.2
+        },
+        {
+          "field": "inputPrice",
+          "before": 0.075,
+          "after": 0.3
+        },
+        {
+          "field": "outputPrice",
+          "before": 0.22,
+          "after": 0.9
+        }
+      ]
+    },
+    {
+      "modelId": "79f4d93a-79c0-45cb-a5b0-7435a23ed35a",
+      "name": "Muse Glimmer 1.5 (Xhigh)",
+      "creator": "Meta",
+      "kind": "updated",
+      "observedAt": "2026-12-23T04:48:40.466Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 2.77
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.3
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 1.2
+        }
+      ]
+    },
+    {
+      "modelId": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
+      "name": "Kimi K3.2 Flash (Max)",
+      "creator": "Kimi",
+      "kind": "added",
+      "observedAt": "2026-12-23T04:48:40.466Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 43
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 1.54
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.3
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 1.2
+        }
+      ]
+    },
+    {
+      "modelId": "d0aa27aa-4705-4184-9a1d-483b78c9331c",
+      "name": "Gemma 4 31B (Non-reasoning)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-23T04:48:40.466Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.15,
+          "after": 0.17
+        }
+      ]
+    },
+    {
+      "modelId": "fb65266f-5a7d-403c-85d5-ccdf0d1ca838",
+      "name": "DeepSeek V3.1 (Non-reasoning)",
+      "creator": "DeepSeek",
+      "kind": "updated",
+      "observedAt": "2026-12-23T04:48:40.466Z",
+      "changes": [
+        {
+          "field": "inputPrice",
+          "before": 0.53,
+          "after": 0.56
+        },
+        {
+          "field": "outputPrice",
+          "before": 1.59,
+          "after": 1.68
+        }
+      ]
+    },
+    {
       "modelId": "0149249d-beff-42ff-86b7-0282a10d3560",
       "name": "Muse Ember 1.1 (High)",
       "creator": "Meta",
@@ -8663,105 +8787,6 @@
           "field": "costPerTask",
           "before": 2.3453,
           "after": 3.9376
-        }
-      ]
-    },
-    {
-      "modelId": "09fea5f5-7217-452d-b693-fcca01e07bdf",
-      "name": "Gemini 4 Neon (Low)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 0.7452,
-          "after": 0.8819
-        }
-      ]
-    },
-    {
-      "modelId": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
-      "name": "ERNIE 5.5 Flash Preview",
-      "creator": "Baidu",
-      "kind": "added",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 31.3
-        },
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 1.1432
-        },
-        {
-          "field": "inputPrice",
-          "before": null,
-          "after": 0.28
-        },
-        {
-          "field": "outputPrice",
-          "before": null,
-          "after": 1.13
-        }
-      ]
-    },
-    {
-      "modelId": "15c4cbd7-b9aa-42c8-9ce5-5abbde0e6963",
-      "name": "Solar Pro 4",
-      "creator": "Upstage",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 0.9557,
-          "after": 1.3347
-        }
-      ]
-    },
-    {
-      "modelId": "29976311-665a-4b2f-ac72-557c33e0758e",
-      "name": "Nemotron 3.5 Lightning",
-      "creator": "NVIDIA",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 0.2898,
-          "after": 0.2377
-        }
-      ]
-    },
-    {
-      "modelId": "353c92f3-2148-4c2d-9231-aa7e1322a1fd",
-      "name": "Qwen3.8 27B (Non-reasoning)",
-      "creator": "Alibaba",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 3.7729,
-          "after": 4.6287
-        }
-      ]
-    },
-    {
-      "modelId": "3661c8fb-caf7-4118-aa18-65b84fea8e44",
-      "name": "Muse Spark Open (Xhigh)",
-      "creator": "Meta",
-      "kind": "updated",
-      "observedAt": "2026-11-27T09:34:33.531Z",
-      "changes": [
-        {
-          "field": "costPerTask",
-          "before": 2.0177,
-          "after": 1.7657
         }
       ]
     }
