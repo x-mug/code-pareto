@@ -1,6 +1,216 @@
 {
   "events": [
     {
+      "modelId": "0cb139e2-02de-4c49-b7b4-b174937a83fc",
+      "name": "ERNIE 5.5 Flash Preview",
+      "creator": "Baidu",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 1.15,
+          "after": 0.79
+        }
+      ]
+    },
+    {
+      "modelId": "19496b81-9f41-4214-a77a-1df803b3c5ae",
+      "name": "GLM-5.3-Flash (Max)",
+      "creator": "Z.ai",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.81,
+          "after": 1.26
+        }
+      ]
+    },
+    {
+      "modelId": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
+      "name": "GLM-5.4 (Low)",
+      "creator": "Z.ai",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 3.43,
+          "after": 8.42
+        }
+      ]
+    },
+    {
+      "modelId": "2ba1a8f6-e052-4a33-b178-4db1e86157e4",
+      "name": "Gemini 4 Neon (Medium)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 2.18,
+          "after": 3.58
+        }
+      ]
+    },
+    {
+      "modelId": "497fca04-bd63-40c4-a28f-346bbe8d57fe",
+      "name": "Gemini Helium (Low)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.21,
+          "after": 0.27
+        }
+      ]
+    },
+    {
+      "modelId": "69468cce-7b5c-414a-b498-41df4c34df85",
+      "name": "Beam 1.0",
+      "creator": "Reflection",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.5,
+          "after": 0.39
+        }
+      ]
+    },
+    {
+      "modelId": "7658b3fe-bf11-42c1-a82b-05166eae1755",
+      "name": "Ling 3.2 Flash",
+      "creator": "InclusionAI",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 4.06,
+          "after": 6.25
+        }
+      ]
+    },
+    {
+      "modelId": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
+      "name": "Gemini 4 Neon (Xhigh)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 7.54,
+          "after": 10.81
+        }
+      ]
+    },
+    {
+      "modelId": "a862575e-913e-4fa0-b3db-910544ed70bc",
+      "name": "Gemini Helium (Minimal)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.15,
+          "after": 0.18
+        }
+      ]
+    },
+    {
+      "modelId": "d3592abd-9b12-48be-abef-69e77074771c",
+      "name": "Qwen4 35B A3B (Non-reasoning)",
+      "creator": "Alibaba",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.93,
+          "after": 0.25
+        }
+      ]
+    },
+    {
+      "modelId": "ddfa876f-ec7d-4b90-8d60-24b6dde38328",
+      "name": "Qwen4 35B A3B (Xhigh)",
+      "creator": "Alibaba",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.69,
+          "after": 0.24
+        }
+      ]
+    },
+    {
+      "modelId": "e2c0623e-c855-4a61-bb66-be1f1ed43234",
+      "name": "Nemotron 3.5 Super VL",
+      "creator": "NVIDIA",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.88,
+          "after": 0.7
+        }
+      ]
+    },
+    {
+      "modelId": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
+      "name": "Mistral Large 4 (High)",
+      "creator": "Mistral",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 2.77,
+          "after": 1.79
+        }
+      ]
+    },
+    {
+      "modelId": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
+      "name": "GLM-5.4 (Max)",
+      "creator": "Z.ai",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 6.57,
+          "after": 9.25
+        }
+      ]
+    },
+    {
+      "modelId": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
+      "name": "Qwen4 Max",
+      "creator": "Alibaba",
+      "kind": "updated",
+      "observedAt": "2026-12-27T04:20:08.359Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 3.65,
+          "after": 2.38
+        }
+      ]
+    },
+    {
       "modelId": "883e83b3-b4f0-4045-9f0b-5a98405cb38e",
       "name": "Ling 3.3 Flash",
       "creator": "InclusionAI",
@@ -8492,251 +8702,6 @@
           "field": "intelligence",
           "before": 45.7,
           "after": 46
-        }
-      ]
-    },
-    {
-      "modelId": "cd26a386-4873-46ff-b853-d239050025a2",
-      "name": "Gemma 4 31B (Reasoning)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 4.4,
-          "after": 4
-        }
-      ]
-    },
-    {
-      "modelId": "cd684ea4-b475-4269-b001-d469d06d8a7a",
-      "name": "GLM-5.3 (Max)",
-      "creator": "Z AI",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 31.6,
-          "after": 32
-        }
-      ]
-    },
-    {
-      "modelId": "cd85e412-c43f-4535-bf8e-5ba113d97ca3",
-      "name": "GPT-6.2 Sol (High)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 54.8,
-          "after": 55
-        }
-      ]
-    },
-    {
-      "modelId": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
-      "name": "Claude Fable 5.2 (Low, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 53.9,
-          "after": 54
-        }
-      ]
-    },
-    {
-      "modelId": "d0aa27aa-4705-4184-9a1d-483b78c9331c",
-      "name": "Gemma 4 31B (Non-reasoning)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "inputPrice",
-          "before": 0.175,
-          "after": 0.17
-        }
-      ]
-    },
-    {
-      "modelId": "d17d37b6-218d-4933-a82e-02a44da5d142",
-      "name": "Amazon Ergo",
-      "creator": "Amazon",
-      "kind": "added",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": null,
-          "after": 38
-        },
-        {
-          "field": "costPerTask",
-          "before": null,
-          "after": 1.67
-        },
-        {
-          "field": "inputPrice",
-          "before": null,
-          "after": 1
-        },
-        {
-          "field": "outputPrice",
-          "before": null,
-          "after": 3
-        }
-      ]
-    },
-    {
-      "modelId": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
-      "name": "Tencent Hy4",
-      "creator": "Tencent",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 34.6,
-          "after": 35
-        },
-        {
-          "field": "inputPrice",
-          "before": 0.834,
-          "after": 0.83
-        },
-        {
-          "field": "outputPrice",
-          "before": 2.501,
-          "after": 2.5
-        }
-      ]
-    },
-    {
-      "modelId": "d366dfa1-d940-4788-aa73-d298c45699b3",
-      "name": "Gemini 4 Argon (High)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 50.5,
-          "after": 51
-        }
-      ]
-    },
-    {
-      "modelId": "d49c8680-e29b-400e-9511-824f7ddebe07",
-      "name": "MiniMax-M3.1-Flash",
-      "creator": "MiniMax",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 29.1,
-          "after": 29
-        }
-      ]
-    },
-    {
-      "modelId": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
-      "name": "Agnes 2.5 Pro Theta",
-      "creator": "Sapiens AI",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 24.1,
-          "after": 24
-        }
-      ]
-    },
-    {
-      "modelId": "d4f5b250-be37-4801-85e6-32fda4179337",
-      "name": "DeepSeek V4 Pro 0813 (Non-reasoning)",
-      "creator": "DeepSeek",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 12.6,
-          "after": 13
-        }
-      ]
-    },
-    {
-      "modelId": "d58cf573-1bd3-4d1f-9182-5482a460f570",
-      "name": "Qwen3 VL 235B A22B Instruct",
-      "creator": "Alibaba",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "inputPrice",
-          "before": 0.215,
-          "after": 0.21
-        }
-      ]
-    },
-    {
-      "modelId": "d80eb0f1-f62e-4d31-99d2-7a925eb126b0",
-      "name": "Gemma 4 E4B (Reasoning)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 4.8,
-          "after": 5
-        }
-      ]
-    },
-    {
-      "modelId": "d8ddb241-b3e4-4c25-a6a3-72eb1b30c541",
-      "name": "DeepSeek V4 Flash 0420 (Max)",
-      "creator": "DeepSeek",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "inputPrice",
-          "before": 0.1119,
-          "after": 0.11
-        },
-        {
-          "field": "outputPrice",
-          "before": 0.2338,
-          "after": 0.23
-        }
-      ]
-    },
-    {
-      "modelId": "d93edfe8-bf35-49ad-b56e-b18116142a1c",
-      "name": "GPT-5.6 Sol (Max)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "inputPrice",
-          "before": 4,
-          "after": 5
-        },
-        {
-          "field": "outputPrice",
-          "before": 20,
-          "after": 30
         }
       ]
     }
