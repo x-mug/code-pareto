@@ -1,6 +1,175 @@
 {
   "events": [
     {
+      "modelId": "02b01c84-c06e-4906-b3c7-648445538cad",
+      "name": "Kimi K3.2 Flash (Low)",
+      "creator": "Kimi",
+      "kind": "added",
+      "observedAt": "2026-12-30T04:56:40.901Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 28
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.35
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.3
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 1.2
+        }
+      ]
+    },
+    {
+      "modelId": "24b0b301-21de-4a84-804a-00634d169703",
+      "name": "DeepSeek V4.1 Flash 1214 (Non-reasoning)",
+      "creator": "DeepSeek",
+      "kind": "added",
+      "observedAt": "2026-12-30T04:56:40.901Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 25
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.72
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.3
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 1.2
+        }
+      ]
+    },
+    {
+      "modelId": "7a3ce728-c809-4c53-a207-720d0a24c114",
+      "name": "Kimi K3.2 Flash (Medium)",
+      "creator": "Kimi",
+      "kind": "added",
+      "observedAt": "2026-12-30T04:56:40.901Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 33
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.59
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.3
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 1.2
+        }
+      ]
+    },
+    {
+      "modelId": "883e83b3-b4f0-4045-9f0b-5a98405cb38e",
+      "name": "Ling 3.3 Flash",
+      "creator": "InclusionAI",
+      "kind": "updated",
+      "observedAt": "2026-12-30T04:56:40.901Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 4.58
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.35
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 1.4
+        }
+      ]
+    },
+    {
+      "modelId": "8bcfc967-af28-48bc-b5a7-1ac3cc693d6e",
+      "name": "Kimi K3.2 Flash (High)",
+      "creator": "Kimi",
+      "kind": "added",
+      "observedAt": "2026-12-30T04:56:40.901Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 39
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.8
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.3
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 1.2
+        }
+      ]
+    },
+    {
+      "modelId": "b36a1ebd-b5f3-439c-acd6-1384171db8ed",
+      "name": "Kimi K3.2 Flash (Xhigh)",
+      "creator": "Kimi",
+      "kind": "added",
+      "observedAt": "2026-12-30T04:56:40.901Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 41
+        },
+        {
+          "field": "costPerTask",
+          "before": null,
+          "after": 0.96
+        },
+        {
+          "field": "inputPrice",
+          "before": null,
+          "after": 0.3
+        },
+        {
+          "field": "outputPrice",
+          "before": null,
+          "after": 1.2
+        }
+      ]
+    },
+    {
       "modelId": "331ed8b8-a684-44db-a1a3-019686db1dda",
       "name": "DeepSeek V4.1 Flash 1214 (Low)",
       "creator": "DeepSeek",
@@ -8658,95 +8827,6 @@
           "field": "intelligence",
           "before": 54.2,
           "after": 54
-        }
-      ]
-    },
-    {
-      "modelId": "b4f7d7a4-869a-4ee7-b17a-4046cd1e79fd",
-      "name": "Qwen2.5 Instruct 72B",
-      "creator": "Alibaba",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "inputPrice",
-          "before": 0.475,
-          "after": 0.47
-        },
-        {
-          "field": "outputPrice",
-          "before": 0.495,
-          "after": 0.49
-        }
-      ]
-    },
-    {
-      "modelId": "b8fc61f7-5e9a-49e6-8547-6ac56db24627",
-      "name": "Claude Opus 5 (Max)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 44.2,
-          "after": 44
-        }
-      ]
-    },
-    {
-      "modelId": "bb3d7e75-8e22-4082-b9d6-1db0803e042f",
-      "name": "K2 Horizon 375B A23B",
-      "creator": "Institute of Foundation Models",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 17.8,
-          "after": 18
-        }
-      ]
-    },
-    {
-      "modelId": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
-      "name": "Claude Sonnet 5.5 (Low, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 25.6,
-          "after": 26
-        }
-      ]
-    },
-    {
-      "modelId": "bcf8db0a-3bb6-4d82-9516-0f57370c85a6",
-      "name": "GPT-5.6 Terra (Max)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 32.2,
-          "after": 32
-        }
-      ]
-    },
-    {
-      "modelId": "bf220674-68bd-43cc-a1b8-ce5ed4d2f18d",
-      "name": "DeepSeek V4 Pro 0424 (Max)",
-      "creator": "DeepSeek",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "inputPrice",
-          "before": 1.5016,
-          "after": 1.5
         }
       ]
     }
