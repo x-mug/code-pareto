@@ -4,6 +4,216 @@
       "modelId": "02b01c84-c06e-4906-b3c7-648445538cad",
       "name": "Kimi K3.2 Flash (Low)",
       "creator": "Kimi",
+      "kind": "updated",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.35,
+          "after": 0.24
+        }
+      ]
+    },
+    {
+      "modelId": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
+      "name": "Gemini 4 Carbon (Medium)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 7.45,
+          "after": 7.44
+        }
+      ]
+    },
+    {
+      "modelId": "1bb40beb-8574-4b7a-94ed-501ebca201d2",
+      "name": "GPT-6.3 Astra (Max)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 8.71,
+          "after": 9.33
+        }
+      ]
+    },
+    {
+      "modelId": "259b56fc-e0f5-47e6-9021-6ee474af7520",
+      "name": "GPT-6.3 Astra (Xhigh)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 3.38,
+          "after": 3.39
+        }
+      ]
+    },
+    {
+      "modelId": "3fcc54ac-145a-4c15-8d8b-59728c07c526",
+      "name": "GPT-6.3 Astra (Persistent)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 30.53,
+          "after": 32.18
+        }
+      ]
+    },
+    {
+      "modelId": "76111b32-7646-4ecc-8b47-441b4cac4103",
+      "name": "GPT-6.3 Astra (High)",
+      "creator": "OpenAI",
+      "kind": "updated",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 2.39,
+          "after": 2.4
+        }
+      ]
+    },
+    {
+      "modelId": "7a3ce728-c809-4c53-a207-720d0a24c114",
+      "name": "Kimi K3.2 Flash (Medium)",
+      "creator": "Kimi",
+      "kind": "updated",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.59,
+          "after": 0.4
+        }
+      ]
+    },
+    {
+      "modelId": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
+      "name": "Gemini 4 Neon (Xhigh)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 10.81,
+          "after": 10.79
+        }
+      ]
+    },
+    {
+      "modelId": "8bcfc967-af28-48bc-b5a7-1ac3cc693d6e",
+      "name": "Kimi K3.2 Flash (High)",
+      "creator": "Kimi",
+      "kind": "updated",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.8,
+          "after": 0.55
+        }
+      ]
+    },
+    {
+      "modelId": "909ed0ba-bcc5-4f38-8162-08a4e187a772",
+      "name": "Gemini 4 Carbon (High)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 8.75,
+          "after": 8.74
+        }
+      ]
+    },
+    {
+      "modelId": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
+      "name": "Kimi K3.2 Flash (Max)",
+      "creator": "Kimi",
+      "kind": "updated",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 1.64,
+          "after": 1.13
+        }
+      ]
+    },
+    {
+      "modelId": "b36a1ebd-b5f3-439c-acd6-1384171db8ed",
+      "name": "Kimi K3.2 Flash (Xhigh)",
+      "creator": "Kimi",
+      "kind": "updated",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 0.96,
+          "after": 0.67
+        }
+      ]
+    },
+    {
+      "modelId": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
+      "name": "Gemini 4 Hydrogen (Xhigh)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 3.74,
+          "after": 3.72
+        }
+      ]
+    },
+    {
+      "modelId": "ea1d8234-bcd1-4106-98dd-e0cc5570011d",
+      "name": "Gemini Helium (Xhigh)",
+      "creator": "Google",
+      "kind": "updated",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "costPerTask",
+          "before": 3.8,
+          "after": 3.78
+        }
+      ]
+    },
+    {
+      "modelId": "f9c14b37-4c59-403e-8eb8-c5574b191cbc",
+      "name": "Xing4.1-flash",
+      "creator": "China Telecom AI",
+      "kind": "added",
+      "observedAt": "2026-12-31T05:00:09.846Z",
+      "changes": [
+        {
+          "field": "intelligence",
+          "before": null,
+          "after": 33
+        }
+      ]
+    },
+    {
+      "modelId": "02b01c84-c06e-4906-b3c7-648445538cad",
+      "name": "Kimi K3.2 Flash (Low)",
+      "creator": "Kimi",
       "kind": "added",
       "observedAt": "2026-12-30T04:56:40.901Z",
       "changes": [
@@ -8617,216 +8827,6 @@
           "field": "intelligence",
           "before": 2.7,
           "after": 3
-        }
-      ]
-    },
-    {
-      "modelId": "9ee13921-62a4-425a-a22b-df3302198d93",
-      "name": "NVIDIA Nemotron 3 Nano 4B",
-      "creator": "NVIDIA",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 1.8,
-          "after": 2
-        }
-      ]
-    },
-    {
-      "modelId": "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4",
-      "name": "GPT-6.2 Sol (Max)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 57.3,
-          "after": 57
-        }
-      ]
-    },
-    {
-      "modelId": "a2e51d62-ea4e-4f15-8be0-be9dc1fb489d",
-      "name": "GPT-6.1 Sol (Medium)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 46.3,
-          "after": 46
-        }
-      ]
-    },
-    {
-      "modelId": "a3f8100d-e38f-408b-b0fa-0085dae18dc1",
-      "name": "GPT-6 Astra (Low)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 43.5,
-          "after": 43
-        }
-      ]
-    },
-    {
-      "modelId": "a6340098-d7ae-462d-b372-0a0a67fc44b4",
-      "name": "Claude 4.5 Haiku (Reasoning)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 7.4,
-          "after": 7
-        }
-      ]
-    },
-    {
-      "modelId": "a77965fb-2117-4e2c-bd8b-80b5579a7e7e",
-      "name": "GPT-6.2 Sol (Low)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 40.6,
-          "after": 41
-        }
-      ]
-    },
-    {
-      "modelId": "ad173c8d-f14f-4230-90e9-60979b7720e7",
-      "name": "DeepSeek V4 Flash 0420 (Non-reasoning)",
-      "creator": "DeepSeek",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "outputPrice",
-          "before": 0.1876,
-          "after": 0.19
-        }
-      ]
-    },
-    {
-      "modelId": "adf9a85e-abc3-4f28-937b-db6655cc5238",
-      "name": "Llama 4 Scout",
-      "creator": "Meta",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "inputPrice",
-          "before": 0.185,
-          "after": 0.18
-        }
-      ]
-    },
-    {
-      "modelId": "af26fff4-8120-41be-a5f0-86aaea023f20",
-      "name": "Claude Haiku 5.5 (Medium)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 24.6,
-          "after": 25
-        }
-      ]
-    },
-    {
-      "modelId": "b01dee41-c62b-48ed-8d16-984adc405e5c",
-      "name": "Qwen3.8 27B (Xhigh)",
-      "creator": "Alibaba",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 20.1,
-          "after": 20
-        }
-      ]
-    },
-    {
-      "modelId": "b0c462cf-f2d0-4126-9434-28db9502219f",
-      "name": "GPT-6.1 Terra (Max)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 51.4,
-          "after": 51
-        }
-      ]
-    },
-    {
-      "modelId": "b112af07-3bd5-4647-b09f-b23204361bb2",
-      "name": "Qwen3.8 Max (0902)",
-      "creator": "Alibaba",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 33.7,
-          "after": 34
-        }
-      ]
-    },
-    {
-      "modelId": "b171d979-5ec1-45de-b8b9-db1ee65e77ec",
-      "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
-      "creator": "Anthropic",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 54.7,
-          "after": 55
-        }
-      ]
-    },
-    {
-      "modelId": "b25ac058-1e33-4c31-bbc9-a20c3ad0717a",
-      "name": "GPT-6.1 Sol (Max)",
-      "creator": "OpenAI",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 54.7,
-          "after": 55
-        }
-      ]
-    },
-    {
-      "modelId": "b3866703-a9f7-4ea2-8f3f-b361c90aaf0e",
-      "name": "Gemini 4 Carbon (Low)",
-      "creator": "Google",
-      "kind": "updated",
-      "observedAt": "2026-12-02T22:35:16.504Z",
-      "changes": [
-        {
-          "field": "intelligence",
-          "before": 54.2,
-          "after": 54
         }
       ]
     }

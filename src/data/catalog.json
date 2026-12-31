@@ -33,8 +33,8 @@
       "inputPrice": 1.5,
       "outputPrice": 9,
       "blendedPrice": 3.375,
-      "outputSpeed": 143,
-      "latency": 11.66
+      "outputSpeed": 153,
+      "latency": 11.2
     },
     {
       "id": "00f1248e-78e3-4230-8dc8-5e13ba8645e2",
@@ -87,8 +87,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 108,
-      "latency": 1.62
+      "outputSpeed": 115,
+      "latency": 1.67
     },
     {
       "id": "0149249d-beff-42ff-86b7-0282a10d3560",
@@ -106,7 +106,7 @@
       "outputPrice": 0.35,
       "blendedPrice": 0.14,
       "outputSpeed": 289,
-      "latency": 5.12
+      "latency": 5.17
     },
     {
       "id": "016154a8-f4e4-4ba2-a4ac-58f4ec7bfb8a",
@@ -123,7 +123,7 @@
       "inputPrice": 0.8,
       "outputPrice": 3.1,
       "blendedPrice": 1.375,
-      "outputSpeed": 76,
+      "outputSpeed": 78,
       "latency": 1.23,
       "dimensions": {
         "pillars": {
@@ -152,8 +152,8 @@
       "inputPrice": 0.25,
       "outputPrice": 0.75,
       "blendedPrice": 0.375,
-      "outputSpeed": 321,
-      "latency": 4.75
+      "outputSpeed": 312,
+      "latency": 4.33
     },
     {
       "id": "0179b427-93dc-415c-bb4c-f980ddf8d088",
@@ -170,8 +170,8 @@
       "inputPrice": 0.4,
       "outputPrice": 4.8,
       "blendedPrice": 1.5,
-      "outputSpeed": 106,
-      "latency": 2.59
+      "outputSpeed": 103,
+      "latency": 2.56
     },
     {
       "id": "018c60e8-e908-431a-ba57-c840b1df3987",
@@ -206,8 +206,8 @@
       "inputPrice": 1.75,
       "outputPrice": 14,
       "blendedPrice": 4.8125,
-      "outputSpeed": 101,
-      "latency": 57.08
+      "outputSpeed": 102,
+      "latency": 51.47
     },
     {
       "id": "021b1b31-d2fc-4653-ab74-c10bd2f41c8e",
@@ -224,8 +224,8 @@
       "inputPrice": 0.4,
       "outputPrice": 3.2,
       "blendedPrice": 1.1,
-      "outputSpeed": 102,
-      "latency": 4.62
+      "outputSpeed": 95,
+      "latency": 4.75
     },
     {
       "id": "025ec6b6-df4a-449f-9a03-24e4388d6863",
@@ -256,12 +256,12 @@
       "intelligence": 28,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.35,
+      "costPerTask": 0.24,
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 143,
-      "latency": 1.77
+      "outputSpeed": 148,
+      "latency": 1.75
     },
     {
       "id": "033ade17-d9ec-44e0-b792-b5f1fcd5ab4c",
@@ -278,8 +278,8 @@
       "inputPrice": 1.5,
       "outputPrice": 9,
       "blendedPrice": 3.375,
-      "outputSpeed": 152,
-      "latency": 2.4
+      "outputSpeed": 141,
+      "latency": 2.38
     },
     {
       "id": "033e4aa9-a556-4224-87b0-341ed1070257",
@@ -350,8 +350,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 141,
-      "latency": 3.89
+      "outputSpeed": 138,
+      "latency": 3.75
     },
     {
       "id": "04586102-6a28-48f8-a82e-85775d7ed779",
@@ -441,7 +441,7 @@
       "outputPrice": 10,
       "blendedPrice": 3.4375,
       "outputSpeed": 109,
-      "latency": 15.25
+      "latency": 15.34
     },
     {
       "id": "04ee6719-0327-463b-a1a1-70a6a78254f9",
@@ -458,8 +458,8 @@
       "inputPrice": 1.25,
       "outputPrice": 4.25,
       "blendedPrice": 2,
-      "outputSpeed": 381,
-      "latency": 3.44
+      "outputSpeed": 373,
+      "latency": 3.2
     },
     {
       "id": "050c61cd-cddc-463a-a30a-a82aaa37be59",
@@ -477,7 +477,7 @@
       "outputPrice": 1.2,
       "blendedPrice": 0.45,
       "outputSpeed": 102,
-      "latency": 1.68
+      "latency": 1.77
     },
     {
       "id": "05776db7-f5c0-40f7-b824-079160f8cfa8",
@@ -494,8 +494,8 @@
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 83,
-      "latency": 6.72
+      "outputSpeed": 85,
+      "latency": 6.49
     },
     {
       "id": "05a32e26-e609-4377-951b-8fa23d329926",
@@ -620,7 +620,7 @@
       "inputPrice": 0.3,
       "outputPrice": 3,
       "blendedPrice": 0.975,
-      "outputSpeed": 122,
+      "outputSpeed": 121,
       "latency": 2.12
     },
     {
@@ -638,8 +638,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 133,
-      "latency": 2.29
+      "outputSpeed": 136,
+      "latency": 2.24
     },
     {
       "id": "092a3b0e-c5c8-45dc-bf1b-53673c8ff352",
@@ -656,8 +656,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 50,
-      "latency": 80.17
+      "outputSpeed": 48,
+      "latency": 76.96
     },
     {
       "id": "093883ed-f5fc-443b-8e18-afbfb166699e",
@@ -674,8 +674,8 @@
       "inputPrice": 0.38,
       "outputPrice": 1.4,
       "blendedPrice": 0.635,
-      "outputSpeed": 83,
-      "latency": 3.45
+      "outputSpeed": 85,
+      "latency": 2.58
     },
     {
       "id": "093b9df2-ebee-4309-943f-5a7e88360adf",
@@ -692,8 +692,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.5,
       "blendedPrice": 0.85,
-      "outputSpeed": 334,
-      "latency": 4.68
+      "outputSpeed": 326,
+      "latency": 4.4
     },
     {
       "id": "094ea3e3-ce41-419e-8bd1-723389663158",
@@ -710,8 +710,8 @@
       "inputPrice": 1,
       "outputPrice": 2.7,
       "blendedPrice": 1.425,
-      "outputSpeed": 173,
-      "latency": 0.75
+      "outputSpeed": 172,
+      "latency": 0.76
     },
     {
       "id": "095aab44-21a6-4757-8250-124c540bfbd1",
@@ -782,8 +782,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 121,
-      "latency": 13.43
+      "outputSpeed": 114,
+      "latency": 12.98
     },
     {
       "id": "0a603978-03b9-4f47-a273-2f7fd969be85",
@@ -837,7 +837,7 @@
       "outputPrice": 0.97,
       "blendedPrice": 0.43,
       "outputSpeed": 74,
-      "latency": 1.29
+      "latency": 1.27
     },
     {
       "id": "0b7efa66-2115-49e0-a1b7-a2ba225fe9f6",
@@ -890,8 +890,8 @@
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 107,
-      "latency": 12.82,
+      "outputSpeed": 106,
+      "latency": 12.95,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "0c9b4e05-9259-42cc-b40e-d6acbbeaa7e8",
@@ -913,8 +913,8 @@
       "inputPrice": 0.28,
       "outputPrice": 1.13,
       "blendedPrice": 0.4925,
-      "outputSpeed": 203,
-      "latency": 4.96
+      "outputSpeed": 205,
+      "latency": 5.88
     },
     {
       "id": "0d39b2e4-5c40-4357-a086-3e13895cfadc",
@@ -931,8 +931,8 @@
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 54,
-      "latency": 2.13
+      "outputSpeed": 52,
+      "latency": 2.31
     },
     {
       "id": "0d3c777f-6817-42d7-9bb9-223314bc5a57",
@@ -949,8 +949,8 @@
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 71,
-      "latency": 1.62
+      "outputSpeed": 68,
+      "latency": 1.7
     },
     {
       "id": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
@@ -963,12 +963,12 @@
       "intelligence": 53,
       "coding": null,
       "agentic": null,
-      "costPerTask": 7.45,
+      "costPerTask": 7.44,
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 79,
-      "latency": 22.5
+      "outputSpeed": 70,
+      "latency": 19.89
     },
     {
       "id": "0d94dc87-12c8-4d4a-8d99-804ce3f17bc2",
@@ -986,7 +986,7 @@
       "outputPrice": 10,
       "blendedPrice": 3.4375,
       "outputSpeed": 95,
-      "latency": 14.16
+      "latency": 14.27
     },
     {
       "id": "0de09623-2b1a-4c8d-86ef-7f5245d4e24b",
@@ -1003,8 +1003,8 @@
       "inputPrice": 1.2,
       "outputPrice": 5,
       "blendedPrice": 2.15,
-      "outputSpeed": 138,
-      "latency": 1.1
+      "outputSpeed": 132,
+      "latency": 1.09
     },
     {
       "id": "0de67206-4d36-4d10-b8f6-cf37fa747a03",
@@ -1021,8 +1021,8 @@
       "inputPrice": 0.95,
       "outputPrice": 4,
       "blendedPrice": 1.7125,
-      "outputSpeed": 67,
-      "latency": 5.99
+      "outputSpeed": 61,
+      "latency": 5.94
     },
     {
       "id": "0e34f05c-387e-4968-be15-ccec4a55d8c1",
@@ -1039,8 +1039,8 @@
       "inputPrice": 2,
       "outputPrice": 4,
       "blendedPrice": 2.5,
-      "outputSpeed": 128,
-      "latency": 2.65
+      "outputSpeed": 123,
+      "latency": 2.7
     },
     {
       "id": "0e49fe2d-dd3c-4ae5-b56f-a1c89e14b89e",
@@ -1093,8 +1093,8 @@
       "inputPrice": 0.6,
       "outputPrice": 3.6,
       "blendedPrice": 1.35,
-      "outputSpeed": 44,
-      "latency": 5.8
+      "outputSpeed": 45,
+      "latency": 5.34
     },
     {
       "id": "0faadeeb-320c-45cf-9c76-5f8768f342e6",
@@ -1129,8 +1129,8 @@
       "inputPrice": 0.95,
       "outputPrice": 4,
       "blendedPrice": 1.7125,
-      "outputSpeed": 65,
-      "latency": 6.31
+      "outputSpeed": 59,
+      "latency": 6.26
     },
     {
       "id": "0fec07d5-a9b2-407a-b5f8-5bf10bd86b59",
@@ -1201,8 +1201,8 @@
       "inputPrice": 0.14,
       "outputPrice": 0.28,
       "blendedPrice": 0.17500000000000002,
-      "outputSpeed": 36,
-      "latency": 3.24
+      "outputSpeed": 81,
+      "latency": 11.59
     },
     {
       "id": "1299b9a8-af50-4742-a58b-24ff7eb48f9f",
@@ -1237,7 +1237,7 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 57,
+      "outputSpeed": 63,
       "latency": 2.62
     },
     {
@@ -1255,8 +1255,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.6,
       "blendedPrice": 0.26249999999999996,
-      "outputSpeed": 76,
-      "latency": 4.1
+      "outputSpeed": 66,
+      "latency": 4.73
     },
     {
       "id": "1305c921-7aaa-4d6d-99b5-99b3acf15e19",
@@ -1273,8 +1273,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 79,
-      "latency": 18.51
+      "outputSpeed": 80,
+      "latency": 19.02
     },
     {
       "id": "13358187-4584-479c-ab43-5bcdf8f297a4",
@@ -1309,8 +1309,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 100,
-      "latency": 1.46
+      "outputSpeed": 97,
+      "latency": 1.25
     },
     {
       "id": "1479f50b-d37f-4b55-bb8b-4212a15042eb",
@@ -1381,8 +1381,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 120,
-      "latency": 2.64
+      "outputSpeed": 127,
+      "latency": 2.65
     },
     {
       "id": "16149b9c-a1e9-4669-a5cb-ff3c00d78f89",
@@ -1399,8 +1399,8 @@
       "inputPrice": 0.07,
       "outputPrice": 0.3,
       "blendedPrice": 0.1275,
-      "outputSpeed": 179,
-      "latency": 1.26
+      "outputSpeed": 185,
+      "latency": 1.24
     },
     {
       "id": "169e47f5-3d4d-4ad4-8f8b-ab46f0c73f67",
@@ -1418,7 +1418,7 @@
       "outputPrice": 2.4,
       "blendedPrice": 0.825,
       "outputSpeed": 23,
-      "latency": 12.36
+      "latency": 12.23
     },
     {
       "id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
@@ -1435,8 +1435,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 157,
-      "latency": 7
+      "outputSpeed": 153,
+      "latency": 7.2
     },
     {
       "id": "16c5b637-8bce-4252-81f2-1b87a36a4e4c",
@@ -1512,8 +1512,8 @@
       "inputPrice": 0.11,
       "outputPrice": 0.33,
       "blendedPrice": 0.165,
-      "outputSpeed": 159,
-      "latency": 2.31
+      "outputSpeed": 155,
+      "latency": 2.59
     },
     {
       "id": "17ea162c-86d3-46cb-8809-09fbc658e2aa",
@@ -1585,7 +1585,7 @@
       "outputPrice": 0.5,
       "blendedPrice": 0.2375,
       "outputSpeed": 61,
-      "latency": 1.99
+      "latency": 2.03
     },
     {
       "id": "19813eb2-460a-475c-af65-810bb8660fec",
@@ -1602,8 +1602,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 131,
-      "latency": 16.95
+      "outputSpeed": 136,
+      "latency": 17.32
     },
     {
       "id": "198b717f-42c8-4ab7-a699-ae9373d669d3",
@@ -1620,8 +1620,8 @@
       "inputPrice": 0.42,
       "outputPrice": 1.34,
       "blendedPrice": 0.65,
-      "outputSpeed": 107,
-      "latency": 2.59
+      "outputSpeed": 110,
+      "latency": 2.54
     },
     {
       "id": "1a71372e-1a52-40ea-a1c2-6b67b5790700",
@@ -1638,8 +1638,8 @@
       "inputPrice": 0.06,
       "outputPrice": 0.36,
       "blendedPrice": 0.135,
-      "outputSpeed": 97,
-      "latency": 2.73
+      "outputSpeed": 96,
+      "latency": 2.75
     },
     {
       "id": "1a8ba535-df18-459b-ad40-3199191296d7",
@@ -1674,8 +1674,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.3,
       "blendedPrice": 0.15000000000000002,
-      "outputSpeed": 113,
-      "latency": 3.76
+      "outputSpeed": 114,
+      "latency": 3.79
     },
     {
       "id": "1b05e346-e86a-4a20-8feb-7da8c65a99aa",
@@ -1706,12 +1706,12 @@
       "intelligence": 61,
       "coding": null,
       "agentic": null,
-      "costPerTask": 8.71,
+      "costPerTask": 9.33,
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 55,
-      "latency": 162.53,
+      "outputSpeed": 52,
+      "latency": 180.28,
       "dimensions": {
         "pillars": {
           "coding": 57.26,
@@ -1793,8 +1793,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.4,
       "blendedPrice": 0.17500000000000002,
-      "outputSpeed": 357,
-      "latency": 0.32
+      "outputSpeed": 291,
+      "latency": 0.31
     },
     {
       "id": "1dcea4f7-7e8b-49f8-abe2-5860ff9f349e",
@@ -1829,7 +1829,7 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 251,
+      "outputSpeed": 248,
       "latency": 0.58
     },
     {
@@ -1847,8 +1847,8 @@
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 119,
-      "latency": 11.71
+      "outputSpeed": 118,
+      "latency": 11.31
     },
     {
       "id": "1edc272c-d799-44d6-909a-bf3c1909a3a0",
@@ -1883,8 +1883,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 79,
-      "latency": 35.66
+      "outputSpeed": 80,
+      "latency": 33.82
     },
     {
       "id": "1f05af98-1ec6-4506-a0b8-57a8c9b63878",
@@ -1919,8 +1919,8 @@
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 66,
-      "latency": 68.11
+      "outputSpeed": 67,
+      "latency": 63.36
     },
     {
       "id": "1f6478c9-3e22-4586-adbe-841782859677",
@@ -1992,7 +1992,7 @@
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
       "outputSpeed": 230,
-      "latency": 22.8
+      "latency": 23.12
     },
     {
       "id": "208c16f0-8c5b-4524-ac8a-ac74c02e80a9",
@@ -2009,8 +2009,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 68,
-      "latency": 12.72
+      "outputSpeed": 67,
+      "latency": 12.42
     },
     {
       "id": "20928ba9-3a3f-415f-9519-b84ff64ecf34",
@@ -2027,8 +2027,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 82,
-      "latency": 2.08
+      "outputSpeed": 80,
+      "latency": 1.93
     },
     {
       "id": "20da3b31-fc0a-4359-abec-d59367bf1d9f",
@@ -2045,8 +2045,8 @@
       "inputPrice": 0.17,
       "outputPrice": 0.25,
       "blendedPrice": 0.19,
-      "outputSpeed": 131,
-      "latency": 0.95
+      "outputSpeed": 128,
+      "latency": 0.97
     },
     {
       "id": "217b34ec-5920-4fc1-8886-6a70a324837d",
@@ -2063,8 +2063,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.2,
       "blendedPrice": 0.16249999999999998,
-      "outputSpeed": 101,
-      "latency": 0.4
+      "outputSpeed": 102,
+      "latency": 0.41
     },
     {
       "id": "219ed587-60c5-4a48-9517-8480e08d0ca1",
@@ -2081,8 +2081,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.5,
       "blendedPrice": 0.85,
-      "outputSpeed": 307,
-      "latency": 4.7
+      "outputSpeed": 330,
+      "latency": 4.38
     },
     {
       "id": "222fb320-6e55-4672-846a-b6d5a24a45f4",
@@ -2099,8 +2099,8 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 127,
-      "latency": 1.16
+      "outputSpeed": 122,
+      "latency": 1.14
     },
     {
       "id": "2236df45-0699-40d1-b5cc-69ee345d2257",
@@ -2117,8 +2117,8 @@
       "inputPrice": 0.4,
       "outputPrice": 3.2,
       "blendedPrice": 1.1,
-      "outputSpeed": 104,
-      "latency": 4.57
+      "outputSpeed": 100,
+      "latency": 4.7
     },
     {
       "id": "22d09131-343b-4adf-8760-533e20a2155f",
@@ -2189,8 +2189,8 @@
       "inputPrice": 0.05,
       "outputPrice": 0.2,
       "blendedPrice": 0.08750000000000001,
-      "outputSpeed": 189,
-      "latency": 0.91
+      "outputSpeed": 194,
+      "latency": 0.93
     },
     {
       "id": "23c86e4a-c769-43c0-a056-79e3cd15834f",
@@ -2207,8 +2207,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 102,
-      "latency": 177.18
+      "outputSpeed": 101,
+      "latency": 170.05
     },
     {
       "id": "2443ac9e-a3db-423d-accb-8963f6fb0a53",
@@ -2279,8 +2279,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 230,
-      "latency": 0.71
+      "outputSpeed": 218,
+      "latency": 0.7
     },
     {
       "id": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
@@ -2297,8 +2297,8 @@
       "inputPrice": 0.43,
       "outputPrice": 0.87,
       "blendedPrice": 0.54,
-      "outputSpeed": 79,
-      "latency": 4.87
+      "outputSpeed": 218,
+      "latency": 1.35
     },
     {
       "id": "259b56fc-e0f5-47e6-9021-6ee474af7520",
@@ -2311,12 +2311,12 @@
       "intelligence": 59,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.38,
+      "costPerTask": 3.39,
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
       "outputSpeed": 52,
-      "latency": 44.09
+      "latency": 49.98
     },
     {
       "id": "2660d74f-ce79-48a8-8b53-6e668e2071a2",
@@ -2333,8 +2333,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 68,
-      "latency": 25.37
+      "outputSpeed": 71,
+      "latency": 24.31
     },
     {
       "id": "26614164-6840-4e17-a65a-2deb2fe7e87b",
@@ -2351,8 +2351,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 84,
-      "latency": 15.7
+      "outputSpeed": 78,
+      "latency": 15.88
     },
     {
       "id": "268525e2-f873-4178-bc07-e6a0ee1f002d",
@@ -2369,8 +2369,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 139,
-      "latency": 12.38
+      "outputSpeed": 140,
+      "latency": 12.44
     },
     {
       "id": "2698f6c6-e436-47ce-a583-dbc25596c571",
@@ -2387,7 +2387,7 @@
       "inputPrice": 0.1,
       "outputPrice": 1.1,
       "blendedPrice": 0.35000000000000003,
-      "outputSpeed": 140,
+      "outputSpeed": 135,
       "latency": 0.95
     },
     {
@@ -2424,7 +2424,7 @@
       "outputPrice": 12,
       "blendedPrice": 4.5,
       "outputSpeed": 75,
-      "latency": 3.63
+      "latency": 3.72
     },
     {
       "id": "27202e5f-c82d-4710-92e9-4317877d4883",
@@ -2441,8 +2441,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 122,
-      "latency": 17
+      "outputSpeed": 98,
+      "latency": 17.62
     },
     {
       "id": "272f5f03-aea9-4675-a244-2b753b618cdf",
@@ -2459,8 +2459,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 69,
-      "latency": 48.24
+      "outputSpeed": 68,
+      "latency": 46.07
     },
     {
       "id": "272ff333-442f-4169-a804-ac9177bc99d7",
@@ -2495,8 +2495,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 158,
-      "latency": 1.34
+      "outputSpeed": 143,
+      "latency": 1.38
     },
     {
       "id": "27b24366-fd1a-44b7-8011-e24d7501318d",
@@ -2513,8 +2513,8 @@
       "inputPrice": 0.7,
       "outputPrice": 2.1,
       "blendedPrice": 1.0499999999999998,
-      "outputSpeed": 113,
-      "latency": 1.99
+      "outputSpeed": 109,
+      "latency": 1.82
     },
     {
       "id": "27c326a6-ec9b-415f-a29e-b1f4927484dc",
@@ -2531,8 +2531,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 79,
-      "latency": 37.17
+      "outputSpeed": 78,
+      "latency": 37.57
     },
     {
       "id": "291a510a-dcc0-40df-8a80-b3aa31900a6c",
@@ -2585,8 +2585,8 @@
       "inputPrice": 0.25,
       "outputPrice": 2,
       "blendedPrice": 0.6875,
-      "outputSpeed": 136,
-      "latency": 38.86
+      "outputSpeed": 134,
+      "latency": 38.34
     },
     {
       "id": "29976311-665a-4b2f-ac72-557c33e0758e",
@@ -2603,8 +2603,8 @@
       "inputPrice": 0.06,
       "outputPrice": 0.2,
       "blendedPrice": 0.095,
-      "outputSpeed": 312,
-      "latency": 0.75
+      "outputSpeed": 311,
+      "latency": 0.76
     },
     {
       "id": "2a3c5c25-033f-441e-aa6b-6c0b6154b3f7",
@@ -2621,8 +2621,8 @@
       "inputPrice": 1.4,
       "outputPrice": 4.4,
       "blendedPrice": 2.15,
-      "outputSpeed": 95,
-      "latency": 2.28
+      "outputSpeed": 94,
+      "latency": 2.29
     },
     {
       "id": "2aacdc07-5f4e-4ab9-8ea5-5f7ab93f9eeb",
@@ -2694,7 +2694,7 @@
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
       "outputSpeed": 315,
-      "latency": 0.46
+      "latency": 0.48
     },
     {
       "id": "2b290c78-dce3-433a-b75b-567399a84909",
@@ -2711,8 +2711,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 36,
-      "latency": 3.77
+      "outputSpeed": 37,
+      "latency": 3.71
     },
     {
       "id": "2ba1a8f6-e052-4a33-b178-4db1e86157e4",
@@ -2729,8 +2729,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 126,
-      "latency": 19.38
+      "outputSpeed": 122,
+      "latency": 19.27
     },
     {
       "id": "2bb84433-f38e-4edc-9b65-4d7b1f473db9",
@@ -2765,7 +2765,7 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 52,
+      "outputSpeed": 53,
       "latency": 3.07
     },
     {
@@ -2783,8 +2783,8 @@
       "inputPrice": 0.07,
       "outputPrice": 0.4,
       "blendedPrice": 0.15250000000000002,
-      "outputSpeed": 172,
-      "latency": 2.1
+      "outputSpeed": 169,
+      "latency": 2.12
     },
     {
       "id": "2cd04201-2b6e-47ef-853e-7601f705f2a8",
@@ -2802,7 +2802,7 @@
       "outputPrice": 0.32,
       "blendedPrice": 0.14,
       "outputSpeed": 19,
-      "latency": 1.05
+      "latency": 0.97
     },
     {
       "id": "2cff73da-4855-403c-afc9-5540feadcc15",
@@ -2855,8 +2855,8 @@
       "inputPrice": 0.14,
       "outputPrice": 0.2,
       "blendedPrice": 0.15500000000000003,
-      "outputSpeed": 85,
-      "latency": 2.99
+      "outputSpeed": 84,
+      "latency": 2.78
     },
     {
       "id": "2d6fe409-b577-4a78-9a14-1945c8bb47ce",
@@ -2873,8 +2873,8 @@
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "blendedPrice": 3,
-      "outputSpeed": 219,
-      "latency": 15.33
+      "outputSpeed": 210,
+      "latency": 14.92
     },
     {
       "id": "2dad8957-4c16-4e74-bf2d-8b21514e0ae9",
@@ -2927,8 +2927,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 58,
-      "latency": 1.21
+      "outputSpeed": 60,
+      "latency": 1.03
     },
     {
       "id": "2e46d2fd-eb2b-42b9-9fe4-be50630fe870",
@@ -2963,8 +2963,8 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 73,
-      "latency": 1.92
+      "outputSpeed": 71,
+      "latency": 1.95
     },
     {
       "id": "2e8694f9-7782-47a6-a6ba-fdce89d939c8",
@@ -2981,7 +2981,7 @@
       "inputPrice": 0.06,
       "outputPrice": 0.23,
       "blendedPrice": 0.10250000000000001,
-      "outputSpeed": 154,
+      "outputSpeed": 155,
       "latency": 1.5
     },
     {
@@ -2999,8 +2999,8 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 165,
-      "latency": 0.96
+      "outputSpeed": 170,
+      "latency": 0.95
     },
     {
       "id": "2f339a97-9a0d-499a-9cb5-e0db665bfa25",
@@ -3017,8 +3017,8 @@
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 65,
-      "latency": 135.6
+      "outputSpeed": 66,
+      "latency": 133.43
     },
     {
       "id": "2f3c4dc9-a450-4303-8697-0237257cf08f",
@@ -3035,8 +3035,8 @@
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 117,
-      "latency": 373.77
+      "outputSpeed": 119,
+      "latency": 360.78
     },
     {
       "id": "2f60d80d-c3d3-4a43-bded-0557898c4618",
@@ -3071,8 +3071,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 76,
-      "latency": 0.96
+      "outputSpeed": 75,
+      "latency": 0.93
     },
     {
       "id": "2ffa7571-fa78-453a-b589-9aa3fac702d2",
@@ -3144,7 +3144,7 @@
       "outputPrice": 3.6,
       "blendedPrice": 1.35,
       "outputSpeed": 39,
-      "latency": 5.15
+      "latency": 5.09
     },
     {
       "id": "313e14b6-909f-43d2-b795-49c825dc1e21",
@@ -3197,8 +3197,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 251,
-      "latency": 1.15
+      "outputSpeed": 236,
+      "latency": 0.95
     },
     {
       "id": "3373245b-e6dc-4b66-a7b0-3f06f9b7bd46",
@@ -3215,8 +3215,8 @@
       "inputPrice": 0.22,
       "outputPrice": 0.88,
       "blendedPrice": 0.385,
-      "outputSpeed": 52,
-      "latency": 2.57
+      "outputSpeed": 55,
+      "latency": 2.84
     },
     {
       "id": "338216fb-62c2-48f1-898a-9166d12fb35e",
@@ -3270,7 +3270,7 @@
       "outputPrice": 10,
       "blendedPrice": 4,
       "outputSpeed": 168,
-      "latency": 134.04,
+      "latency": 132.2,
       "dimensions": {
         "pillars": {
           "coding": 55.74,
@@ -3334,7 +3334,7 @@
       "inputPrice": 0.035,
       "outputPrice": 0.14,
       "blendedPrice": 0.061250000000000006,
-      "outputSpeed": 230,
+      "outputSpeed": 229,
       "latency": 1.24
     },
     {
@@ -3370,8 +3370,8 @@
       "inputPrice": 0.7,
       "outputPrice": 2.1,
       "blendedPrice": 1.0499999999999998,
-      "outputSpeed": 111,
-      "latency": 1.68
+      "outputSpeed": 110,
+      "latency": 1.66
     },
     {
       "id": "352f834f-a03c-4117-8a29-c3ccd8a568ce",
@@ -3425,7 +3425,7 @@
       "outputPrice": 3,
       "blendedPrice": 1.125,
       "outputSpeed": 61,
-      "latency": 4.69
+      "latency": 4.66
     },
     {
       "id": "35d602fc-b8b8-4698-9f4d-f2ce11ca50e4",
@@ -3460,8 +3460,8 @@
       "inputPrice": 1.25,
       "outputPrice": 4.25,
       "blendedPrice": 2,
-      "outputSpeed": 189,
-      "latency": 1.01
+      "outputSpeed": 190,
+      "latency": 0.93
     },
     {
       "id": "36667da0-9222-4967-adbb-f7efa15ad213",
@@ -3478,8 +3478,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 122,
-      "latency": 5.8
+      "outputSpeed": 123,
+      "latency": 5.3
     },
     {
       "id": "369329e4-629f-425d-975a-e8980aec2965",
@@ -3514,8 +3514,8 @@
       "inputPrice": 0.05,
       "outputPrice": 0.22,
       "blendedPrice": 0.0925,
-      "outputSpeed": 227,
-      "latency": 1.06
+      "outputSpeed": 280,
+      "latency": 1.05
     },
     {
       "id": "385376b1-9815-47dd-83cc-85aac34f247d",
@@ -3550,8 +3550,8 @@
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 246,
-      "latency": 5.41,
+      "outputSpeed": 233,
+      "latency": 6.28,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "38a98e3d-779b-49ec-b005-230a3a72088a",
@@ -3573,8 +3573,8 @@
       "inputPrice": 0.75,
       "outputPrice": 4.5,
       "blendedPrice": 1.6875,
-      "outputSpeed": 189,
-      "latency": 7.36
+      "outputSpeed": 185,
+      "latency": 7.54
     },
     {
       "id": "39b64e04-7a69-4aa2-9e2e-fe38c24681ec",
@@ -3609,8 +3609,8 @@
       "inputPrice": 0.6,
       "outputPrice": 3.6,
       "blendedPrice": 1.35,
-      "outputSpeed": 56,
-      "latency": 7.36
+      "outputSpeed": 54,
+      "latency": 7.18
     },
     {
       "id": "3b5ba264-ad25-429b-a460-4d8698205f0d",
@@ -3645,8 +3645,8 @@
       "inputPrice": 2,
       "outputPrice": 8,
       "blendedPrice": 3.5,
-      "outputSpeed": 121,
-      "latency": 1.84
+      "outputSpeed": 116,
+      "latency": 1.81
     },
     {
       "id": "3b7de71c-e034-4591-8ca6-6b6be2fa471f",
@@ -3663,8 +3663,8 @@
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 86,
-      "latency": 5.49
+      "outputSpeed": 85,
+      "latency": 5.06
     },
     {
       "id": "3b84fee3-b70a-41bc-819e-5fbdef9a0042",
@@ -3681,8 +3681,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 50,
-      "latency": 50.62
+      "outputSpeed": 49,
+      "latency": 48.9
     },
     {
       "id": "3bc32f13-5afa-4e28-bce1-10e57376686b",
@@ -3699,8 +3699,8 @@
       "inputPrice": 2.5,
       "outputPrice": 10,
       "blendedPrice": 4.375,
-      "outputSpeed": 55,
-      "latency": 6.18
+      "outputSpeed": 50,
+      "latency": 7.21
     },
     {
       "id": "3c5289e5-1c62-434c-bc44-c51c39f640a1",
@@ -3825,8 +3825,8 @@
       "inputPrice": 0.14,
       "outputPrice": 0.55,
       "blendedPrice": 0.24250000000000002,
-      "outputSpeed": 113,
-      "latency": 0.4
+      "outputSpeed": 106,
+      "latency": 0.37
     },
     {
       "id": "3e87c73e-a257-495e-9730-367a66229811",
@@ -3844,7 +3844,7 @@
       "outputPrice": 50,
       "blendedPrice": 20,
       "outputSpeed": 85,
-      "latency": 218.08
+      "latency": 208.44
     },
     {
       "id": "3edcb2ed-6981-4f88-a556-563f7f8f00aa",
@@ -3861,8 +3861,8 @@
       "inputPrice": 0.45,
       "outputPrice": 0.7,
       "blendedPrice": 0.5125,
-      "outputSpeed": 56,
-      "latency": 0.84
+      "outputSpeed": 55,
+      "latency": 0.81
     },
     {
       "id": "3ef6db79-1dfa-4780-8c4b-affe2740d9ac",
@@ -3897,8 +3897,8 @@
       "inputPrice": 0.8,
       "outputPrice": 3.1,
       "blendedPrice": 1.375,
-      "outputSpeed": 74,
-      "latency": 1.26
+      "outputSpeed": 76,
+      "latency": 1.31
     },
     {
       "id": "3fcc54ac-145a-4c15-8d8b-59728c07c526",
@@ -3911,12 +3911,12 @@
       "intelligence": 61,
       "coding": null,
       "agentic": null,
-      "costPerTask": 30.53,
+      "costPerTask": 32.18,
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 54,
-      "latency": 226.03
+      "outputSpeed": 53,
+      "latency": 244.68
     },
     {
       "id": "3fd96175-4ef1-434c-8795-f873aec2abc1",
@@ -3933,8 +3933,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.6,
       "blendedPrice": 0.26249999999999996,
-      "outputSpeed": 87,
-      "latency": 4.06
+      "outputSpeed": 74,
+      "latency": 4.92
     },
     {
       "id": "405e2235-0925-4634-a3c7-fbd5f6394bc0",
@@ -3969,8 +3969,8 @@
       "inputPrice": 1,
       "outputPrice": 3.2,
       "blendedPrice": 1.55,
-      "outputSpeed": 102,
-      "latency": 1.44
+      "outputSpeed": 105,
+      "latency": 1.4
     },
     {
       "id": "4077490a-bbfb-404e-979a-a97a20e3b5de",
@@ -3988,7 +3988,7 @@
       "outputPrice": 25,
       "blendedPrice": 10,
       "outputSpeed": 67,
-      "latency": 1.04
+      "latency": 1.05
     },
     {
       "id": "4151e667-9456-4c94-907f-2526f9dc88af",
@@ -4005,8 +4005,8 @@
       "inputPrice": 0.06,
       "outputPrice": 0.36,
       "blendedPrice": 0.135,
-      "outputSpeed": 91,
-      "latency": 2.7
+      "outputSpeed": 93,
+      "latency": 2.74
     },
     {
       "id": "41b5bf5e-daf6-42d9-b8d1-60e340a3028d",
@@ -4023,8 +4023,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 241,
-      "latency": 53.92
+      "outputSpeed": 240,
+      "latency": 57.86
     },
     {
       "id": "41f73c27-880c-4f30-8b07-9999ce89a4ae",
@@ -4077,8 +4077,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.2,
       "blendedPrice": 0.45,
-      "outputSpeed": 120,
-      "latency": 67.04
+      "outputSpeed": 116,
+      "latency": 67.41
     },
     {
       "id": "42908ae3-d3bd-4934-be19-fbff93d3fde8",
@@ -4095,8 +4095,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 225,
-      "latency": 7.35
+      "outputSpeed": 224,
+      "latency": 7.04
     },
     {
       "id": "43098bd0-77ca-408b-b698-9d60b1d1c3b8",
@@ -4221,8 +4221,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 56,
-      "latency": 1.8
+      "outputSpeed": 57,
+      "latency": 1.93
     },
     {
       "id": "43da3718-3d6e-40dd-901a-05664179ff7f",
@@ -4239,7 +4239,7 @@
       "inputPrice": 0.075,
       "outputPrice": 0.2,
       "blendedPrice": 0.10625,
-      "outputSpeed": 35,
+      "outputSpeed": 41,
       "latency": 1.91
     },
     {
@@ -4257,8 +4257,8 @@
       "inputPrice": 0.29,
       "outputPrice": 0.57,
       "blendedPrice": 0.36,
-      "outputSpeed": 40,
-      "latency": 1.28
+      "outputSpeed": 36,
+      "latency": 1.43
     },
     {
       "id": "4416ca93-fde6-4b7b-abbc-3a6be109cc3d",
@@ -4275,8 +4275,8 @@
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 109,
-      "latency": 5.05
+      "outputSpeed": 110,
+      "latency": 4.99
     },
     {
       "id": "441734a9-8901-4850-9bae-b474c370291f",
@@ -4293,8 +4293,8 @@
       "inputPrice": 0.57,
       "outputPrice": 2.3,
       "blendedPrice": 1.0025,
-      "outputSpeed": 62,
-      "latency": 7.35
+      "outputSpeed": 56,
+      "latency": 7.3
     },
     {
       "id": "444cdb1e-bab8-42cd-938c-b2d7a93e2da1",
@@ -4347,8 +4347,8 @@
       "inputPrice": 0.21,
       "outputPrice": 0.6,
       "blendedPrice": 0.3075,
-      "outputSpeed": 165,
-      "latency": 1.21,
+      "outputSpeed": 170,
+      "latency": 1.37,
       "dimensions": {
         "pillars": {
           "coding": 34.66,
@@ -4394,8 +4394,8 @@
       "inputPrice": 0.12,
       "outputPrice": 0.24,
       "blendedPrice": 0.15,
-      "outputSpeed": 34,
-      "latency": 2.48
+      "outputSpeed": 33,
+      "latency": 2
     },
     {
       "id": "45790612-02e3-4c42-b5bd-cd7ed2ea1f2f",
@@ -4412,8 +4412,8 @@
       "inputPrice": 0.042,
       "outputPrice": 0.17,
       "blendedPrice": 0.07400000000000001,
-      "outputSpeed": 235,
-      "latency": 2.26
+      "outputSpeed": 219,
+      "latency": 2.28
     },
     {
       "id": "45c87531-2d57-48e0-8012-202cd636189e",
@@ -4466,8 +4466,8 @@
       "inputPrice": 0.25,
       "outputPrice": 2,
       "blendedPrice": 0.6875,
-      "outputSpeed": 116,
-      "latency": 3.74
+      "outputSpeed": 117,
+      "latency": 3.7
     },
     {
       "id": "46f11cdf-1725-4abb-b39b-bd6bd948149c",
@@ -4556,8 +4556,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 160,
-      "latency": 39.25
+      "outputSpeed": 159,
+      "latency": 38.45
     },
     {
       "id": "48e50f00-1fd1-4acc-b337-61078aa341e6",
@@ -4574,8 +4574,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 106,
-      "latency": 33.59
+      "outputSpeed": 105,
+      "latency": 31.82
     },
     {
       "id": "48e6f735-f2bc-418f-b99f-3dc5a0ddda77",
@@ -4592,8 +4592,8 @@
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 80,
-      "latency": 21.91
+      "outputSpeed": 77,
+      "latency": 22.41
     },
     {
       "id": "4928e950-7f37-4475-b0dc-c5bad781a321",
@@ -4610,8 +4610,8 @@
       "inputPrice": 0.5,
       "outputPrice": 1.5,
       "blendedPrice": 0.75,
-      "outputSpeed": 61,
-      "latency": 2.87
+      "outputSpeed": 46,
+      "latency": 2.78
     },
     {
       "id": "493f6a1e-7717-4e98-9d6f-548b92c4702d",
@@ -4628,8 +4628,8 @@
       "inputPrice": 2.5,
       "outputPrice": 15,
       "blendedPrice": 5.625,
-      "outputSpeed": 81,
-      "latency": 1.25
+      "outputSpeed": 83,
+      "latency": 1.29
     },
     {
       "id": "497fca04-bd63-40c4-a28f-346bbe8d57fe",
@@ -4646,8 +4646,8 @@
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "blendedPrice": 3,
-      "outputSpeed": 201,
-      "latency": 3.55
+      "outputSpeed": 193,
+      "latency": 3.41
     },
     {
       "id": "498862c3-f9ac-49d2-852f-16a02bb0c38f",
@@ -4664,8 +4664,8 @@
       "inputPrice": 1.75,
       "outputPrice": 14,
       "blendedPrice": 4.8125,
-      "outputSpeed": 72,
-      "latency": 116.37
+      "outputSpeed": 71,
+      "latency": 121.16
     },
     {
       "id": "49e70a38-4ac1-4659-b490-09b2c7ff21d6",
@@ -4826,8 +4826,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 82,
-      "latency": 41.53
+      "outputSpeed": 86,
+      "latency": 39.82
     },
     {
       "id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
@@ -4844,8 +4844,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 159,
-      "latency": 18.77
+      "outputSpeed": 156,
+      "latency": 18.69
     },
     {
       "id": "5016ea75-7b0e-4737-a7e6-1062c6d90fd4",
@@ -4862,8 +4862,8 @@
       "inputPrice": 1.5,
       "outputPrice": 9,
       "blendedPrice": 3.375,
-      "outputSpeed": 169,
-      "latency": 9.39
+      "outputSpeed": 134,
+      "latency": 9.59
     },
     {
       "id": "504412c2-2ada-499b-aebf-7e0a35c9d286",
@@ -4916,8 +4916,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.3,
       "blendedPrice": 0.15000000000000002,
-      "outputSpeed": 288,
-      "latency": 1.04
+      "outputSpeed": 285,
+      "latency": 1.05
     },
     {
       "id": "509e94e3-f1cb-43fb-98ff-e0e9872cfd1f",
@@ -4935,7 +4935,7 @@
       "outputPrice": 2.4,
       "blendedPrice": 0.825,
       "outputSpeed": 19,
-      "latency": 12.25
+      "latency": 12.31
     },
     {
       "id": "50f92d5f-f413-4c97-8dab-331101622a28",
@@ -4970,8 +4970,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 44,
-      "latency": 5.77
+      "outputSpeed": 42,
+      "latency": 6.71
     },
     {
       "id": "515852e7-ba9c-4571-8cf9-82ad6b45f22f",
@@ -5060,8 +5060,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 129,
-      "latency": 7.78
+      "outputSpeed": 130,
+      "latency": 7.04
     },
     {
       "id": "5303601c-8133-4f52-bc4e-5241ee6b3c10",
@@ -5096,8 +5096,8 @@
       "inputPrice": 2.5,
       "outputPrice": 15,
       "blendedPrice": 5.625,
-      "outputSpeed": 81,
-      "latency": 2.6
+      "outputSpeed": 82,
+      "latency": 2.91
     },
     {
       "id": "539ed227-38f4-4bea-a015-117057c14b18",
@@ -5150,8 +5150,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 54,
-      "latency": 43.27
+      "outputSpeed": 55,
+      "latency": 33.45
     },
     {
       "id": "540ebc58-a2d8-4dc9-ba6b-973efa52fab1",
@@ -5204,8 +5204,8 @@
       "inputPrice": 0.8,
       "outputPrice": 3.2,
       "blendedPrice": 1.4000000000000001,
-      "outputSpeed": 108,
-      "latency": 2.62
+      "outputSpeed": 103,
+      "latency": 2.63
     },
     {
       "id": "54a371c8-20a4-4ea9-a615-61d0cc549c63",
@@ -5223,7 +5223,7 @@
       "outputPrice": 20,
       "blendedPrice": 8,
       "outputSpeed": 117,
-      "latency": 26.51
+      "latency": 25.97
     },
     {
       "id": "54c7f3fc-7078-442a-b472-e8691257a88c",
@@ -5276,8 +5276,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 226,
-      "latency": 1.27
+      "outputSpeed": 219,
+      "latency": 1.06
     },
     {
       "id": "573bbd93-114c-4b71-9ede-a73a7d4bdf84",
@@ -5348,8 +5348,8 @@
       "inputPrice": 0.32,
       "outputPrice": 1.35,
       "blendedPrice": 0.5775,
-      "outputSpeed": 109,
-      "latency": 1.38
+      "outputSpeed": 105,
+      "latency": 1.42
     },
     {
       "id": "58b812bf-8498-46db-b834-f43ccc614b61",
@@ -5366,8 +5366,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.2,
       "blendedPrice": 0.45,
-      "outputSpeed": 108,
-      "latency": 3.22
+      "outputSpeed": 105,
+      "latency": 3.04
     },
     {
       "id": "592572d5-f789-4106-abbc-fadf2206d10b",
@@ -5384,8 +5384,8 @@
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 57,
-      "latency": 37.8
+      "outputSpeed": 58,
+      "latency": 35.08
     },
     {
       "id": "593f2d23-247b-41c9-a679-cebd225f0a9a",
@@ -5402,8 +5402,8 @@
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 108,
-      "latency": 266.76,
+      "outputSpeed": 107,
+      "latency": 264.21,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "593f2d23-247b-41c9-a679-cebd225f0a9a",
@@ -5436,8 +5436,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 69,
-      "latency": 61.65,
+      "outputSpeed": 67,
+      "latency": 63.53,
       "dimensions": {
         "pillars": {
           "coding": 27.06,
@@ -5483,8 +5483,8 @@
       "inputPrice": 0.25,
       "outputPrice": 1.5,
       "blendedPrice": 0.5625,
-      "outputSpeed": 311,
-      "latency": 3.67
+      "outputSpeed": 307,
+      "latency": 3.12
     },
     {
       "id": "598de97d-029e-47b6-96ec-dbc1e0f9045a",
@@ -5555,8 +5555,8 @@
       "inputPrice": 1.75,
       "outputPrice": 14,
       "blendedPrice": 4.8125,
-      "outputSpeed": 108,
-      "latency": 34.07
+      "outputSpeed": 106,
+      "latency": 36.4
     },
     {
       "id": "59e22326-1bca-4432-a5fa-147fbe8854e7",
@@ -5627,8 +5627,8 @@
       "inputPrice": 1.19,
       "outputPrice": 3.74,
       "blendedPrice": 1.8275000000000001,
-      "outputSpeed": 102,
-      "latency": 1.9
+      "outputSpeed": 109,
+      "latency": 1.94
     },
     {
       "id": "5ad2f60f-ee05-49fd-85a0-cef69aa7cb7b",
@@ -5681,8 +5681,8 @@
       "inputPrice": 0.55,
       "outputPrice": 2.3,
       "blendedPrice": 0.9875,
-      "outputSpeed": 173,
-      "latency": 1.18
+      "outputSpeed": 166,
+      "latency": 1.23
     },
     {
       "id": "5bb1f426-2d64-4d03-99fb-8041ee85c33b",
@@ -5718,7 +5718,7 @@
       "outputPrice": 2.95,
       "blendedPrice": 1.3,
       "outputSpeed": 68,
-      "latency": 2.67
+      "latency": 2.65
     },
     {
       "id": "5c3dd927-48a3-4f3c-8045-9b135f62dfbb",
@@ -5735,8 +5735,8 @@
       "inputPrice": 0.06,
       "outputPrice": 0.24,
       "blendedPrice": 0.105,
-      "outputSpeed": 146,
-      "latency": 1.79
+      "outputSpeed": 145,
+      "latency": 1.56
     },
     {
       "id": "5c6533f3-75a2-4109-b9a9-3623afc6b86a",
@@ -5753,8 +5753,8 @@
       "inputPrice": 0.21,
       "outputPrice": 0.57,
       "blendedPrice": 0.3,
-      "outputSpeed": 39,
-      "latency": 5.31
+      "outputSpeed": 38,
+      "latency": 5.36
     },
     {
       "id": "5ca91b0e-0e47-4793-ace9-2ca763106e62",
@@ -5807,8 +5807,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 131,
-      "latency": 12.14
+      "outputSpeed": 126,
+      "latency": 14.05
     },
     {
       "id": "5d303dc9-c027-401f-9803-4e9aa3331007",
@@ -5825,8 +5825,8 @@
       "inputPrice": 0.17,
       "outputPrice": 0.98,
       "blendedPrice": 0.3725,
-      "outputSpeed": 50,
-      "latency": 1
+      "outputSpeed": 52,
+      "latency": 1.02
     },
     {
       "id": "5d4acc80-7a88-4e84-bfe7-99071b84e6a4",
@@ -5970,7 +5970,7 @@
       "outputPrice": 6,
       "blendedPrice": 3,
       "outputSpeed": 61,
-      "latency": 3.17
+      "latency": 3.16
     },
     {
       "id": "5e8b0d98-a3b4-42b5-93d8-ecb748788754",
@@ -5987,8 +5987,8 @@
       "inputPrice": 1.25,
       "outputPrice": 2.5,
       "blendedPrice": 1.5625,
-      "outputSpeed": 82,
-      "latency": 9.84
+      "outputSpeed": 81,
+      "latency": 9.74
     },
     {
       "id": "5e965af0-ca5c-4f47-9ba9-06000508b84a",
@@ -6023,8 +6023,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 72,
-      "latency": 15.73
+      "outputSpeed": 70,
+      "latency": 17.68
     },
     {
       "id": "5ec4a0db-da66-4e46-9682-fceeed755ef8",
@@ -6185,8 +6185,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.5,
       "blendedPrice": 0.85,
-      "outputSpeed": 174,
-      "latency": 15.61
+      "outputSpeed": 172,
+      "latency": 15.16
     },
     {
       "id": "62de31e8-a1a3-429c-b634-a2afccfd9363",
@@ -6221,8 +6221,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.4,
       "blendedPrice": 0.17500000000000002,
-      "outputSpeed": 328,
-      "latency": 2.01
+      "outputSpeed": 268,
+      "latency": 2.1
     },
     {
       "id": "63872e9c-3377-4a6b-b477-7bba244c38e9",
@@ -6239,7 +6239,7 @@
       "inputPrice": 0.19,
       "outputPrice": 1.4,
       "blendedPrice": 0.4925,
-      "outputSpeed": 216,
+      "outputSpeed": 203,
       "latency": 1.34
     },
     {
@@ -6257,8 +6257,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 115,
-      "latency": 1.06
+      "outputSpeed": 117,
+      "latency": 1.08
     },
     {
       "id": "641a073a-41c9-4773-9b02-d965c16607c5",
@@ -6293,8 +6293,8 @@
       "inputPrice": 1.25,
       "outputPrice": 2.5,
       "blendedPrice": 1.5625,
-      "outputSpeed": 121,
-      "latency": 0.84
+      "outputSpeed": 125,
+      "latency": 1.03
     },
     {
       "id": "651ef7ae-9a8f-477e-9c8e-460aa156ba02",
@@ -6347,8 +6347,8 @@
       "inputPrice": 0.6,
       "outputPrice": 2.5,
       "blendedPrice": 1.075,
-      "outputSpeed": 61,
-      "latency": 6.97
+      "outputSpeed": 58,
+      "latency": 6.92
     },
     {
       "id": "6657d7de-a2a9-40bc-a32f-86e80ad63698",
@@ -6365,8 +6365,8 @@
       "inputPrice": 0.5,
       "outputPrice": 3,
       "blendedPrice": 1.125,
-      "outputSpeed": 63,
-      "latency": 5.01
+      "outputSpeed": 60,
+      "latency": 4.82
     },
     {
       "id": "665c67ca-09eb-48f0-a7a3-0096e1d5de51",
@@ -6383,8 +6383,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 35,
-      "latency": 3.77,
+      "outputSpeed": 36,
+      "latency": 3.85,
       "dimensions": {
         "pillars": {
           "coding": 47.32,
@@ -6430,8 +6430,8 @@
       "inputPrice": 0.38,
       "outputPrice": 2.25,
       "blendedPrice": 0.8475,
-      "outputSpeed": 82,
-      "latency": 4
+      "outputSpeed": 89,
+      "latency": 3.97
     },
     {
       "id": "66f4ce73-9a9b-4b49-9c6e-bedb9bfdc720",
@@ -6448,7 +6448,7 @@
       "inputPrice": 0.1,
       "outputPrice": 0.1,
       "blendedPrice": 0.1,
-      "outputSpeed": 190,
+      "outputSpeed": 184,
       "latency": 1.41
     },
     {
@@ -6502,8 +6502,8 @@
       "inputPrice": 0.33,
       "outputPrice": 1.1,
       "blendedPrice": 0.5225,
-      "outputSpeed": 375,
-      "latency": 0.75,
+      "outputSpeed": 379,
+      "latency": 0.71,
       "dimensions": {
         "pillars": {
           "coding": 4.06,
@@ -6531,8 +6531,8 @@
       "inputPrice": 2.5,
       "outputPrice": 7.5,
       "blendedPrice": 3.75,
-      "outputSpeed": 153,
-      "latency": 2.71
+      "outputSpeed": 150,
+      "latency": 2.65
     },
     {
       "id": "6a5d56e1-bb68-4205-8d9b-26b97888bc84",
@@ -6549,8 +6549,8 @@
       "inputPrice": 0.55,
       "outputPrice": 2.2,
       "blendedPrice": 0.9625000000000001,
-      "outputSpeed": 57,
-      "latency": 2.13
+      "outputSpeed": 59,
+      "latency": 2.07
     },
     {
       "id": "6a7c0e25-1dcb-4b15-8495-a8536a9da051",
@@ -6585,8 +6585,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.5,
       "blendedPrice": 0.85,
-      "outputSpeed": 280,
-      "latency": 0.67
+      "outputSpeed": 260,
+      "latency": 0.63
     },
     {
       "id": "6b08a75a-19ee-40b4-be33-133b8ef42f92",
@@ -6621,8 +6621,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 81,
-      "latency": 7.22
+      "outputSpeed": 82,
+      "latency": 6.95
     },
     {
       "id": "6ba9e8eb-8124-436d-842f-dbe36df80c27",
@@ -6657,8 +6657,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.15,
       "blendedPrice": 0.4375,
-      "outputSpeed": 170,
-      "latency": 2.27
+      "outputSpeed": 160,
+      "latency": 2.12
     },
     {
       "id": "6ce80dcf-e45f-448b-b3e7-00a3109617eb",
@@ -6675,8 +6675,8 @@
       "inputPrice": 0.8,
       "outputPrice": 3.1,
       "blendedPrice": 1.375,
-      "outputSpeed": 78,
-      "latency": 1.15
+      "outputSpeed": 80,
+      "latency": 1.14
     },
     {
       "id": "6d6fa1c9-b833-40b2-8a58-fa810e24a84e",
@@ -6711,8 +6711,8 @@
       "inputPrice": 0.28,
       "outputPrice": 0.42,
       "blendedPrice": 0.315,
-      "outputSpeed": 36,
-      "latency": 3.37
+      "outputSpeed": 35,
+      "latency": 3.49
     },
     {
       "id": "6da314d3-a984-4734-8f31-47dd32fb4699",
@@ -6747,8 +6747,8 @@
       "inputPrice": 1.75,
       "outputPrice": 14,
       "blendedPrice": 4.8125,
-      "outputSpeed": 72,
-      "latency": 1.35
+      "outputSpeed": 71,
+      "latency": 1.39
     },
     {
       "id": "6e1b44ff-c227-496b-aef4-19b70cd18c76",
@@ -6765,8 +6765,8 @@
       "inputPrice": 0.08,
       "outputPrice": 0.3,
       "blendedPrice": 0.135,
-      "outputSpeed": 171,
-      "latency": 0.85
+      "outputSpeed": 168,
+      "latency": 0.87
     },
     {
       "id": "6e2a2572-ed8d-4616-8d7d-68d125fc8ee7",
@@ -6783,8 +6783,8 @@
       "inputPrice": 1.74,
       "outputPrice": 3.48,
       "blendedPrice": 2.175,
-      "outputSpeed": 174,
-      "latency": 1.51
+      "outputSpeed": 179,
+      "latency": 1.53
     },
     {
       "id": "6e6e02fd-9cbd-417f-9bfc-673df89c313d",
@@ -6819,8 +6819,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 131,
-      "latency": 4.39
+      "outputSpeed": 132,
+      "latency": 4.07
     },
     {
       "id": "6f1a7562-6e96-46ac-af4f-6ba5a7a3da96",
@@ -6837,8 +6837,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 84,
-      "latency": 1.41
+      "outputSpeed": 83,
+      "latency": 1.27
     },
     {
       "id": "6f3534b1-1168-472e-b3e3-23ab521504f5",
@@ -6855,8 +6855,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.8,
       "blendedPrice": 0.275,
-      "outputSpeed": 27,
-      "latency": 3
+      "outputSpeed": 26,
+      "latency": 2.98
     },
     {
       "id": "6fb13851-40ce-4bda-ad3f-6b38e0c5daa7",
@@ -6873,8 +6873,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 140,
-      "latency": 61.28,
+      "outputSpeed": 141,
+      "latency": 63.07,
       "dimensions": {
         "pillars": {
           "coding": 18.9,
@@ -6903,7 +6903,7 @@
       "outputPrice": 2.1,
       "blendedPrice": 0.9225000000000001,
       "outputSpeed": 90,
-      "latency": 2.66
+      "latency": 2.7
     },
     {
       "id": "6fd796d3-f346-4f66-97df-5da81714fc73",
@@ -6920,8 +6920,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.5,
       "blendedPrice": 0.85,
-      "outputSpeed": 167,
-      "latency": 8.31
+      "outputSpeed": 168,
+      "latency": 8.23
     },
     {
       "id": "70152cb0-fb36-4732-a925-89ef40994be1",
@@ -6938,8 +6938,8 @@
       "inputPrice": 0.5,
       "outputPrice": 1.5,
       "blendedPrice": 0.75,
-      "outputSpeed": 79,
-      "latency": 2.13
+      "outputSpeed": 74,
+      "latency": 2.39
     },
     {
       "id": "70882ec6-914c-41f0-9754-5e8f75005f77",
@@ -6956,8 +6956,8 @@
       "inputPrice": 0.12,
       "outputPrice": 0.37,
       "blendedPrice": 0.1825,
-      "outputSpeed": 121,
-      "latency": 1.25
+      "outputSpeed": 117,
+      "latency": 1.24
     },
     {
       "id": "712be54a-77ae-41b2-9a58-21181479d6ee",
@@ -6975,7 +6975,7 @@
       "outputPrice": 25,
       "blendedPrice": 10,
       "outputSpeed": 80,
-      "latency": 10.55
+      "latency": 10.29
     },
     {
       "id": "713fae11-c75c-4f10-ae2c-8e4074cd58af",
@@ -6992,7 +6992,7 @@
       "inputPrice": 0.2,
       "outputPrice": 0.2,
       "blendedPrice": 0.2,
-      "outputSpeed": 67,
+      "outputSpeed": 69,
       "latency": 2.36
     },
     {
@@ -7064,8 +7064,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 148,
-      "latency": 1.27
+      "outputSpeed": 151,
+      "latency": 1.28
     },
     {
       "id": "72c358fd-7d45-4d68-89aa-699743710924",
@@ -7082,8 +7082,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.4,
       "blendedPrice": 0.17500000000000002,
-      "outputSpeed": 179,
-      "latency": 1
+      "outputSpeed": 173,
+      "latency": 1.11
     },
     {
       "id": "7393c56a-ec31-48e9-b804-c04f2d2cb641",
@@ -7118,8 +7118,8 @@
       "inputPrice": 0.14,
       "outputPrice": 0.15,
       "blendedPrice": 0.14250000000000002,
-      "outputSpeed": 114,
-      "latency": 1.44
+      "outputSpeed": 113,
+      "latency": 1.49
     },
     {
       "id": "739e531a-eb0a-478f-bb67-5845b79ce65d",
@@ -7154,8 +7154,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 280,
-      "latency": 0.7
+      "outputSpeed": 258,
+      "latency": 0.69
     },
     {
       "id": "73d020ae-d00f-4285-b185-d163d464b33c",
@@ -7172,8 +7172,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 140,
-      "latency": 65.42
+      "outputSpeed": 142,
+      "latency": 69.24
     },
     {
       "id": "744fa3c1-42a7-4995-b138-fb6be11f463c",
@@ -7191,7 +7191,7 @@
       "outputPrice": 3.75,
       "blendedPrice": 1.5,
       "outputSpeed": 112,
-      "latency": 10.03
+      "latency": 9.49
     },
     {
       "id": "755d7281-2ed8-48c7-808f-709ec4cbfb71",
@@ -7226,8 +7226,8 @@
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 60,
-      "latency": 132.52,
+      "outputSpeed": 62,
+      "latency": 122.07,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "75c1b0b8-9db3-4c7e-95be-d74e59defee4",
@@ -7263,12 +7263,12 @@
       "intelligence": 58,
       "coding": null,
       "agentic": null,
-      "costPerTask": 2.39,
+      "costPerTask": 2.4,
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 57,
-      "latency": 14.96
+      "outputSpeed": 55,
+      "latency": 16.82
     },
     {
       "id": "76361085-f5dc-49ec-b069-fe56ca885933",
@@ -7339,8 +7339,8 @@
       "inputPrice": 0.3,
       "outputPrice": 0.9,
       "blendedPrice": 0.44999999999999996,
-      "outputSpeed": 112,
-      "latency": 2.64
+      "outputSpeed": 111,
+      "latency": 2.63
     },
     {
       "id": "765c9f31-95ec-4f14-900a-80614c3b0777",
@@ -7357,7 +7357,7 @@
       "inputPrice": 0.2,
       "outputPrice": 0.75,
       "blendedPrice": 0.3375,
-      "outputSpeed": 339,
+      "outputSpeed": 335,
       "latency": 3.73
     },
     {
@@ -7376,7 +7376,7 @@
       "outputPrice": 40,
       "blendedPrice": 16,
       "outputSpeed": 108,
-      "latency": 82.89,
+      "latency": 81.39,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "76942526-cc96-46b0-bc27-29561c53ed70",
@@ -7398,8 +7398,8 @@
       "inputPrice": 10,
       "outputPrice": 30,
       "blendedPrice": 15,
-      "outputSpeed": 114,
-      "latency": 1.03
+      "outputSpeed": 121,
+      "latency": 1.06
     },
     {
       "id": "76bce7fb-3a3f-4b66-a78d-35ccf3edf5d2",
@@ -7416,8 +7416,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.5,
       "blendedPrice": 0.85,
-      "outputSpeed": 131,
-      "latency": 1.45
+      "outputSpeed": 127,
+      "latency": 1.48
     },
     {
       "id": "76dcf6ef-39ea-4be0-b693-b88da25b4caf",
@@ -7434,7 +7434,7 @@
       "inputPrice": 0.05,
       "outputPrice": 0.2,
       "blendedPrice": 0.08750000000000001,
-      "outputSpeed": 210,
+      "outputSpeed": 213,
       "latency": 0.93
     },
     {
@@ -7452,8 +7452,8 @@
       "inputPrice": 0.44,
       "outputPrice": 1.32,
       "blendedPrice": 0.66,
-      "outputSpeed": 161,
-      "latency": 1.68
+      "outputSpeed": 163,
+      "latency": 1.74
     },
     {
       "id": "7764d514-694f-444c-8d60-bdc6e24e223f",
@@ -7488,8 +7488,8 @@
       "inputPrice": 0.07,
       "outputPrice": 0.35,
       "blendedPrice": 0.14,
-      "outputSpeed": 285,
-      "latency": 15.63,
+      "outputSpeed": 284,
+      "latency": 15.94,
       "dimensions": {
         "pillars": {
           "coding": 41.89,
@@ -7571,8 +7571,8 @@
       "inputPrice": 0.75,
       "outputPrice": 3.75,
       "blendedPrice": 1.5,
-      "outputSpeed": 182,
-      "latency": 11.03
+      "outputSpeed": 170,
+      "latency": 10.91
     },
     {
       "id": "783a0ea2-1eef-422a-8c3d-f6d40d943f54",
@@ -7589,8 +7589,8 @@
       "inputPrice": 0.5,
       "outputPrice": 3,
       "blendedPrice": 1.125,
-      "outputSpeed": 178,
-      "latency": 1.21
+      "outputSpeed": 142,
+      "latency": 1.24
     },
     {
       "id": "78452c64-7303-4192-bca5-2d9ec5c623d4",
@@ -7625,8 +7625,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 91,
-      "latency": 6.72
+      "outputSpeed": 87,
+      "latency": 6.48
     },
     {
       "id": "79f4d93a-79c0-45cb-a5b0-7435a23ed35a",
@@ -7643,8 +7643,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 181,
-      "latency": 1.36,
+      "outputSpeed": 193,
+      "latency": 1.33,
       "dimensions": {
         "pillars": {
           "coding": 30.53,
@@ -7668,12 +7668,12 @@
       "intelligence": 33,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.59,
+      "costPerTask": 0.4,
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 138,
-      "latency": 1.98
+      "outputSpeed": 141,
+      "latency": 1.94
     },
     {
       "id": "7a64ffc4-36c3-4369-981e-73abdd6ff5e2",
@@ -7690,8 +7690,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 453,
-      "latency": 3.82,
+      "outputSpeed": 454,
+      "latency": 3.76,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "7a64ffc4-36c3-4369-981e-73abdd6ff5e2",
@@ -7803,8 +7803,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 135,
-      "latency": 1.34
+      "outputSpeed": 136,
+      "latency": 1.48
     },
     {
       "id": "7c667f2d-0149-4eb1-864c-7e66c166ad88",
@@ -7817,12 +7817,12 @@
       "intelligence": 59,
       "coding": null,
       "agentic": null,
-      "costPerTask": 10.81,
+      "costPerTask": 10.79,
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 117,
-      "latency": 52.77,
+      "outputSpeed": 106,
+      "latency": 54.91,
       "dimensions": {
         "pillars": {
           "coding": 54.78,
@@ -7850,8 +7850,8 @@
       "inputPrice": 0.5,
       "outputPrice": 3,
       "blendedPrice": 1.125,
-      "outputSpeed": 208,
-      "latency": 5.17
+      "outputSpeed": 202,
+      "latency": 4.33
     },
     {
       "id": "7d064a11-6e78-4030-b535-cdf940615041",
@@ -7868,8 +7868,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 255,
-      "latency": 186.81,
+      "outputSpeed": 252,
+      "latency": 191.61,
       "dimensions": {
         "pillars": {
           "coding": 34.64,
@@ -7897,8 +7897,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 129,
-      "latency": 10.52
+      "outputSpeed": 131,
+      "latency": 10.99
     },
     {
       "id": "7d2aa050-888e-4c27-a92d-10337a4dfb3a",
@@ -7951,8 +7951,8 @@
       "inputPrice": 0.5,
       "outputPrice": 3,
       "blendedPrice": 1.125,
-      "outputSpeed": 56,
-      "latency": 4.94
+      "outputSpeed": 55,
+      "latency": 4.99
     },
     {
       "id": "7eabd8ca-bf43-4d56-b3df-efd1c4eebfb0",
@@ -7987,8 +7987,8 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 179,
-      "latency": 2.08
+      "outputSpeed": 178,
+      "latency": 2.04
     },
     {
       "id": "7ec1065a-c90e-41e4-bd17-abb7042eed76",
@@ -8005,8 +8005,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.3,
       "blendedPrice": 0.15000000000000002,
-      "outputSpeed": 135,
-      "latency": 2.21
+      "outputSpeed": 133,
+      "latency": 2.22
     },
     {
       "id": "7f3c9423-3ee3-4369-a6d9-3f2a40aff00e",
@@ -8041,8 +8041,8 @@
       "inputPrice": 0.2,
       "outputPrice": 0.7,
       "blendedPrice": 0.325,
-      "outputSpeed": 775,
-      "latency": 1.64
+      "outputSpeed": 781,
+      "latency": 1.18
     },
     {
       "id": "806032ff-6252-4c22-ba99-a126e411b7a4",
@@ -8077,8 +8077,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 221,
-      "latency": 0.79,
+      "outputSpeed": 222,
+      "latency": 0.76,
       "dimensions": {
         "pillars": {
           "coding": 41.98,
@@ -8124,8 +8124,8 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 129,
-      "latency": 0.18
+      "outputSpeed": 128,
+      "latency": 0.19
     },
     {
       "id": "81972fba-1219-477e-bbfb-18c656a63ff7",
@@ -8142,8 +8142,8 @@
       "inputPrice": 2,
       "outputPrice": 12,
       "blendedPrice": 4.5,
-      "outputSpeed": 78,
-      "latency": 7.73
+      "outputSpeed": 77,
+      "latency": 7.08
     },
     {
       "id": "81b6ddfc-111e-4422-bd44-42ee6165b699",
@@ -8160,8 +8160,8 @@
       "inputPrice": 0.53,
       "outputPrice": 2.1,
       "blendedPrice": 0.9225000000000001,
-      "outputSpeed": 86,
-      "latency": 2.85
+      "outputSpeed": 88,
+      "latency": 2.86
     },
     {
       "id": "8215372b-66ff-457b-855e-e8abeafc9571",
@@ -8268,8 +8268,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 78,
-      "latency": 2.59
+      "outputSpeed": 77,
+      "latency": 2.61
     },
     {
       "id": "82ed9bd2-c97b-4c35-9312-94bb72001e36",
@@ -8305,7 +8305,7 @@
       "outputPrice": 3.96,
       "blendedPrice": 1.98,
       "outputSpeed": 76,
-      "latency": 2.97
+      "latency": 3.16
     },
     {
       "id": "83cb898e-05d9-4e4b-9de3-2d305014d923",
@@ -8376,8 +8376,8 @@
       "inputPrice": 1.75,
       "outputPrice": 14,
       "blendedPrice": 4.8125,
-      "outputSpeed": 69,
-      "latency": 10.68
+      "outputSpeed": 67,
+      "latency": 10.87
     },
     {
       "id": "857c2ff4-8bc6-4ee3-9001-9d33dec2f3d3",
@@ -8448,8 +8448,8 @@
       "inputPrice": 0.38,
       "outputPrice": 2.25,
       "blendedPrice": 0.8475,
-      "outputSpeed": 103,
-      "latency": 4.06
+      "outputSpeed": 101,
+      "latency": 3.88
     },
     {
       "id": "87110ff0-1f79-41b4-9976-eda250597317",
@@ -8466,8 +8466,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.2,
       "blendedPrice": 0.45,
-      "outputSpeed": 108,
-      "latency": 32.58
+      "outputSpeed": 112,
+      "latency": 33.31
     },
     {
       "id": "877fdfc9-2026-477a-af96-e4fd602c0131",
@@ -8521,7 +8521,7 @@
       "outputPrice": 0.57,
       "blendedPrice": 0.2475,
       "outputSpeed": 45,
-      "latency": 3.2
+      "latency": 3.21
     },
     {
       "id": "883e83b3-b4f0-4045-9f0b-5a98405cb38e",
@@ -8538,8 +8538,8 @@
       "inputPrice": 0.35,
       "outputPrice": 1.4,
       "blendedPrice": 0.6124999999999999,
-      "outputSpeed": 205,
-      "latency": 2.37,
+      "outputSpeed": 199,
+      "latency": 2.35,
       "dimensions": {
         "pillars": {
           "coding": 42.51,
@@ -8567,8 +8567,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.25,
       "blendedPrice": 0.4625,
-      "outputSpeed": 148,
-      "latency": 4.66
+      "outputSpeed": 150,
+      "latency": 5.02
     },
     {
       "id": "88c68c50-03c1-458a-9292-bd398c27adc5",
@@ -8585,8 +8585,8 @@
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "blendedPrice": 3,
-      "outputSpeed": 186,
-      "latency": 6.75,
+      "outputSpeed": 177,
+      "latency": 6.33,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "88c68c50-03c1-458a-9292-bd398c27adc5",
@@ -8680,8 +8680,8 @@
       "inputPrice": 0.75,
       "outputPrice": 3.75,
       "blendedPrice": 1.5,
-      "outputSpeed": 119,
-      "latency": 15.59
+      "outputSpeed": 99,
+      "latency": 16.2
     },
     {
       "id": "8afc250d-b538-45a2-812a-4605f4ffd87e",
@@ -8698,8 +8698,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 130,
-      "latency": 9.45
+      "outputSpeed": 129,
+      "latency": 9.4
     },
     {
       "id": "8b1a70d1-e05f-426b-9122-023d4629ab47",
@@ -8752,8 +8752,8 @@
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 58,
-      "latency": 3.04
+      "outputSpeed": 56,
+      "latency": 3.35
     },
     {
       "id": "8bcfc967-af28-48bc-b5a7-1ac3cc693d6e",
@@ -8766,12 +8766,12 @@
       "intelligence": 39,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.8,
+      "costPerTask": 0.55,
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 153,
-      "latency": 1.83
+      "outputSpeed": 150,
+      "latency": 1.82
     },
     {
       "id": "8c1be908-67b6-4cf4-ba08-83ddbe44fde3",
@@ -8788,8 +8788,8 @@
       "inputPrice": 2.5,
       "outputPrice": 10,
       "blendedPrice": 4.375,
-      "outputSpeed": 110,
-      "latency": 2.15
+      "outputSpeed": 105,
+      "latency": 2.11
     },
     {
       "id": "8c29d66d-bf98-4ea3-8572-5409353ecc66",
@@ -8806,8 +8806,8 @@
       "inputPrice": 0.6,
       "outputPrice": 3.6,
       "blendedPrice": 1.35,
-      "outputSpeed": 59,
-      "latency": 7.56
+      "outputSpeed": 57,
+      "latency": 8.37
     },
     {
       "id": "8c748e53-61ae-48b8-af8d-eb8298b1e9db",
@@ -8861,7 +8861,7 @@
       "outputPrice": 40,
       "blendedPrice": 16,
       "outputSpeed": 57,
-      "latency": 2.48
+      "latency": 2.42
     },
     {
       "id": "8d0cb231-7303-452c-9923-a9620b948475",
@@ -8878,8 +8878,8 @@
       "inputPrice": 0.95,
       "outputPrice": 4,
       "blendedPrice": 1.7125,
-      "outputSpeed": 74,
-      "latency": 6.13
+      "outputSpeed": 71,
+      "latency": 6.09
     },
     {
       "id": "8d95d902-6b4e-476f-a3f8-3a77046385b3",
@@ -8896,8 +8896,8 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 92,
-      "latency": 4.75
+      "outputSpeed": 96,
+      "latency": 4.67
     },
     {
       "id": "8dbfd68d-413f-4bfa-85e2-f862679a7268",
@@ -8915,7 +8915,7 @@
       "outputPrice": 20,
       "blendedPrice": 8,
       "outputSpeed": 118,
-      "latency": 15.24
+      "latency": 14.4
     },
     {
       "id": "8ddacd41-bf43-411b-aa30-43ebf0567dd8",
@@ -8951,7 +8951,7 @@
       "outputPrice": 6,
       "blendedPrice": 3,
       "outputSpeed": 42,
-      "latency": 4.6
+      "latency": 4.65
     },
     {
       "id": "8e78cf7a-5b76-4beb-beba-b99c6233b208",
@@ -9072,12 +9072,12 @@
       "intelligence": 55,
       "coding": null,
       "agentic": null,
-      "costPerTask": 8.75,
+      "costPerTask": 8.74,
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 73,
-      "latency": 60.02,
+      "outputSpeed": 70,
+      "latency": 65.37,
       "dimensions": {
         "pillars": {
           "coding": 53.61,
@@ -9105,8 +9105,8 @@
       "inputPrice": 1.25,
       "outputPrice": 2.5,
       "blendedPrice": 1.5625,
-      "outputSpeed": 78,
-      "latency": 0.92
+      "outputSpeed": 83,
+      "latency": 0.93
     },
     {
       "id": "90e078f2-051b-4c63-8919-76618971cb3f",
@@ -9123,8 +9123,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 87,
-      "latency": 18.22
+      "outputSpeed": 90,
+      "latency": 18.04
     },
     {
       "id": "91cb6144-4937-4e4e-aeda-b4341d355c10",
@@ -9141,8 +9141,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 92,
-      "latency": 1.34
+      "outputSpeed": 97,
+      "latency": 1.38
     },
     {
       "id": "91e3b45f-3f52-4511-8c15-8948854bebc5",
@@ -9195,8 +9195,8 @@
       "inputPrice": 0.25,
       "outputPrice": 1,
       "blendedPrice": 0.4375,
-      "outputSpeed": 128,
-      "latency": 1.37
+      "outputSpeed": 127,
+      "latency": 1.26
     },
     {
       "id": "92b19c88-fa87-4595-957e-fe9aa5fa5ad4",
@@ -9231,7 +9231,7 @@
       "inputPrice": 1.28,
       "outputPrice": 4.07,
       "blendedPrice": 1.9775,
-      "outputSpeed": 99,
+      "outputSpeed": 105,
       "latency": 1.51
     },
     {
@@ -9249,8 +9249,8 @@
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "blendedPrice": 3,
-      "outputSpeed": 222,
-      "latency": 7.61
+      "outputSpeed": 211,
+      "latency": 7.17
     },
     {
       "id": "93e12518-6e04-4713-b52d-2c56dac49c63",
@@ -9303,8 +9303,8 @@
       "inputPrice": 0.57,
       "outputPrice": 2.2,
       "blendedPrice": 0.9775,
-      "outputSpeed": 75,
-      "latency": 1.52
+      "outputSpeed": 78,
+      "latency": 1.65
     },
     {
       "id": "948892b5-db03-4118-a4a8-ccd51ed871ea",
@@ -9322,7 +9322,7 @@
       "outputPrice": 2.5,
       "blendedPrice": 1.5625,
       "outputSpeed": 83,
-      "latency": 14.28
+      "latency": 13.56
     },
     {
       "id": "94a6d26e-a903-47f3-8323-ae422d237bb9",
@@ -9393,8 +9393,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 144,
-      "latency": 36.06
+      "outputSpeed": 138,
+      "latency": 33.81
     },
     {
       "id": "976cc8ad-7904-4056-83c5-960181f47d5f",
@@ -9412,7 +9412,7 @@
       "outputPrice": 0.71,
       "blendedPrice": 0.71,
       "outputSpeed": 72,
-      "latency": 1.68
+      "latency": 1.72
     },
     {
       "id": "9815da7d-70f4-44d6-b539-9ffef0faa152",
@@ -9466,7 +9466,7 @@
       "outputPrice": 25,
       "blendedPrice": 10,
       "outputSpeed": 83,
-      "latency": 28.81
+      "latency": 28.58
     },
     {
       "id": "9999672c-b687-4026-9c15-5cef02ff53bb",
@@ -9483,8 +9483,8 @@
       "inputPrice": 1.25,
       "outputPrice": 4.25,
       "blendedPrice": 2,
-      "outputSpeed": 133,
-      "latency": 23.3
+      "outputSpeed": 121,
+      "latency": 24.64
     },
     {
       "id": "99f376bf-cbcb-4124-bf3e-6b0a4e6e9bea",
@@ -9502,7 +9502,7 @@
       "outputPrice": 10,
       "blendedPrice": 4,
       "outputSpeed": 102,
-      "latency": 25.92
+      "latency": 22.81
     },
     {
       "id": "9ac3908c-9eb2-44db-8c01-3ec7da6fc2ae",
@@ -9520,7 +9520,7 @@
       "outputPrice": 0.47,
       "blendedPrice": 0.22999999999999998,
       "outputSpeed": 88,
-      "latency": 2.42
+      "latency": 2.5
     },
     {
       "id": "9b166bf3-42db-4f63-8338-1c4a1244ffe8",
@@ -9537,8 +9537,8 @@
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 83,
-      "latency": 68.93
+      "outputSpeed": 84,
+      "latency": 64.76
     },
     {
       "id": "9b696f5b-b5d2-4b1f-9ed5-7c1446ec8421",
@@ -9555,8 +9555,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 120,
-      "latency": 25.72
+      "outputSpeed": 117,
+      "latency": 25.26
     },
     {
       "id": "9b97a35e-6ac7-44d9-91c6-422fa678963e",
@@ -9574,7 +9574,7 @@
       "outputPrice": 12,
       "blendedPrice": 4.5,
       "outputSpeed": 80,
-      "latency": 1.3
+      "latency": 1.53
     },
     {
       "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
@@ -9587,12 +9587,12 @@
       "intelligence": 44,
       "coding": null,
       "agentic": null,
-      "costPerTask": 1.64,
+      "costPerTask": 1.13,
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 141,
-      "latency": 2.31
+      "outputSpeed": 149,
+      "latency": 2.12
     },
     {
       "id": "9ca246a7-cf13-42c9-9182-5b5ad6b79026",
@@ -9664,7 +9664,7 @@
       "outputPrice": 50,
       "blendedPrice": 20,
       "outputSpeed": 86,
-      "latency": 10.57
+      "latency": 9.43
     },
     {
       "id": "9dba61f5-78ee-4190-8d1d-8e7063ffd386",
@@ -9718,7 +9718,7 @@
       "outputPrice": 12,
       "blendedPrice": 4.5,
       "outputSpeed": 79,
-      "latency": 32.84
+      "latency": 29.61
     },
     {
       "id": "9e9fb958-87f5-4835-a761-26102ef25898",
@@ -9789,8 +9789,8 @@
       "inputPrice": 0.4,
       "outputPrice": 1.6,
       "blendedPrice": 0.7000000000000001,
-      "outputSpeed": 59,
-      "latency": 2.02
+      "outputSpeed": 58,
+      "latency": 1.95
     },
     {
       "id": "9f873c2f-2c2d-4ccb-9e1b-71bf61b052be",
@@ -9808,7 +9808,7 @@
       "outputPrice": 0.3,
       "blendedPrice": 0.13124999999999998,
       "outputSpeed": 21,
-      "latency": 4.66
+      "latency": 4.67
     },
     {
       "id": "a04f5b78-f397-4fd8-a2b1-00dcab50324c",
@@ -9861,8 +9861,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 82,
-      "latency": 80.9,
+      "outputSpeed": 81,
+      "latency": 81.55,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4",
@@ -9895,7 +9895,7 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 106,
+      "outputSpeed": 105,
       "latency": 1.57
     },
     {
@@ -9913,8 +9913,8 @@
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 123,
-      "latency": 169.77,
+      "outputSpeed": 122,
+      "latency": 168.22,
       "dimensions": {
         "pillars": {
           "coding": 62.31,
@@ -9978,8 +9978,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 52,
-      "latency": 6.54
+      "outputSpeed": 48,
+      "latency": 6.17
     },
     {
       "id": "a3043d4f-9b92-4261-8ea2-a2d391b09cf4",
@@ -10032,8 +10032,8 @@
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 65,
-      "latency": 2.48
+      "outputSpeed": 63,
+      "latency": 2.41
     },
     {
       "id": "a4420f12-6102-455f-a699-d3fd4487be86",
@@ -10051,7 +10051,7 @@
       "outputPrice": 20,
       "blendedPrice": 8,
       "outputSpeed": 116,
-      "latency": 10
+      "latency": 9.95
     },
     {
       "id": "a5092ece-d5a7-461f-b036-3faef262423f",
@@ -10104,8 +10104,8 @@
       "inputPrice": 0.55,
       "outputPrice": 2.75,
       "blendedPrice": 1.1,
-      "outputSpeed": 63,
-      "latency": 2.39
+      "outputSpeed": 59,
+      "latency": 2.48
     },
     {
       "id": "a6043b9b-628a-4a76-a021-2834e0627d05",
@@ -10122,8 +10122,8 @@
       "inputPrice": 0.3,
       "outputPrice": 0.9,
       "blendedPrice": 0.44999999999999996,
-      "outputSpeed": 65,
-      "latency": 4.28
+      "outputSpeed": 64,
+      "latency": 4.29
     },
     {
       "id": "a6340098-d7ae-462d-b372-0a0a67fc44b4",
@@ -10141,7 +10141,7 @@
       "outputPrice": 5,
       "blendedPrice": 2,
       "outputSpeed": 103,
-      "latency": 23.76
+      "latency": 21.55
     },
     {
       "id": "a68afa0b-7fe2-4e9d-bf3e-741cce3c6aeb",
@@ -10194,8 +10194,8 @@
       "inputPrice": 0.07,
       "outputPrice": 0.28,
       "blendedPrice": 0.12250000000000001,
-      "outputSpeed": 124,
-      "latency": 3.53
+      "outputSpeed": 123,
+      "latency": 3.35
     },
     {
       "id": "a71c1a35-ccc8-43f0-a5a2-070a690b9a00",
@@ -10248,8 +10248,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 75,
-      "latency": 1.3
+      "outputSpeed": 74,
+      "latency": 1.4
     },
     {
       "id": "a797eaf3-6d75-4f29-86a8-e1243ce52d43",
@@ -10302,8 +10302,8 @@
       "inputPrice": 3,
       "outputPrice": 3,
       "blendedPrice": 3,
-      "outputSpeed": 66,
-      "latency": 2.79
+      "outputSpeed": 60,
+      "latency": 2.8
     },
     {
       "id": "a862575e-913e-4fa0-b3db-910544ed70bc",
@@ -10320,8 +10320,8 @@
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "blendedPrice": 3,
-      "outputSpeed": 200,
-      "latency": 3.04
+      "outputSpeed": 190,
+      "latency": 3.05
     },
     {
       "id": "a87fce42-eea3-4e45-a96d-fe057814f371",
@@ -10338,8 +10338,8 @@
       "inputPrice": 0.4,
       "outputPrice": 1.6,
       "blendedPrice": 0.7000000000000001,
-      "outputSpeed": 66,
-      "latency": 2.91
+      "outputSpeed": 67,
+      "latency": 2.86
     },
     {
       "id": "a89c4b28-2d8c-456e-88ea-255fb51fd2b6",
@@ -10357,7 +10357,7 @@
       "outputPrice": 15,
       "blendedPrice": 5.625,
       "outputSpeed": 89,
-      "latency": 98.19
+      "latency": 111.62
     },
     {
       "id": "a8c67863-9d66-44dd-8d27-f58654ecde03",
@@ -10428,8 +10428,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.2,
       "blendedPrice": 0.45,
-      "outputSpeed": 96,
-      "latency": 12
+      "outputSpeed": 91,
+      "latency": 13.52
     },
     {
       "id": "aa83359a-d804-4f0b-b5bf-dc637711c26f",
@@ -10447,7 +10447,7 @@
       "outputPrice": 2.75,
       "blendedPrice": 1.175,
       "outputSpeed": 46,
-      "latency": 0.63
+      "latency": 0.62
     },
     {
       "id": "ab7f016c-a29b-4710-bdf6-6a5cd96aacca",
@@ -10464,7 +10464,7 @@
       "inputPrice": 0.2,
       "outputPrice": 0.6,
       "blendedPrice": 0.30000000000000004,
-      "outputSpeed": 133,
+      "outputSpeed": 129,
       "latency": 1.47
     },
     {
@@ -10608,7 +10608,7 @@
       "inputPrice": 0.18,
       "outputPrice": 0.68,
       "blendedPrice": 0.30500000000000005,
-      "outputSpeed": 88,
+      "outputSpeed": 86,
       "latency": 1.04
     },
     {
@@ -10626,8 +10626,8 @@
       "inputPrice": 0.06,
       "outputPrice": 0.25,
       "blendedPrice": 0.1075,
-      "outputSpeed": 82,
-      "latency": 1.16
+      "outputSpeed": 91,
+      "latency": 1.17
     },
     {
       "id": "ae447455-940d-4d30-9139-a664fa896eaf",
@@ -10644,8 +10644,8 @@
       "inputPrice": 0.75,
       "outputPrice": 4.5,
       "blendedPrice": 1.6875,
-      "outputSpeed": 133,
-      "latency": 1.01
+      "outputSpeed": 142,
+      "latency": 1.04
     },
     {
       "id": "ae4fe623-80ab-4ea3-8921-70a18ea0fc7e",
@@ -10698,8 +10698,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 222,
-      "latency": 12.2
+      "outputSpeed": 223,
+      "latency": 11.63
     },
     {
       "id": "af74f222-05c7-422d-a653-b9c0707c9c72",
@@ -10734,8 +10734,8 @@
       "inputPrice": 0.24,
       "outputPrice": 0.54,
       "blendedPrice": 0.315,
-      "outputSpeed": 45,
-      "latency": 0.76
+      "outputSpeed": 40,
+      "latency": 0.87
     },
     {
       "id": "b01dee41-c62b-48ed-8d16-984adc405e5c",
@@ -10752,8 +10752,8 @@
       "inputPrice": 0.5,
       "outputPrice": 3,
       "blendedPrice": 1.125,
-      "outputSpeed": 60,
-      "latency": 5.37
+      "outputSpeed": 58,
+      "latency": 5.29
     },
     {
       "id": "b01eefb1-c9f8-412d-8353-571031a52f23",
@@ -10824,8 +10824,8 @@
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 74,
-      "latency": 166.4,
+      "outputSpeed": 73,
+      "latency": 176.67,
       "dimensions": {
         "pillars": {
           "coding": 49.32,
@@ -10854,7 +10854,7 @@
       "outputPrice": 6,
       "blendedPrice": 3,
       "outputSpeed": 65,
-      "latency": 3.48
+      "latency": 3.45
     },
     {
       "id": "b13c1257-d746-4027-8fc8-4892dc14701c",
@@ -10871,8 +10871,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 84,
-      "latency": 21.13
+      "outputSpeed": 85,
+      "latency": 21.02
     },
     {
       "id": "b171d979-5ec1-45de-b8b9-db1ee65e77ec",
@@ -10889,8 +10889,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 153,
-      "latency": 309.77
+      "outputSpeed": 160,
+      "latency": 263.35
     },
     {
       "id": "b1fa84f8-1ed3-4124-b403-4655dafa4267",
@@ -10943,8 +10943,8 @@
       "inputPrice": 0.14,
       "outputPrice": 0.58,
       "blendedPrice": 0.25,
-      "outputSpeed": 76,
-      "latency": 4.25
+      "outputSpeed": 89,
+      "latency": 4.5
     },
     {
       "id": "b25ac058-1e33-4c31-bbc9-a20c3ad0717a",
@@ -10961,8 +10961,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 51,
-      "latency": 190.75
+      "outputSpeed": 50,
+      "latency": 187.69
     },
     {
       "id": "b268d7c1-5a0b-41c1-9590-1d89e66cf156",
@@ -11065,12 +11065,12 @@
       "intelligence": 41,
       "coding": null,
       "agentic": null,
-      "costPerTask": 0.96,
+      "costPerTask": 0.67,
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 152,
-      "latency": 2.15
+      "outputSpeed": 158,
+      "latency": 2.06
     },
     {
       "id": "b36ff8f3-0323-49d1-a063-ab09704fdb0c",
@@ -11123,8 +11123,8 @@
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 75,
-      "latency": 6.31
+      "outputSpeed": 69,
+      "latency": 6.17
     },
     {
       "id": "b3d91450-e480-47c1-b1dc-89d7caf309eb",
@@ -11141,8 +11141,8 @@
       "inputPrice": 0.8,
       "outputPrice": 3.1,
       "blendedPrice": 1.375,
-      "outputSpeed": 77,
-      "latency": 1.17
+      "outputSpeed": 78,
+      "latency": 1.19
     },
     {
       "id": "b4784397-aa28-411b-b011-9c4331bfa9c8",
@@ -11214,7 +11214,7 @@
       "outputPrice": 0.49,
       "blendedPrice": 0.475,
       "outputSpeed": 34,
-      "latency": 1.4
+      "latency": 1.45
     },
     {
       "id": "b515503d-4d65-4a3f-8a4a-6c731e2b079f",
@@ -11267,8 +11267,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.6,
       "blendedPrice": 0.26249999999999996,
-      "outputSpeed": 59,
-      "latency": 2.11
+      "outputSpeed": 64,
+      "latency": 2.1
     },
     {
       "id": "b6d2e43d-3082-43f5-9318-0f4dbcb54163",
@@ -11340,7 +11340,7 @@
       "outputPrice": 25,
       "blendedPrice": 10,
       "outputSpeed": 80,
-      "latency": 35.61
+      "latency": 36.57
     },
     {
       "id": "b97ef678-2d31-4375-9416-67ea97f87204",
@@ -11357,7 +11357,7 @@
       "inputPrice": 0.25,
       "outputPrice": 0.97,
       "blendedPrice": 0.43,
-      "outputSpeed": 87,
+      "outputSpeed": 86,
       "latency": 1.24
     },
     {
@@ -11394,7 +11394,7 @@
       "outputPrice": 10,
       "blendedPrice": 4,
       "outputSpeed": 104,
-      "latency": 10.78
+      "latency": 10.74
     },
     {
       "id": "ba04694d-326a-4a6a-8f1b-46316f872a7f",
@@ -11411,8 +11411,8 @@
       "inputPrice": 0.6,
       "outputPrice": 3,
       "blendedPrice": 1.2,
-      "outputSpeed": 194,
-      "latency": 2.36
+      "outputSpeed": 200,
+      "latency": 2.5
     },
     {
       "id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
@@ -11429,8 +11429,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 157,
-      "latency": 8.59
+      "outputSpeed": 155,
+      "latency": 8.62
     },
     {
       "id": "ba242e40-83b7-4cd3-a0e0-b56237984914",
@@ -11447,8 +11447,8 @@
       "inputPrice": 0.75,
       "outputPrice": 4.5,
       "blendedPrice": 1.6875,
-      "outputSpeed": 211,
-      "latency": 113.57
+      "outputSpeed": 220,
+      "latency": 110.7
     },
     {
       "id": "ba83cb41-370c-4331-9e7e-3074d6cc66c4",
@@ -11483,8 +11483,8 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 146,
-      "latency": 3.4
+      "outputSpeed": 135,
+      "latency": 2.99
     },
     {
       "id": "bbc2ffea-cf6b-43be-8c41-1769347e234d",
@@ -11501,8 +11501,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 141,
-      "latency": 2.25
+      "outputSpeed": 139,
+      "latency": 2.54
     },
     {
       "id": "bbd93ebe-80da-4594-bb19-61e69d0331df",
@@ -11519,8 +11519,8 @@
       "inputPrice": 2,
       "outputPrice": 12,
       "blendedPrice": 4.5,
-      "outputSpeed": 125,
-      "latency": 15.18
+      "outputSpeed": 111,
+      "latency": 14.94
     },
     {
       "id": "bbe6d782-e630-48d5-b11c-3ce37f373f1e",
@@ -11609,8 +11609,8 @@
       "inputPrice": 2,
       "outputPrice": 12,
       "blendedPrice": 4.5,
-      "outputSpeed": 77,
-      "latency": 136.66
+      "outputSpeed": 79,
+      "latency": 136.17
     },
     {
       "id": "bd2c3517-00d8-4ba5-a989-1f1e52f3ffab",
@@ -11645,8 +11645,8 @@
       "inputPrice": 0.6,
       "outputPrice": 2.5,
       "blendedPrice": 1.075,
-      "outputSpeed": 144,
-      "latency": 2.52
+      "outputSpeed": 138,
+      "latency": 2.53
     },
     {
       "id": "be185709-ddb4-4268-9597-856464359b25",
@@ -11681,7 +11681,7 @@
       "inputPrice": 1.5,
       "outputPrice": 3.2,
       "blendedPrice": 1.925,
-      "outputSpeed": 84,
+      "outputSpeed": 85,
       "latency": 2.11
     },
     {
@@ -11699,8 +11699,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.6,
       "blendedPrice": 0.26249999999999996,
-      "outputSpeed": 151,
-      "latency": 0.82
+      "outputSpeed": 150,
+      "latency": 0.77
     },
     {
       "id": "bf9708d8-933d-44f6-affa-b696a7a650c9",
@@ -11717,8 +11717,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 120,
-      "latency": 1.94
+      "outputSpeed": 123,
+      "latency": 1.85
     },
     {
       "id": "c07e65e6-32fc-451e-938d-7477a1c3ffcc",
@@ -11735,8 +11735,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 85,
-      "latency": 11.37
+      "outputSpeed": 87,
+      "latency": 11.68
     },
     {
       "id": "c1045dc0-4fd3-4adb-9548-18763e0d051f",
@@ -11753,8 +11753,8 @@
       "inputPrice": 2.5,
       "outputPrice": 10,
       "blendedPrice": 4.375,
-      "outputSpeed": 110,
-      "latency": 2.22
+      "outputSpeed": 117,
+      "latency": 2.26
     },
     {
       "id": "c1c5db7c-968f-445a-a274-7b5689348bf8",
@@ -11789,8 +11789,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.25,
       "blendedPrice": 0.4625,
-      "outputSpeed": 142,
-      "latency": 1.03
+      "outputSpeed": 139,
+      "latency": 1.02
     },
     {
       "id": "c2b1e769-7aee-4669-8076-73918bdebf6c",
@@ -11807,8 +11807,8 @@
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 94,
-      "latency": 1.3
+      "outputSpeed": 97,
+      "latency": 0.88
     },
     {
       "id": "c3274a19-6d3c-4d01-ab9b-5055a0a40429",
@@ -11843,8 +11843,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 99,
-      "latency": 2.43
+      "outputSpeed": 93,
+      "latency": 2.42
     },
     {
       "id": "c3b66080-fdcb-48e4-8ade-6baf77921c7c",
@@ -11897,8 +11897,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 156,
-      "latency": 1.38
+      "outputSpeed": 154,
+      "latency": 1.41
     },
     {
       "id": "c43aa1f9-31bd-4a99-be70-84c5e6bd2e75",
@@ -11933,8 +11933,8 @@
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 69,
-      "latency": 5.03
+      "outputSpeed": 68,
+      "latency": 5.06
     },
     {
       "id": "c4c3b42f-e0f0-48ca-b6f9-b296e7697806",
@@ -11969,8 +11969,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 140,
-      "latency": 43.62
+      "outputSpeed": 141,
+      "latency": 41.81
     },
     {
       "id": "c59f8f9b-343a-4baf-9ac9-1845f16232b7",
@@ -11987,8 +11987,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.4,
       "blendedPrice": 0.17500000000000002,
-      "outputSpeed": 282,
-      "latency": 1.78,
+      "outputSpeed": 249,
+      "latency": 1.85,
       "dimensions": {
         "pillars": {
           "coding": 14.45,
@@ -12034,8 +12034,8 @@
       "inputPrice": 1.25,
       "outputPrice": 2.5,
       "blendedPrice": 1.5625,
-      "outputSpeed": 141,
-      "latency": 8.55
+      "outputSpeed": 132,
+      "latency": 8.56
     },
     {
       "id": "c7327e6e-b27f-4b1b-859d-159a34e0ba1c",
@@ -12106,8 +12106,8 @@
       "inputPrice": 0.08,
       "outputPrice": 0.2,
       "blendedPrice": 0.11,
-      "outputSpeed": 322,
-      "latency": 0.39
+      "outputSpeed": 313,
+      "latency": 0.46
     },
     {
       "id": "c77cfe51-f4a0-4692-9dee-5061ef667f23",
@@ -12124,8 +12124,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 80,
-      "latency": 2.15
+      "outputSpeed": 82,
+      "latency": 2.09
     },
     {
       "id": "c8158c23-6fff-4c31-911d-954c32d80c28",
@@ -12142,8 +12142,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.3,
       "blendedPrice": 0.15000000000000002,
-      "outputSpeed": 115,
-      "latency": 3.85
+      "outputSpeed": 127,
+      "latency": 3.8
     },
     {
       "id": "c8673741-5e1a-46a1-9e4f-710a5c920982",
@@ -12160,8 +12160,8 @@
       "inputPrice": 0.07,
       "outputPrice": 0.4,
       "blendedPrice": 0.15250000000000002,
-      "outputSpeed": 135,
-      "latency": 2.08
+      "outputSpeed": 141,
+      "latency": 2.11
     },
     {
       "id": "c8a3fa87-735e-49a9-afb1-270c5e9f53f7",
@@ -12214,8 +12214,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 92,
-      "latency": 19.05
+      "outputSpeed": 86,
+      "latency": 18.35
     },
     {
       "id": "c955b262-a17f-4f1a-b097-6860b866295b",
@@ -12232,8 +12232,8 @@
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 66,
-      "latency": 2.31
+      "outputSpeed": 65,
+      "latency": 2.45
     },
     {
       "id": "c99f3bde-7c08-4de8-bd5c-8ee9123ebffa",
@@ -12250,8 +12250,8 @@
       "inputPrice": 0.13,
       "outputPrice": 0.59,
       "blendedPrice": 0.245,
-      "outputSpeed": 220,
-      "latency": 1.22
+      "outputSpeed": 214,
+      "latency": 1.17
     },
     {
       "id": "ca04852c-eaae-4881-a208-f9b2ca3b7cd6",
@@ -12322,8 +12322,8 @@
       "inputPrice": 1.4,
       "outputPrice": 4.4,
       "blendedPrice": 2.15,
-      "outputSpeed": 68,
-      "latency": 1.85
+      "outputSpeed": 67,
+      "latency": 1.87
     },
     {
       "id": "cc1fa238-1a76-486d-a997-22309275eadd",
@@ -12358,8 +12358,8 @@
       "inputPrice": 2,
       "outputPrice": 12,
       "blendedPrice": 4.5,
-      "outputSpeed": 78,
-      "latency": 2.92
+      "outputSpeed": 79,
+      "latency": 3
     },
     {
       "id": "cc93ecfd-845e-455d-9642-6799d7133b7e",
@@ -12376,8 +12376,8 @@
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 54,
-      "latency": 1.91
+      "outputSpeed": 53,
+      "latency": 1.86
     },
     {
       "id": "ccbfa8c3-a762-480b-aade-34fb9697f98c",
@@ -12412,7 +12412,7 @@
       "inputPrice": 0,
       "outputPrice": 0,
       "blendedPrice": 0,
-      "outputSpeed": 36,
+      "outputSpeed": 23,
       "latency": 0.97
     },
     {
@@ -12430,8 +12430,8 @@
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 82,
-      "latency": 74.68
+      "outputSpeed": 84,
+      "latency": 71.4
     },
     {
       "id": "cd684ea4-b475-4269-b001-d469d06d8a7a",
@@ -12448,8 +12448,8 @@
       "inputPrice": 1.4,
       "outputPrice": 4.4,
       "blendedPrice": 2.15,
-      "outputSpeed": 73,
-      "latency": 1.77
+      "outputSpeed": 77,
+      "latency": 1.72
     },
     {
       "id": "cd85e412-c43f-4535-bf8e-5ba113d97ca3",
@@ -12466,8 +12466,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 78,
-      "latency": 12.06
+      "outputSpeed": 77,
+      "latency": 12.44
     },
     {
       "id": "ce3d286e-093d-413d-a81a-0270309f039e",
@@ -12556,8 +12556,8 @@
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 106,
-      "latency": 8.73,
+      "outputSpeed": 105,
+      "latency": 8.71,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
@@ -12597,8 +12597,8 @@
       "inputPrice": 0.17,
       "outputPrice": 0.4,
       "blendedPrice": 0.2275,
-      "outputSpeed": 77,
-      "latency": 3.56
+      "outputSpeed": 79,
+      "latency": 3.54
     },
     {
       "id": "d0b3d47e-aec6-425e-9de7-168dcc6d1e28",
@@ -12615,8 +12615,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 80,
-      "latency": 1.92
+      "outputSpeed": 77,
+      "latency": 1.97
     },
     {
       "id": "d1122eff-ee85-4fdc-8a9f-23bee6590667",
@@ -12687,8 +12687,8 @@
       "inputPrice": 1,
       "outputPrice": 3,
       "blendedPrice": 1.5,
-      "outputSpeed": 325,
-      "latency": 17.77,
+      "outputSpeed": 326,
+      "latency": 18.22,
       "dimensions": {
         "pillars": {
           "coding": 39.38,
@@ -12716,8 +12716,8 @@
       "inputPrice": 0.83,
       "outputPrice": 2.5,
       "blendedPrice": 1.2475,
-      "outputSpeed": 94,
-      "latency": 2.53,
+      "outputSpeed": 92,
+      "latency": 2.55,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "d274918e-ea82-4951-8b37-8ed9ab898dbc",
@@ -12775,8 +12775,8 @@
       "inputPrice": 0.06,
       "outputPrice": 0.36,
       "blendedPrice": 0.135,
-      "outputSpeed": 81,
-      "latency": 2.68
+      "outputSpeed": 83,
+      "latency": 2.66
     },
     {
       "id": "d366dfa1-d940-4788-aa73-d298c45699b3",
@@ -12793,8 +12793,8 @@
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 82,
-      "latency": 64.43
+      "outputSpeed": 74,
+      "latency": 66.34
     },
     {
       "id": "d370fcbf-c4a1-41a2-abc4-d204fcc3fcbf",
@@ -12847,8 +12847,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 133,
-      "latency": 1.24
+      "outputSpeed": 138,
+      "latency": 1.31
     },
     {
       "id": "d49c8680-e29b-400e-9511-824f7ddebe07",
@@ -12865,8 +12865,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.6,
       "blendedPrice": 0.26249999999999996,
-      "outputSpeed": 156,
-      "latency": 1.26
+      "outputSpeed": 151,
+      "latency": 1.32
     },
     {
       "id": "d4be6393-8915-436c-a3a8-4e59bd5c89a9",
@@ -12901,8 +12901,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.3,
       "blendedPrice": 0.15000000000000002,
-      "outputSpeed": 147,
-      "latency": 2.8,
+      "outputSpeed": 153,
+      "latency": 2.77,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "d4dd600d-0d8e-4d6e-ad18-0cb8f7d6c4d0",
@@ -12924,8 +12924,8 @@
       "inputPrice": 1.32,
       "outputPrice": 3.96,
       "blendedPrice": 1.98,
-      "outputSpeed": 79,
-      "latency": 2.92
+      "outputSpeed": 78,
+      "latency": 2.94
     },
     {
       "id": "d4fc3f33-f2b0-4da1-88ee-f1f82bd4de31",
@@ -12942,8 +12942,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.25,
       "blendedPrice": 0.4625,
-      "outputSpeed": 170,
-      "latency": 45.96
+      "outputSpeed": 168,
+      "latency": 44.72
     },
     {
       "id": "d5170215-69be-4129-849b-26d8d8825bfc",
@@ -12960,8 +12960,8 @@
       "inputPrice": 1.25,
       "outputPrice": 4.25,
       "blendedPrice": 2,
-      "outputSpeed": 279,
-      "latency": 7.64
+      "outputSpeed": 287,
+      "latency": 6.9
     },
     {
       "id": "d58b9ada-fd9d-4fff-a086-242034657963",
@@ -12978,8 +12978,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 100,
-      "latency": 0.89
+      "outputSpeed": 99,
+      "latency": 0.96
     },
     {
       "id": "d58cf573-1bd3-4d1f-9182-5482a460f570",
@@ -12996,8 +12996,8 @@
       "inputPrice": 0.21,
       "outputPrice": 1.39,
       "blendedPrice": 0.505,
-      "outputSpeed": 41,
-      "latency": 2.47
+      "outputSpeed": 43,
+      "latency": 2.53
     },
     {
       "id": "d61493e2-43ff-460c-9054-eaf6ba317360",
@@ -13014,8 +13014,8 @@
       "inputPrice": 1.25,
       "outputPrice": 4.25,
       "blendedPrice": 2,
-      "outputSpeed": 333,
-      "latency": 6.89
+      "outputSpeed": 324,
+      "latency": 6.53
     },
     {
       "id": "d621247c-d47e-458c-82cb-a166bc3b37e5",
@@ -13033,7 +13033,7 @@
       "outputPrice": 0.42,
       "blendedPrice": 0.315,
       "outputSpeed": 24,
-      "latency": 3.95
+      "latency": 3.88
     },
     {
       "id": "d6f43d0a-e8c4-447c-9ff7-5cf0a9d59aa3",
@@ -13050,8 +13050,8 @@
       "inputPrice": 2,
       "outputPrice": 6,
       "blendedPrice": 3,
-      "outputSpeed": 85,
-      "latency": 21.91
+      "outputSpeed": 77,
+      "latency": 22.31
     },
     {
       "id": "d734e2ce-5cf8-467f-8148-586d02671333",
@@ -13104,8 +13104,8 @@
       "inputPrice": 0.11,
       "outputPrice": 0.23,
       "blendedPrice": 0.14,
-      "outputSpeed": 136,
-      "latency": 1.59
+      "outputSpeed": 132,
+      "latency": 1.48
     },
     {
       "id": "d925845d-39ad-4de3-8495-f176b79828c0",
@@ -13141,7 +13141,7 @@
       "outputPrice": 30,
       "blendedPrice": 11.25,
       "outputSpeed": 133,
-      "latency": 49.26
+      "latency": 45.83
     },
     {
       "id": "d97713f2-afa6-4f8d-b2f3-ac89a24c4d6c",
@@ -13176,8 +13176,8 @@
       "inputPrice": 5,
       "outputPrice": 30,
       "blendedPrice": 11.25,
-      "outputSpeed": 134,
-      "latency": 20.14
+      "outputSpeed": 130,
+      "latency": 18.22
     },
     {
       "id": "da2642fe-9f73-4788-b5af-24edcd55b37e",
@@ -13194,8 +13194,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 133,
-      "latency": 19.4
+      "outputSpeed": 135,
+      "latency": 18.42
     },
     {
       "id": "da3ba2f4-f4f1-43b6-95dc-8e9fa2a48402",
@@ -13212,8 +13212,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.5,
       "blendedPrice": 0.2375,
-      "outputSpeed": 124,
-      "latency": 3.71
+      "outputSpeed": 112,
+      "latency": 3.77
     },
     {
       "id": "da9fe224-8af3-46d7-a8c4-6220779c3f35",
@@ -13230,8 +13230,8 @@
       "inputPrice": 0.19,
       "outputPrice": 0.77,
       "blendedPrice": 0.335,
-      "outputSpeed": 168,
-      "latency": 1.76
+      "outputSpeed": 154,
+      "latency": 2.11
     },
     {
       "id": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
@@ -13244,12 +13244,12 @@
       "intelligence": 51,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.74,
+      "costPerTask": 3.72,
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "blendedPrice": 3,
-      "outputSpeed": 183,
-      "latency": 51.37,
+      "outputSpeed": 184,
+      "latency": 54.18,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "dad0e3b1-e3e7-477a-99f9-c14457a91114",
@@ -13271,8 +13271,8 @@
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "blendedPrice": 3,
-      "outputSpeed": 191,
-      "latency": 13.07,
+      "outputSpeed": 189,
+      "latency": 12.76,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "dae0262d-26a4-44d1-925a-6f2731cbda6a",
@@ -13330,7 +13330,7 @@
       "inputPrice": 0.1,
       "outputPrice": 0.2,
       "blendedPrice": 0.125,
-      "outputSpeed": 152,
+      "outputSpeed": 149,
       "latency": 0.69
     },
     {
@@ -13348,8 +13348,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 276,
-      "latency": 0.77
+      "outputSpeed": 259,
+      "latency": 0.76
     },
     {
       "id": "dbf63365-127f-41ee-9e51-81173adb3502",
@@ -13366,8 +13366,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.5,
       "blendedPrice": 0.2,
-      "outputSpeed": 445,
-      "latency": 4.74,
+      "outputSpeed": 395,
+      "latency": 4.68,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "dbf63365-127f-41ee-9e51-81173adb3502",
@@ -13389,8 +13389,8 @@
       "inputPrice": 0.2,
       "outputPrice": 1.2,
       "blendedPrice": 0.45,
-      "outputSpeed": 106,
-      "latency": 1.15
+      "outputSpeed": 100,
+      "latency": 1.11
     },
     {
       "id": "dd059b25-d82a-4ead-82a4-4adceaaec48b",
@@ -13408,7 +13408,7 @@
       "outputPrice": 7.5,
       "blendedPrice": 3,
       "outputSpeed": 147,
-      "latency": 7.02
+      "latency": 7.04
     },
     {
       "id": "dd738be7-2b69-4775-91a5-8851d3341c2d",
@@ -13461,8 +13461,8 @@
       "inputPrice": 0.06,
       "outputPrice": 0.36,
       "blendedPrice": 0.135,
-      "outputSpeed": 94,
-      "latency": 2.67,
+      "outputSpeed": 96,
+      "latency": 2.75,
       "dimensions": {
         "pillars": {
           "coding": 18.89,
@@ -13580,8 +13580,8 @@
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 111,
-      "latency": 96.4
+      "outputSpeed": 115,
+      "latency": 90.58
     },
     {
       "id": "df8d14e0-3997-4e4d-b4ad-9c047acc9c69",
@@ -13599,7 +13599,7 @@
       "outputPrice": 15,
       "blendedPrice": 6,
       "outputSpeed": 60,
-      "latency": 118.33
+      "latency": 117.8
     },
     {
       "id": "df95f83f-5ebb-466a-9d2d-b95efc8c012c",
@@ -13688,8 +13688,8 @@
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 65,
-      "latency": 38.79
+      "outputSpeed": 69,
+      "latency": 35.21
     },
     {
       "id": "e18e5e6a-5a31-4c0b-b80b-ac401392f446",
@@ -13706,8 +13706,8 @@
       "inputPrice": 0.05,
       "outputPrice": 0.4,
       "blendedPrice": 0.1375,
-      "outputSpeed": 266,
-      "latency": 29.03
+      "outputSpeed": 256,
+      "latency": 28.57
     },
     {
       "id": "e1bfc488-5f48-4d42-abf6-7f3c53d79f9c",
@@ -13778,8 +13778,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.5,
       "blendedPrice": 0.2375,
-      "outputSpeed": 358,
-      "latency": 0.67,
+      "outputSpeed": 367,
+      "latency": 0.68,
       "dimensions": {
         "pillars": {
           "coding": 3.05,
@@ -13825,8 +13825,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1,
       "blendedPrice": 0.475,
-      "outputSpeed": 127,
-      "latency": 0.83,
+      "outputSpeed": 126,
+      "latency": 0.89,
       "dimensions": {
         "pillars": {
           "coding": 19.75,
@@ -13872,8 +13872,8 @@
       "inputPrice": 0.075,
       "outputPrice": 0.22,
       "blendedPrice": 0.11124999999999999,
-      "outputSpeed": 286,
-      "latency": 1.33
+      "outputSpeed": 259,
+      "latency": 1.21
     },
     {
       "id": "e34ffffb-d8e1-4f5c-a2c7-3ca19c235eeb",
@@ -13962,8 +13962,8 @@
       "inputPrice": 0.05,
       "outputPrice": 0.08,
       "blendedPrice": 0.05750000000000001,
-      "outputSpeed": 69,
-      "latency": 0.6
+      "outputSpeed": 80,
+      "latency": 0.59
     },
     {
       "id": "e76e0fe5-93ca-4272-9359-2eb1740467d1",
@@ -13980,8 +13980,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 49,
-      "latency": 2.68
+      "outputSpeed": 47,
+      "latency": 2.5
     },
     {
       "id": "e7a54873-24ad-4b27-b49e-b8f3c6a4d7b0",
@@ -13998,8 +13998,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 225,
-      "latency": 0.8
+      "outputSpeed": 222,
+      "latency": 0.82
     },
     {
       "id": "e8aa417f-18fe-46b0-ba62-ef99785a9585",
@@ -14016,8 +14016,8 @@
       "inputPrice": 1.4,
       "outputPrice": 4.4,
       "blendedPrice": 2.15,
-      "outputSpeed": 215,
-      "latency": 1.6
+      "outputSpeed": 209,
+      "latency": 1.56
     },
     {
       "id": "e8d4100e-165b-4c5d-ac11-ac553590a334",
@@ -14052,8 +14052,8 @@
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 70,
-      "latency": 34.71
+      "outputSpeed": 68,
+      "latency": 36.77
     },
     {
       "id": "e8ffd75b-766f-4551-8c52-6e54706220eb",
@@ -14088,8 +14088,8 @@
       "inputPrice": 1.32,
       "outputPrice": 3.96,
       "blendedPrice": 1.98,
-      "outputSpeed": 79,
-      "latency": 3.42
+      "outputSpeed": 78,
+      "latency": 3.13
     },
     {
       "id": "e97a4ef5-e817-480e-9595-12f81dc4974f",
@@ -14106,8 +14106,8 @@
       "inputPrice": 10,
       "outputPrice": 50,
       "blendedPrice": 20,
-      "outputSpeed": 69,
-      "latency": 6.1
+      "outputSpeed": 70,
+      "latency": 5.7
     },
     {
       "id": "e98e911e-9fb2-4a9a-826e-3d681d0cdca8",
@@ -14124,8 +14124,8 @@
       "inputPrice": 5,
       "outputPrice": 15,
       "blendedPrice": 7.5,
-      "outputSpeed": 113,
-      "latency": 1.65
+      "outputSpeed": 111,
+      "latency": 1.69
     },
     {
       "id": "e994a6e0-d36b-4dab-8ae1-c1b469e4d9e2",
@@ -14172,7 +14172,7 @@
       "outputPrice": 25,
       "blendedPrice": 10,
       "outputSpeed": 83,
-      "latency": 16.86
+      "latency": 16.17
     },
     {
       "id": "ea1d8234-bcd1-4106-98dd-e0cc5570011d",
@@ -14185,12 +14185,12 @@
       "intelligence": 55,
       "coding": null,
       "agentic": null,
-      "costPerTask": 3.8,
+      "costPerTask": 3.78,
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "blendedPrice": 3,
-      "outputSpeed": 217,
-      "latency": 31.25,
+      "outputSpeed": 213,
+      "latency": 31.38,
       "dimensions": {
         "pillars": {
           "coding": 51.14,
@@ -14218,8 +14218,8 @@
       "inputPrice": 1,
       "outputPrice": 5,
       "blendedPrice": 2,
-      "outputSpeed": 69,
-      "latency": 10.98
+      "outputSpeed": 67,
+      "latency": 11.41
     },
     {
       "id": "ea5019ae-b0b7-49a5-80b3-0e584807af0f",
@@ -14236,8 +14236,8 @@
       "inputPrice": 0.7,
       "outputPrice": 2.1,
       "blendedPrice": 1.0499999999999998,
-      "outputSpeed": 110,
-      "latency": 2.05
+      "outputSpeed": 107,
+      "latency": 1.86
     },
     {
       "id": "ea5d2c10-1051-437d-95c2-18d5e4d14ff3",
@@ -14273,7 +14273,7 @@
       "outputPrice": 20,
       "blendedPrice": 8,
       "outputSpeed": 108,
-      "latency": 12.14
+      "latency": 11.56
     },
     {
       "id": "eab1492c-b853-4852-aa71-06b0ec2481c1",
@@ -14434,8 +14434,8 @@
       "inputPrice": 0.12,
       "outputPrice": 0.24,
       "blendedPrice": 0.15,
-      "outputSpeed": 39,
-      "latency": 0.61
+      "outputSpeed": 30,
+      "latency": 0.76
     },
     {
       "id": "ee708f92-374e-4123-b900-e22d7b2afc19",
@@ -14452,8 +14452,8 @@
       "inputPrice": 0.13,
       "outputPrice": 0.5,
       "blendedPrice": 0.2225,
-      "outputSpeed": 40,
-      "latency": 1.68
+      "outputSpeed": 38,
+      "latency": 1.96
     },
     {
       "id": "eebfef01-709e-4ffe-b72f-0db75ef2434b",
@@ -14470,8 +14470,8 @@
       "inputPrice": 0.25,
       "outputPrice": 2,
       "blendedPrice": 0.6875,
-      "outputSpeed": 92,
-      "latency": 2.71
+      "outputSpeed": 81,
+      "latency": 2.63
     },
     {
       "id": "eeca496e-b9fa-4290-b47c-2ab23e1bfd87",
@@ -14488,8 +14488,8 @@
       "inputPrice": 0.07,
       "outputPrice": 0.35,
       "blendedPrice": 0.14,
-      "outputSpeed": 287,
-      "latency": 8.78
+      "outputSpeed": 283,
+      "latency": 9.14
     },
     {
       "id": "effcd151-7c31-4437-af3d-e88daeae9385",
@@ -14506,8 +14506,8 @@
       "inputPrice": 2,
       "outputPrice": 10,
       "blendedPrice": 4,
-      "outputSpeed": 100,
-      "latency": 3.35
+      "outputSpeed": 98,
+      "latency": 2.11
     },
     {
       "id": "f0083258-8646-45b8-8082-7aaf6c2ea82a",
@@ -14524,8 +14524,8 @@
       "inputPrice": 0.15,
       "outputPrice": 0.6,
       "blendedPrice": 0.26249999999999996,
-      "outputSpeed": 255,
-      "latency": 1.16
+      "outputSpeed": 246,
+      "latency": 1.15
     },
     {
       "id": "f0537484-af30-4a8a-bf34-368c552e5cfd",
@@ -14542,8 +14542,8 @@
       "inputPrice": 1.5,
       "outputPrice": 7.5,
       "blendedPrice": 3,
-      "outputSpeed": 189,
-      "latency": 10.85,
+      "outputSpeed": 175,
+      "latency": 10.91,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "f0537484-af30-4a8a-bf34-368c552e5cfd",
@@ -14566,7 +14566,7 @@
       "outputPrice": 3.1,
       "blendedPrice": 1.375,
       "outputSpeed": 76,
-      "latency": 1.15
+      "latency": 1.16
     },
     {
       "id": "f151fd0b-2139-40cf-a3ec-995e8cedc592",
@@ -14583,8 +14583,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 276,
-      "latency": 0.94
+      "outputSpeed": 269,
+      "latency": 0.92
     },
     {
       "id": "f164b41f-44c5-4675-bca3-fea1db4bd9ae",
@@ -14601,8 +14601,8 @@
       "inputPrice": 1,
       "outputPrice": 3.2,
       "blendedPrice": 1.55,
-      "outputSpeed": 90,
-      "latency": 1.35
+      "outputSpeed": 94,
+      "latency": 1.29
     },
     {
       "id": "f1d52583-9d20-4099-99ac-b5df9430c3b6",
@@ -14619,7 +14619,7 @@
       "inputPrice": 0.06,
       "outputPrice": 0.23,
       "blendedPrice": 0.10250000000000001,
-      "outputSpeed": 152,
+      "outputSpeed": 148,
       "latency": 1.52
     },
     {
@@ -14656,7 +14656,7 @@
       "outputPrice": 4.4,
       "blendedPrice": 2.15,
       "outputSpeed": 102,
-      "latency": 2.41
+      "latency": 2.37
     },
     {
       "id": "f2e21112-192e-4aed-ae82-68ca3b38e667",
@@ -14673,8 +14673,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 54,
-      "latency": 1.76
+      "outputSpeed": 57,
+      "latency": 1.2
     },
     {
       "id": "f2f60e3a-e5f5-4471-acd2-9f2f29c76007",
@@ -14709,8 +14709,8 @@
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 115,
-      "latency": 29.82
+      "outputSpeed": 111,
+      "latency": 28.39
     },
     {
       "id": "f3169f25-8c6f-48e4-ae87-0cf872dc0ec1",
@@ -14727,7 +14727,7 @@
       "inputPrice": 0.12,
       "outputPrice": 0.5,
       "blendedPrice": 0.215,
-      "outputSpeed": 99,
+      "outputSpeed": 88,
       "latency": 0.34
     },
     {
@@ -14745,8 +14745,8 @@
       "inputPrice": 0.5,
       "outputPrice": 3,
       "blendedPrice": 1.125,
-      "outputSpeed": 46,
-      "latency": 2.27
+      "outputSpeed": 48,
+      "latency": 2.38
     },
     {
       "id": "f3a0e101-086f-44b3-a1b2-d23498f9716b",
@@ -14781,8 +14781,8 @@
       "inputPrice": 1.25,
       "outputPrice": 10,
       "blendedPrice": 3.4375,
-      "outputSpeed": 86,
-      "latency": 6.72
+      "outputSpeed": 87,
+      "latency": 7.09
     },
     {
       "id": "f4e8194a-d0e6-48eb-92be-4307de5aeeec",
@@ -14799,8 +14799,8 @@
       "inputPrice": 0.1,
       "outputPrice": 0.4,
       "blendedPrice": 0.17500000000000002,
-      "outputSpeed": 395,
-      "latency": 10.67
+      "outputSpeed": 393,
+      "latency": 11.2
     },
     {
       "id": "f586801a-2cff-4e77-8322-577cd57bbdd1",
@@ -14817,8 +14817,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 151,
-      "latency": 1.3
+      "outputSpeed": 148,
+      "latency": 1.37
     },
     {
       "id": "f5d83128-047f-496d-ba49-8a428abe8345",
@@ -14871,8 +14871,8 @@
       "inputPrice": 0.75,
       "outputPrice": 3.75,
       "blendedPrice": 1.5,
-      "outputSpeed": 114,
-      "latency": 4.69
+      "outputSpeed": 111,
+      "latency": 5.33
     },
     {
       "id": "f73f4711-9c61-40a7-a258-b71c14727f53",
@@ -14907,8 +14907,8 @@
       "inputPrice": 0.3,
       "outputPrice": 1.2,
       "blendedPrice": 0.5249999999999999,
-      "outputSpeed": 101,
-      "latency": 1.34
+      "outputSpeed": 103,
+      "latency": 1.35
     },
     {
       "id": "f78138d6-2e04-4a84-919a-20d177cb6ff1",
@@ -14943,8 +14943,8 @@
       "inputPrice": 1.4,
       "outputPrice": 4.4,
       "blendedPrice": 2.15,
-      "outputSpeed": 97,
-      "latency": 1.76
+      "outputSpeed": 96,
+      "latency": 1.73
     },
     {
       "id": "f7d2fc3e-1f7b-405f-818c-07952a4af78f",
@@ -14961,8 +14961,8 @@
       "inputPrice": 3,
       "outputPrice": 15,
       "blendedPrice": 6,
-      "outputSpeed": 51,
-      "latency": 5.73
+      "outputSpeed": 49,
+      "latency": 5.69
     },
     {
       "id": "f818a7bb-6f23-4b24-8d52-6b9c1a5ca628",
@@ -15019,6 +15019,24 @@
       "latency": null
     },
     {
+      "id": "f9c14b37-4c59-403e-8eb8-c5574b191cbc",
+      "slug": "xing4-1-flash",
+      "name": "Xing4.1-flash",
+      "creator": "China Telecom AI",
+      "creatorId": "2c29051a-3c42-457e-96d9-34ced13e6717",
+      "releaseDate": "2026-12-30",
+      "reasoning": false,
+      "intelligence": 33,
+      "coding": null,
+      "agentic": null,
+      "costPerTask": null,
+      "inputPrice": null,
+      "outputPrice": null,
+      "blendedPrice": null,
+      "outputSpeed": null,
+      "latency": null
+    },
+    {
       "id": "fb112343-c82c-4b43-afea-996bd5101d62",
       "slug": "kat-coder-pro-v1",
       "name": "KAT-Coder-Pro V1",
@@ -15052,7 +15070,7 @@
       "outputPrice": 4.4,
       "blendedPrice": 2.15,
       "outputSpeed": 110,
-      "latency": 2.29,
+      "latency": 2.26,
       "dimensions": {
         "pillars": {
           "coding": 37.35,
@@ -15080,8 +15098,8 @@
       "inputPrice": 0.56,
       "outputPrice": 1.68,
       "blendedPrice": 0.8400000000000001,
-      "outputSpeed": 64,
-      "latency": 2.5
+      "outputSpeed": 63,
+      "latency": 2.46
     },
     {
       "id": "fbc58677-e324-4b45-a979-7fd8eec555cd",
@@ -15116,8 +15134,8 @@
       "inputPrice": 0.3,
       "outputPrice": 2.5,
       "blendedPrice": 0.85,
-      "outputSpeed": 181,
-      "latency": 13.16
+      "outputSpeed": 178,
+      "latency": 13.63
     },
     {
       "id": "fc4223e8-4586-4ca1-97ca-bb55ff586947",
@@ -15152,8 +15170,8 @@
       "inputPrice": 0.31,
       "outputPrice": 1,
       "blendedPrice": 0.4825,
-      "outputSpeed": 63,
-      "latency": 1.37
+      "outputSpeed": 64,
+      "latency": 1.29
     },
     {
       "id": "fd4454ff-e703-46c0-a7f5-fa69af09486d",
@@ -15170,8 +15188,8 @@
       "inputPrice": 0.25,
       "outputPrice": 2,
       "blendedPrice": 0.6875,
-      "outputSpeed": 156,
-      "latency": 10.84
+      "outputSpeed": 157,
+      "latency": 9.93
     },
     {
       "id": "fdc1913b-9497-45ef-83f7-17dae756f37e",
@@ -15188,8 +15206,8 @@
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 109,
-      "latency": 32.1,
+      "outputSpeed": 108,
+      "latency": 32.68,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "fdc1913b-9497-45ef-83f7-17dae756f37e",
@@ -15247,8 +15265,8 @@
       "inputPrice": 1.25,
       "outputPrice": 2.5,
       "blendedPrice": 1.5625,
-      "outputSpeed": 79,
-      "latency": 6.03
+      "outputSpeed": 83,
+      "latency": 5.44
     },
     {
       "id": "fe4c0848-e284-4e52-a79d-cdc28392f1a9",
@@ -15265,8 +15283,8 @@
       "inputPrice": 0.14,
       "outputPrice": 0.28,
       "blendedPrice": 0.17500000000000002,
-      "outputSpeed": 165,
-      "latency": 1.45
+      "outputSpeed": 166,
+      "latency": 1.46
     },
     {
       "id": "fe959a7a-944c-4ba8-8e41-349712599b39",
@@ -15283,8 +15301,8 @@
       "inputPrice": 8,
       "outputPrice": 40,
       "blendedPrice": 16,
-      "outputSpeed": 58,
-      "latency": 14.26
+      "outputSpeed": 61,
+      "latency": 12.79
     },
     {
       "id": "feb02d3b-ff8d-4ed4-b165-13f8d4a7192c",
@@ -15319,8 +15337,8 @@
       "inputPrice": 1.5,
       "outputPrice": 4.5,
       "blendedPrice": 2.25,
-      "outputSpeed": 86,
-      "latency": 2.87,
+      "outputSpeed": 88,
+      "latency": 2.8,
       "catalogIdentity": {
         "source": "parallax",
         "aaId": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
@@ -15353,8 +15371,8 @@
       "inputPrice": 4,
       "outputPrice": 20,
       "blendedPrice": 8,
-      "outputSpeed": 257,
-      "latency": 9.92,
+      "outputSpeed": 250,
+      "latency": 11.57,
       "dimensions": {
         "pillars": {
           "coding": 40.71,
@@ -15382,8 +15400,8 @@
       "inputPrice": 5,
       "outputPrice": 25,
       "blendedPrice": 10,
-      "outputSpeed": 82,
-      "latency": 4.27
+      "outputSpeed": 78,
+      "latency": 4.72
     },
     {
       "id": "ff9bc5e5-a02f-4270-983e-4b3f834f3363",
@@ -15422,7 +15440,7 @@
       "latency": null
     }
   ],
-  "syncedAt": "2026-12-30T00:00:00.000Z",
+  "syncedAt": "2026-12-31T00:00:00.000Z",
   "refreshIntervalMs": 28800000,
   "indexVersion": 5.1,
   "source": {
